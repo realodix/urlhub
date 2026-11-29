@@ -26,19 +26,8 @@
             </div>
 
             <!-- Action Buttons -->
-            <div class="flex items-center gap-2">
-                <button
-                    id="clipboard_shortlink"
-                    type="button"
-                    title="Copy the shortened URL to clipboard"
-                    data-clipboard-text="{{ $url->short_url }}"
-                    class="inline-flex items-center gap-1.5 rounded-lg border border-gray-200 bg-white px-3 py-1.5 text-xs font-medium text-gray-700 shadow-2xs transition hover:border-gray-300 hover:bg-gray-50 focus:outline-none focus:ring-2 focus:ring-black/10 dark:border-dark-700 dark:bg-dark-800 dark:text-dark-200 dark:hover:border-dark-600 dark:hover:bg-dark-700"
-                >
-                    @svg('icon-clone', 'size-3.5')
-                    <span>Copy</span>
-                </button>
-
-                @if ($canManage)
+            @if ($canManage)
+                <div class="flex items-center gap-2">
                     <a
                         href="{{ route('link.edit', $url) }}"
                         title="Edit link"
@@ -65,8 +54,8 @@
                             <span class="hidden sm:inline">Delete</span>
                         </button>
                     </form>
-                @endif
-            </div>
+                </div>
+            @endif
         </div>
 
         <!-- Card Body: Link Info (Left) & QR Code (Right) -->
@@ -97,6 +86,17 @@
                             >
                                 {{ urlDisplay($url->short_url, scheme: false) }}
                             </a>
+
+                            <button
+                                id="clipboard_shortlink"
+                                type="button"
+                                title="Copy shortened URL"
+                                data-clipboard-text="{{ $url->short_url }}"
+                                class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-transparent text-gray-400 transition hover:border-gray-200 hover:bg-gray-100 hover:text-gray-700 active:scale-95 dark:text-dark-400 dark:hover:border-dark-700 dark:hover:bg-dark-800 dark:hover:text-dark-200"
+                            >
+                                @svg('icon-clone', 'size-4')
+                                <span class="sr-only">Copy</span>
+                            </button>
                         </div>
 
                         @if ((!$url->isExpired() && !$url->isProtected()) || $canManage)
