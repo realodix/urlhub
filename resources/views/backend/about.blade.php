@@ -4,6 +4,8 @@
 @section('content')
 <div class="page_about container-alt max-w-4xl">
     @php
+        $appVersion = preg_replace('/\.\d+-dev$/', '.x-dev', config('app.version'));
+        $status = str_ends_with($appVersion, '-dev') ? 'dev' : 'stable';
         $debug = config('app.debug');
         $env = (string) app()->environment();
     @endphp
@@ -33,16 +35,9 @@
                     <div>
                         <p class="text-xs font-medium text-slate-500 dark:text-slate-400">UrlHub</p>
                         <p class="font-mono text-lg font-bold tracking-tight text-slate-800 dark:text-slate-100">
-                            {{ config('urlhub.app_version') }}
+                            {{ $appVersion }}
                         </p>
                     </div>
-
-                    @php
-                        $status = 'stable';
-                        if (str_ends_with(config('urlhub.app_version'), '-dev')) {
-                            $status = 'dev';
-                        }
-                    @endphp
 
                     @if ($status === 'stable')
                         <span class="inline-flex items-center gap-1.5 rounded-full bg-emerald-500/10 px-2.5 py-1 text-xs font-medium text-emerald-600 dark:text-emerald-400 ring-1 ring-inset ring-emerald-500/20">

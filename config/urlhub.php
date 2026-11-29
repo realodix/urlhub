@@ -1,8 +1,6 @@
 <?php
 
 return [
-    'app_version' => '1.21.x-dev',
-
     /*
      * List of blocked domain
      *
