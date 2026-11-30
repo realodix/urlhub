@@ -42,8 +42,8 @@ main {
 }
 
 .card {
-    @apply bg-white border border-border-200 rounded-lg;
-    @apply dark:bg-dark-900 dark:border-dark-700;
+    @apply bg-white border border-gray-200/80 rounded-lg shadow-xs;
+    @apply dark:bg-dark-900 dark:border-dark-800;
 
     &.card-master {
         @apply max-sm:rounded-none;

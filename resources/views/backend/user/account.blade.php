@@ -56,7 +56,7 @@
 
             {{-- Right Column --}}
             <div class="lg:col-span-8">
-                <div class="overflow-hidden rounded-2xl border border-slate-200/90 bg-white shadow-xs dark:border-dark-800 dark:bg-dark-900">
+                <div class="card card-master overflow-hidden">
                     <div class="divide-y divide-slate-200/80 dark:divide-dark-800">
                         {{-- Username Field --}}
                         <div class="p-6">
@@ -136,7 +136,7 @@
 
                 {{-- Right Column --}}
                 <div class="lg:col-span-8">
-                    <div class="overflow-hidden rounded-2xl border border-slate-200/90 bg-white p-6 shadow-xs dark:border-dark-800 dark:bg-dark-900">
+                    <div class="card card-master overflow-hidden p-6">
                         <div class="flex items-start justify-between gap-4">
                             <div class="space-y-2">
                                 <div class="flex items-center gap-2">

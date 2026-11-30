@@ -18,7 +18,7 @@
     @endif
     @include('partials.messages')
 
-    <div class="auth-box card">
+    <div class="auth-box overflow-hidden rounded-2xl border border-gray-200/80 bg-white shadow-[0_8px_30px_rgb(0,0,0,0.04)] dark:border-neutral-800 dark:bg-neutral-900">
         <h1 class="text-2xl font-extrabold tracking-tight lg:text-5xl mb-6">Forgot Password</h1>
         <p class="text-sm text-gray-600 dark:text-dark-400">
             Just let us know your email address and we will email you a password reset link that will allow you to choose a new one.

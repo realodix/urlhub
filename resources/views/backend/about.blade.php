@@ -12,7 +12,7 @@
 
     <div class="mb-6">
         @if ($debug == true || $env !== 'production')
-        <div role="alert" class="card relative mb-4 scroll-mt-7 py-3.5 pl-6.5 pr-4 dark:shadow-xs shadow-orange-600">
+        <div role="alert" class="card dark:shadow-orange-600 relative mb-4 scroll-mt-7 py-3.5 pl-6.5 pr-4">
             <div class="absolute inset-y-2 left-2 w-0.5 rounded-full bg-orange-600"></div>
             <p class="mb-2 flex items-center gap-x-2 text-orange-600">
                 @svg('icon-sign-warning', 'size-5!')
@@ -29,7 +29,7 @@
         </div>
         @endif
 
-        <div class="card card-master overflow-hidden rounded-xl border border-slate-200/80 dark:border-slate-800 bg-white dark:bg-dark-900 shadow-xs">
+        <div class="card card-master overflow-hidden">
             <div class="grid grid-cols-1 divide-y divide-slate-200/80 dark:divide-dark-800 md:grid-cols-[1.5fr_1fr_1fr] md:divide-x md:divide-y-0">
                 <div class="flex items-center justify-between p-4 sm:px-6">
                     <div>
