@@ -32,7 +32,24 @@
                         </p>
                     </div>
                 @else
-                    <form method="POST" action="{{ route('register') }}" aria-label="Register" class="space-y-4">
+                    <form method="POST" action="{{ route('register') }}" aria-label="Register" class="space-y-4"
+                        x-data="{
+                            show: true,
+                            password: '',
+                            passwordConfirmation: '',
+                            generatePassword() {
+                                const chars = 'abcdefghijklmnopqrstuvwxyz0123456789';
+                                let generated = '';
+                                for (let i = 0; i < 7; i++) {
+                                    generated += chars[Math.floor(Math.random() * chars.length)];
+                                }
+
+                                this.password = generated;
+                                this.passwordConfirmation = generated;
+                                this.show = false; // Automatically reveal the password so the user can view
+                            }
+                        }"
+                    >
                         @csrf
                         <div>
                             <label for="name" class="block text-sm font-medium text-gray-700 dark:text-neutral-300">
@@ -61,13 +78,37 @@
                         </div>
 
                         <div>
-                            <label for="password" class="block text-sm font-medium text-gray-700 dark:text-neutral-300">
-                                Password
-                            </label>
-                            <input type="password" name="password" required autocomplete="new-password" placeholder="••••••••"
-                                id="password"
-                                class="mt-1.5 block w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2 text-sm text-gray-900 placeholder-gray-400 shadow-xs transition focus:border-black focus:outline-none focus:ring-2 focus:ring-black/10 dark:border-neutral-700 dark:bg-neutral-800 dark:text-white dark:placeholder-neutral-500 dark:focus:border-white dark:focus:ring-white/10"
-                            >
+                            <div class="flex items-center justify-between gap-2">
+                                <label for="password" class="block text-sm font-medium text-gray-700 dark:text-neutral-300">
+                                    Password
+                                </label>
+
+                                <button type="button"
+                                    x-on:click="generatePassword()"
+                                    class="inline-flex items-center gap-1.5 text-xs font-medium px-2.5 py-1 rounded-md border border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 dark:border-indigo-500/40 dark:bg-indigo-500/15 dark:text-indigo-300 dark:hover:bg-indigo-500/25 transition cursor-pointer"
+                                >
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                        <path stroke-linecap="round" stroke-linejoin="round" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" />
+                                    </svg>
+                                    Generate Password
+                                </button>
+                            </div>
+
+                            <div class="relative mt-1.5">
+                                <input x-bind:type="show ? 'password' : 'text'"
+                                    x-model="password"
+                                    name="password"
+                                    required
+                                    autocomplete="new-password"
+                                    placeholder="••••••••"
+                                    id="password"
+                                    class="block w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2 pr-10 text-sm text-gray-900 placeholder-gray-400 shadow-xs transition focus:border-black focus:outline-none focus:ring-2 focus:ring-black/10 dark:border-neutral-700 dark:bg-neutral-800 dark:text-white dark:placeholder-neutral-500 dark:focus:border-white dark:focus:ring-white/10"
+                                >
+                                <div class="absolute inset-y-0 right-0 flex items-center pr-3 text-gray-500 dark:text-neutral-400 cursor-pointer">
+                                    <x-icon-eye-slash x-on:click="show = !show" x-bind:class="{'hidden!': !show, 'block': show}" />
+                                    <x-icon-eye x-on:click="show = !show" x-bind:class="{'block text-red-600 dark:text-red-400': !show, 'hidden!': show}" />
+                                </div>
+                            </div>
                             @if ($errors->has('password'))
                                 <p class="mt-1.5 text-xs font-medium text-red-600 dark:text-red-400">{{ $errors->first('password') }}</p>
                             @endif
@@ -77,10 +118,33 @@
                             <label for="password_confirmation" class="block text-sm font-medium text-gray-700 dark:text-neutral-300">
                                 Confirm Password
                             </label>
-                            <input type="password" name="password_confirmation" required autocomplete="new-password" placeholder="••••••••"
-                                id="password_confirmation"
-                                class="mt-1.5 block w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2 text-sm text-gray-900 placeholder-gray-400 shadow-xs transition focus:border-black focus:outline-none focus:ring-2 focus:ring-black/10 dark:border-neutral-700 dark:bg-neutral-800 dark:text-white dark:placeholder-neutral-500 dark:focus:border-white dark:focus:ring-white/10"
-                            >
+                            <div class="relative mt-1.5">
+                                <input x-bind:type="show ? 'password' : 'text'"
+                                    x-model="passwordConfirmation"
+                                    name="password_confirmation"
+                                    required
+                                    autocomplete="new-password"
+                                    placeholder="••••••••"
+                                    id="password_confirmation"
+                                    class="block w-full rounded-lg border border-gray-300 bg-white px-3.5 py-2 pr-10 text-sm text-gray-900 placeholder-gray-400 shadow-xs transition focus:border-black focus:outline-none focus:ring-2 focus:ring-black/10 dark:border-neutral-700 dark:bg-neutral-800 dark:text-white dark:placeholder-neutral-500 dark:focus:border-white dark:focus:ring-white/10"
+                                >
+                                <div class="absolute inset-y-0 right-0 flex items-center pr-3 text-gray-500 dark:text-neutral-400 cursor-pointer">
+                                    <x-icon-eye-slash x-on:click="show = !show" x-bind:class="{'hidden!': !show, 'block': show}" />
+                                    <x-icon-eye x-on:click="show = !show" x-bind:class="{'block text-red-600 dark:text-red-400': !show, 'hidden!': show}" />
+                                </div>
+                            </div>
+
+                            <!-- Password Match Indicator -->
+                            <p x-show="passwordConfirmation.length > 0 && password !== passwordConfirmation"
+                            x-transition
+                            class="mt-1.5 text-xs font-medium text-red-600 dark:text-red-400">
+                                Passwords do not match.
+                            </p>
+                            <p x-show="passwordConfirmation.length > 0 && password === passwordConfirmation"
+                            x-transition
+                            class="mt-1.5 text-xs font-medium text-emerald-600 dark:text-emerald-400">
+                                Passwords match.
+                            </p>
                         </div>
 
                         <button
