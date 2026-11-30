@@ -220,10 +220,14 @@
                             >
                                 <button type="button"
                                     x-on:click="open = !open"
-                                    class="flex w-full cursor-pointer items-center justify-between rounded-xl border border-slate-200/80 bg-slate-50/80 px-4 py-3 text-left transition-colors hover:bg-slate-100/80 dark:border-dark-700/80 dark:bg-dark-950/60 dark:hover:bg-dark-800/70"
+                                    class="flex w-full cursor-pointer items-center justify-between rounded-xl border border-gray-200/80 bg-gray-50/80 px-4 py-3 text-left transition-colors hover:bg-gray-100/80 dark:border-dark-700/80 dark:bg-dark-950/60 dark:hover:bg-dark-800/70"
+                                    x-bind:class="open ? 'bg-gray-100/80! dark:bg-dark-800/70!' : ''"
                                 >
                                     <div class="flex items-center gap-2.5">
-                                        <span class="flex size-7 items-center justify-center rounded-lg bg-white text-slate-600 ring-1 ring-inset ring-slate-200/80 dark:bg-dark-900 dark:text-slate-300 dark:ring-dark-700">
+                                        <span
+                                            class="flex size-7 items-center justify-center rounded-lg ring-1 ring-inset transition-colors bg-white dark:bg-dark-900 text-slate-600 dark:text-slate-300 ring-slate-200/80 dark:ring-dark-700"
+                                            x-bind:class="open ? 'text-emerald-600! dark:text-emerald-400! ring-emerald-600/30 dark:ring-emerald-400' : ''"
+                                        >
                                             <svg class="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                                                 <path stroke-linecap="round" stroke-linejoin="round" d="M10.5 6h9.75M10.5 6a1.5 1.5 0 11-3 0m3 0a1.5 1.5 0 10-3 0M3.75 6H7.5m3 12h9.75m-9.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-3.75 0H7.5m9-6h3.75m-3.75 0a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m-9.75 0h9.75" />
                                             </svg>
