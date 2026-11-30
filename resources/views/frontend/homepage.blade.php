@@ -98,7 +98,7 @@
                                     required
                                     value="{{ old('long_url') }}"
                                     placeholder="Paste your long URL here (https://...)"
-                                    class="h-14 w-full rounded-2xl border border-slate-200/80 bg-slate-50/70 pl-12 pr-4 text-base text-slate-800 placeholder-slate-400 transition-all duration-200 focus:border-blue-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-blue-500/15 dark:border-dark-700 dark:bg-dark-950/70 dark:text-slate-100 dark:placeholder-slate-500 dark:focus:border-indigo-500 dark:focus:bg-dark-950 dark:focus:ring-indigo-500/20 sm:text-lg"
+                                    class="h-14 w-full rounded-2xl border border-slate-200/80 bg-slate-50/70 pl-12 pr-4 text-base text-slate-800 placeholder-slate-400 transition-all duration-200 focus:border-blue-500 focus:bg-white focus:outline-none focus:ring-4 focus:ring-blue-500/15 dark:border-dark-700 dark:bg-dark-950/70 dark:text-slate-100 dark:placeholder-dark-500 dark:focus:border-indigo-500 dark:focus:bg-dark-950 dark:focus:ring-indigo-500/20 sm:text-lg"
                                 >
                             </div>
 
@@ -144,7 +144,7 @@
                                     </svg>
                                 </button>
 
-                                <span class="text-xs text-slate-400 dark:text-slate-500">
+                                <span class="text-xs text-slate-400 dark:text-dark-500">
                                     Replace clunky URLs with meaningful short links
                                 </span>
                             </div>
