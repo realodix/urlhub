@@ -1,3 +1,4 @@
+{{-- http://urlhub.test/user/confirm-password --}}
 @extends('layouts.general')
 
 @section('title', 'Login')
