@@ -6,11 +6,11 @@
         <div class="grid grid-cols-6 gap-6">
             <div class="col-span-6">
                 <label class="form-label" for="password">New Password</label>
-                <input type="password" name="password" required id="password" class="form-input">
+                <input type="password" name="password" required id="password" class="form-input mt-1">
             </div>
             <div class="col-span-6">
                 <label class="form-label" for="password_confirmation">Confirm New Password</label>
-                <input type="password" name="password_confirmation" required id="password_confirmation" class="form-input">
+                <input type="password" name="password_confirmation" required id="password_confirmation" class="form-input mt-1">
             </div>
         </div>
 

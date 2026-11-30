@@ -150,7 +150,7 @@
                                     name="title"
                                     placeholder="e.g. Q4 Product Launch Campaign"
                                     value="{{ $url->title }}"
-                                    class="mt-2 h-10 w-full rounded-lg border border-slate-200 bg-white px-3.5 text-sm text-slate-900 placeholder-slate-400 shadow-2xs transition-all focus:border-slate-900 focus:outline-none focus:ring-4 focus:ring-slate-900/10 dark:border-dark-700 dark:bg-dark-950 dark:text-white dark:placeholder-slate-500 dark:focus:border-slate-400 dark:focus:ring-white/10"
+                                    class="form-input mt-2"
                                 >
                             </div>
 
@@ -164,7 +164,7 @@
                                     required
                                     placeholder="https://example.com/your-long-url"
                                     value="{{ $url->destination }}"
-                                    class="mt-2 h-10 w-full rounded-lg border border-slate-200 bg-white px-3.5 font-mono text-sm text-slate-900 placeholder-slate-400 shadow-2xs transition-all focus:border-slate-900 focus:outline-none focus:ring-4 focus:ring-slate-900/10 dark:border-dark-700 dark:bg-dark-950 dark:text-white dark:placeholder-slate-500 dark:focus:border-slate-400 dark:focus:ring-white/10"
+                                    class="form-input mt-2"
                                 >
                             </div>
                         </div>
@@ -192,7 +192,7 @@
                                         name="dest_android"
                                         placeholder="https://play.google.com/store/apps"
                                         value="{{ $url->dest_android }}"
-                                        class="mt-1.5 h-10 w-full rounded-lg border border-slate-200 bg-white px-3.5 font-mono text-xs text-slate-900 placeholder-slate-400 shadow-2xs transition-all focus:border-slate-900 focus:outline-none focus:ring-4 focus:ring-slate-900/10 dark:border-dark-700 dark:bg-dark-950 dark:text-white dark:placeholder-slate-500 dark:focus:border-slate-400 dark:focus:ring-white/10"
+                                        class="form-input mt-1.5"
                                     >
                                 </div>
 
@@ -205,7 +205,7 @@
                                         name="dest_ios"
                                         placeholder="https://apps.apple.com/us/charts/iphone"
                                         value="{{ $url->dest_ios }}"
-                                        class="mt-1.5 h-10 w-full rounded-lg border border-slate-200 bg-white px-3.5 font-mono text-xs text-slate-900 placeholder-slate-400 shadow-2xs transition-all focus:border-slate-900 focus:outline-none focus:ring-4 focus:ring-slate-900/10 dark:border-dark-700 dark:bg-dark-950 dark:text-white dark:placeholder-slate-500 dark:focus:border-slate-400 dark:focus:ring-white/10"
+                                        class="form-input mt-1.5"
                                     >
                                 </div>
                             </div>
@@ -298,7 +298,7 @@
                                                 </label>
                                                 <x-flat-pickr name="expires_at" value="{{ $url->expires_at }}"
                                                     :options="['time_24hr' => true, 'disableMobile' => true]"
-                                                    class="flatpickr-input mt-1.5 h-10 w-full rounded-lg border border-slate-200 bg-white px-3.5 text-sm text-slate-900 shadow-2xs transition-all focus:border-slate-900 focus:outline-none focus:ring-4 focus:ring-slate-900/10 dark:border-dark-700 dark:bg-dark-950 dark:text-white dark:focus:border-slate-400 dark:focus:ring-white/10"
+                                                    class="flatpickr-input form-input mt-1.5"
                                                 />
                                             </div>
 
@@ -312,7 +312,7 @@
                                                     type="number"
                                                     placeholder="0 (unlimited)"
                                                     value="{{ $url->expired_clicks }}"
-                                                    class="mt-1.5 h-10 w-full rounded-lg border border-slate-200 bg-white px-3.5 text-sm text-slate-900 placeholder-slate-400 shadow-2xs transition-all focus:border-slate-900 focus:outline-none focus:ring-4 focus:ring-slate-900/10 dark:border-dark-700 dark:bg-dark-950 dark:text-white dark:placeholder-slate-500 dark:focus:border-slate-400 dark:focus:ring-white/10"
+                                                    class="form-input mt-1.5"
                                                 >
                                             </div>
                                         </div>
@@ -329,7 +329,7 @@
                                                 name="expired_url"
                                                 placeholder="https://example.com/"
                                                 value="{{ $url->expired_url }}"
-                                                class="mt-1.5 h-10 w-full rounded-lg border border-slate-200 bg-white px-3.5 font-mono text-xs text-slate-900 placeholder-slate-400 shadow-2xs transition-all focus:border-slate-900 focus:outline-none focus:ring-4 focus:ring-slate-900/10 dark:border-dark-700 dark:bg-dark-950 dark:text-white dark:placeholder-slate-500 dark:focus:border-slate-400 dark:focus:ring-white/10"
+                                                class="form-input mt-1.5"
                                             >
                                         </div>
 
@@ -357,7 +357,7 @@
                                                 maxlength="200"
                                                 x-ref="ta_expired_notes"
                                                 x-on:input="count = $event.target.value.length; resize($event.target)"
-                                                class="mt-1.5 min-h-19 w-full resize-none overflow-hidden rounded-lg border border-slate-200 bg-white p-3 text-sm text-slate-900 placeholder-slate-400 shadow-2xs transition-all focus:border-slate-900 focus:outline-none focus:ring-4 focus:ring-slate-900/10 dark:border-dark-700 dark:bg-dark-950 dark:text-white dark:placeholder-slate-500 dark:focus:border-slate-400 dark:focus:ring-white/10"
+                                                class="form-input mt-1.5 min-h-19 resize-none overflow-hidden"
                                             >{{ $url->expired_notes }}</textarea>
                                         </div>
                                     </div>

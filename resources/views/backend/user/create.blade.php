@@ -31,7 +31,7 @@
                         <div class="col-span-6 lg:col-span-4">
                             <label class="form-label">Password</label>
                             <div class="relative">
-                                <input :type="show ? 'password' : 'text'" name="password" required placeholder="Enter a new password" class="form-input mt-1">
+                                <input :type="show ? 'password' : 'text'" name="password" required placeholder="Enter a new password" class="form-input mt-1 block">
                                 <div class="absolute inset-y-0 right-0 pr-3 flex items-center text-sm leading-5">
                                     <x-icon-eye-slash x-on:click="show=!show" x-bind:class="{'hidden!': !show, 'block': show}" />
                                     <x-icon-eye x-on:click="show=!show" x-bind:class="{'block text-red-700': !show, 'hidden!': show}" />

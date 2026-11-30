@@ -66,13 +66,7 @@
                                 </label>
                             </div>
                             <div class="mt-2.5 max-w-md">
-                                <input
-                                    id="username"
-                                    name="name"
-                                    value="{{ $user->name }}"
-                                    disabled
-                                    class="h-10 w-full cursor-not-allowed rounded-xl border border-slate-200/80 bg-slate-50/90 px-3.5 font-mono text-sm text-slate-500 dark:border-dark-700/80 dark:bg-dark-950/70 dark:text-slate-400"
-                                >
+                                <input disabled name="name" value="{{ $user->name }}" id="username" class="form-input cursor-not-allowed text-slate-500! dark:text-slate-400!">
                             </div>
                         </div>
 
@@ -85,19 +79,12 @@
                                 Used for account notifications and password recovery. Leave blank to keep <span class="font-medium text-slate-700 dark:text-slate-300">{{ $user->email }}</span>.
                             </p>
                             <div class="relative mt-3 max-w-md">
-                                <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-slate-400 dark:text-slate-500">
+                                <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-gray-400 dark:text-dark-500">
                                     <svg class="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
                                     </svg>
                                 </div>
-                                <input
-                                    id="email"
-                                    type="email"
-                                    name="email"
-                                    value="{{ old('email') }}"
-                                    placeholder="{{ $user->email }}"
-                                    class="h-10 w-full rounded-xl border border-slate-200 bg-white pl-10 pr-3.5 text-sm text-slate-900 placeholder-slate-400 shadow-2xs transition-all focus:border-slate-900 focus:outline-none focus:ring-4 focus:ring-slate-900/10 dark:border-dark-700 dark:bg-dark-950 dark:text-white dark:placeholder-slate-500 dark:focus:border-slate-400 dark:focus:ring-white/10"
-                                >
+                                <input type="email" name="email" value="{{ old('email') }}" placeholder="{{ $user->email }}"  id="email" class="form-input pl-10! pr-3.5!">
                             </div>
                         </div>
 
