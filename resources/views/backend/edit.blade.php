@@ -93,7 +93,7 @@
         <div class="overflow-hidden rounded-lg border border-slate-200/90 bg-white shadow-xs dark:border-dark-800 dark:bg-dark-900 lg:col-span-4 lg:col-start-1 lg:row-start-1">
             <div class="border-b border-slate-200/80 px-5 py-3.5 dark:border-dark-800 bg-gray-50/60 dark:bg-dark-950/60">
                 <h2 class="text-xs font-semibold uppercase tracking-wider text-slate-500 dark:text-dark-400">
-                    Link Metadata
+                    Metadata
                 </h2>
             </div>
             <div class="divide-y divide-slate-200/80 text-sm dark:divide-dark-800">
@@ -139,28 +139,6 @@
                 @csrf
                 <div class="overflow-hidden rounded-lg border border-slate-200/90 bg-white shadow-xs dark:border-dark-800 dark:bg-dark-900">
                     <div class="divide-y divide-slate-200/80 dark:divide-dark-800">
-                        {{-- Short URL Summary --}}
-                        <div class="p-6">
-                            <label class="block text-sm font-semibold text-slate-800 dark:text-slate-200">
-                                Short Link
-                            </label>
-
-                            <div class="grid grid-cols-2 mt-2.5">
-                                <div>
-                                    @svg('open-link-in-new')
-                                    <span class="text-slate-800 dark:text-emerald-500">
-                                        <a href="{{ $url->short_url }}" target="_blank">{{ urlDisplay($url->short_url, scheme: false) }}</a>
-                                    </span>
-                                </div>
-                                <div>
-                                    @svg('icon-item-detail')
-                                    <span class="text-slate-800 dark:text-emerald-500">
-                                        <a href="{{ route('link_detail', $url) }}" target="_blank">{{ urlDisplay(route('link_detail', $url), scheme: false) }}</a>
-                                    </span>
-                                </div>
-                            </div>
-                        </div>
-
                         {{-- Title & Destination URL --}}
                         <div class="space-y-5 p-6">
                             <div>
@@ -427,9 +405,6 @@
         {{-- 3. Danger Zone Card --}}
         <div class="overflow-hidden rounded-lg border border-rose-200/80 bg-white shadow-xs dark:border-rose-500/25 dark:bg-dark-900 lg:col-span-4 lg:col-start-1 lg:row-start-2">
             <div class="p-5">
-                <h3 class="text-sm font-semibold text-rose-600 dark:text-rose-400">
-                    Delete Short Link
-                </h3>
                 <p class="mt-1 text-xs leading-relaxed text-slate-500 dark:text-dark-400">
                     Permanently remove this short link and all associated click analytics. This action cannot be undone.
                 </p>
