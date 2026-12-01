@@ -4,6 +4,7 @@ namespace App\Services;
 
 use App\Models\Url;
 use App\Settings\GeneralSettings;
+use Tuupola\Base62Proxy as Base62;
 
 class KeyGeneratorService
 {
@@ -70,7 +71,7 @@ class KeyGeneratorService
      */
     public function shortHash(string $value): string
     {
-        return substr(hash('xxh3', $value), 0, $this->settings->key_len);
+        return substr(Base62::encode($value), 0, $this->settings->key_len);
     }
 
     /**
