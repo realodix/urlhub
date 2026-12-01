@@ -256,12 +256,7 @@
                 <p class="text-xs text-gray-500 dark:text-dark-400">
                     Changes take effect immediately after saving.
                 </p>
-                <button
-                    type="submit"
-                    class="inline-flex shrink-0 items-center justify-center rounded-lg border border-black bg-black px-4 py-2 text-sm font-medium text-white shadow-xs transition hover:bg-neutral-800 focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2 dark:border-white dark:bg-white dark:text-black dark:hover:bg-neutral-200"
-                >
-                    Save Changes
-                </button>
+                <button type="submit" class="btn-prim">Save Changes</button>
             </div>
         </form>
     </div>

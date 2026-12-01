@@ -109,10 +109,7 @@
                     <span class="text-xs text-slate-500 dark:text-dark-400">
                         You will stay logged in after changing your password.
                     </span>
-                    <button type="submit"
-                        class="inline-flex h-9 shrink-0 cursor-pointer items-center justify-center rounded-xl bg-slate-900 px-5 text-xs font-semibold text-white shadow-xs transition-all hover:bg-slate-800 active:scale-[0.99] dark:bg-white dark:text-slate-950 dark:hover:bg-slate-100">
-                        Change Password
-                    </button>
+                    <button type="submit" class="btn-prim">Change Password</button>
                 </div>
             </div>
         </form>

@@ -27,10 +27,7 @@
 
         {{-- Single Global Save Button --}}
         <div class="mx-4 flex shrink-0 justify-end sm:mx-0 mt-4 sm:mt-0">
-            <button type="submit" form="account-settings-form"
-                class="inline-flex h-9 cursor-pointer items-center justify-center rounded-xl bg-slate-900 px-4 text-xs font-semibold text-white shadow-xs transition-all hover:bg-slate-800 active:scale-[0.99] dark:bg-white dark:text-slate-950 dark:hover:bg-slate-100">
-                Save Changes
-            </button>
+            <button type="submit" form="account-settings-form" class="btn-prim">Save Changes</button>
         </div>
     </div>
 

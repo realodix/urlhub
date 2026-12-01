@@ -120,8 +120,9 @@
         <!-- Footer Actions -->
         <div class="flex items-center justify-end gap-2 pt-4 border-t border-gray-100 dark:border-gray-700">
             <button type="submit"
-                    :disabled="passwordConfirmation.length > 0 && password !== passwordConfirmation"
-                    class="btn btn-primary disabled:opacity-50 disabled:cursor-not-allowed">
+                :disabled="passwordConfirmation.length > 0 && password !== passwordConfirmation"
+                class="btn-prim disabled:opacity-50 disabled:cursor-not-allowed"
+            >
                 Set Password
             </button>
         </div>

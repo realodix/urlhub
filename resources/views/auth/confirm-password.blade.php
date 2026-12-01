@@ -25,7 +25,7 @@
                 <input type="password" name="password" required autocomplete="current_password" class="form-input mt-2">
             </div>
 
-            <button type="submit" class="btn btn-primary">
+            <button type="submit" class="btn-prim">
                 Confirm Password
             </button>
         </form>

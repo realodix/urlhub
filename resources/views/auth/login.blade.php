@@ -64,10 +64,7 @@
                         </div>
                     </div>
 
-                    <button
-                        type="submit"
-                        class="mt-2 flex w-full items-center justify-center rounded-lg border border-black bg-black px-4 py-2.5 text-sm font-medium text-white shadow-xs transition hover:bg-neutral-800 focus:outline-none focus:ring-2 focus:ring-black focus:ring-offset-2 dark:border-white dark:bg-white dark:text-black dark:hover:bg-neutral-200"
-                    >
+                    <button type="submit" class="btn-prim py-2.5! w-full mt-2">
                         Sign in
                     </button>
                 </form>

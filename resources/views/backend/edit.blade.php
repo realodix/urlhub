@@ -397,10 +397,7 @@
                         <span class="text-xs text-slate-500 dark:text-dark-400">
                             Changes take effect immediately upon saving.
                         </span>
-                        <button type="submit"
-                            class="inline-flex h-9 cursor-pointer items-center justify-center rounded-xl bg-slate-900 px-5 text-xs font-semibold text-white shadow-xs transition-all hover:bg-slate-800 active:scale-[0.99] dark:bg-white dark:text-slate-950 dark:hover:bg-slate-100">
-                            Save Changes
-                        </button>
+                        <button type="submit" class="btn-prim">Save Changes</button>
                     </div>
                 </div>
             </form>
