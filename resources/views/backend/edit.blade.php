@@ -442,12 +442,6 @@
                 </p>
 
                 <div class="mt-10 flex items-center justify-end gap-2">
-                    <button type="button"
-                        x-on:click="$dispatch('close-modal', 'remove-password-modal')"
-                        class="btn btn-secondary btn-sm"
-                    >
-                        Cancel
-                    </button>
                     <button type="submit" class="btn btn-del btn-sm">Remove Password</button>
                 </div>
             </form>

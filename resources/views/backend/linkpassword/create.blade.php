@@ -119,11 +119,6 @@
 
         <!-- Footer Actions -->
         <div class="flex items-center justify-end gap-2 pt-4 border-t border-gray-100 dark:border-gray-700">
-            <button type="button"
-                    x-on:click="$dispatch('close-modal', 'add-password-modal')"
-                    class="btn btn-sec-subtle">
-                Cancel
-            </button>
             <button type="submit"
                     :disabled="passwordConfirmation.length > 0 && password !== passwordConfirmation"
                     class="btn btn-primary disabled:opacity-50 disabled:cursor-not-allowed">
