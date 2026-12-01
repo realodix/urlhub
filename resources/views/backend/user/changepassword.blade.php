@@ -17,7 +17,7 @@
 
         <form method="post" action="{{ route('user.password.update', $user) }}">
             @csrf
-            <div class="content-container card card-master"
+            <div class="card card-master overflow-hidden"
                 x-data="{
                     show: true,
                     newPassword: '',
@@ -35,8 +35,7 @@
                     }
                 }"
             >
-
-                <div class="grid grid-cols-6 gap-6">
+                <div class="grid grid-cols-6 gap-6 p-6">
                     <!-- Current Password -->
                     <div class="col-span-6 lg:col-span-5">
                         <label for="current_password" class="form-label">Your Password</label>
@@ -105,9 +104,13 @@
                     </div>
                 </div>
 
-                <!-- Footer / Submit Button -->
-                <div class="flex items-center justify-end mt-6 pt-4 border-t border-slate-200 dark:border-dark-700">
-                    <button type="submit" class="btn btn-primary btn-sm">
+                {{-- Card Footer Action Bar --}}
+                <div class="flex items-center justify-between gap-4 border-t border-slate-200/80 bg-slate-50/70 px-6 py-4 dark:border-dark-800 dark:bg-dark-950/50">
+                    <span class="text-xs text-slate-500 dark:text-dark-400">
+                        You will stay logged in after changing your password.
+                    </span>
+                    <button type="submit"
+                        class="inline-flex h-9 shrink-0 cursor-pointer items-center justify-center rounded-xl bg-slate-900 px-5 text-xs font-semibold text-white shadow-xs transition-all hover:bg-slate-800 active:scale-[0.99] dark:bg-white dark:text-slate-950 dark:hover:bg-slate-100">
                         Change Password
                     </button>
                 </div>
