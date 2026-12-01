@@ -229,15 +229,18 @@ class KeyGeneratorServiceTest extends TestCase
     #[PHPUnit\Test]
     public function customKeywordSpaceUsed(): void
     {
-        $keyLen = 3;
+        $keyLen = 5;
 
         settings()->fill(['key_len' => $keyLen])->save();
-        Url::factory()->create(['keyword' => 'abc', 'is_custom' => true]); // 8
-        Url::factory()->create(['keyword' => 'a2c', 'is_custom' => true]); // 4
-        Url::factory()->create(['keyword' => 'a-c', 'is_custom' => true]); // 4
-        Url::factory()->create(['keyword' => 'a2-', 'is_custom' => true]); // 2
-        Url::factory()->create(['keyword' => '-12', 'is_custom' => true]); // 1
-        $this->assertSame(19, $this->keyGen->customKeywordSpaceUsed());
+        Url::factory()->create(['keyword' => '1234a', 'is_custom' => true]); // 2
+        Url::factory()->create(['keyword' => '123aa', 'is_custom' => true]); // 4
+        Url::factory()->create(['keyword' => '12aaa', 'is_custom' => true]); // 8
+        Url::factory()->create(['keyword' => 'aaaaa', 'is_custom' => true]); // 32
+        Url::factory()->create(['keyword' => 'Embed', 'is_custom' => true]); // 32
+        Url::factory()->create(['keyword' => '1234-', 'is_custom' => true]); // 1
+        Url::factory()->create(['keyword' => 'a-c45', 'is_custom' => true]); // 4
+        Url::factory()->create(['keyword' => 'a2-45', 'is_custom' => true]); // 2
+        $this->assertSame(85, $this->keyGen->customKeywordSpaceUsed());
 
         // Character length does not meet criteria
         settings()->fill(['key_len' => $keyLen + 1])->save();
