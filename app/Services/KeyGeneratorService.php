@@ -185,20 +185,14 @@ class KeyGeneratorService
     {
         $length = app(GeneralSettings::class)->key_len;
 
-        // Evaluate by categorizing them into several types:
-        $regular = Url::where('is_custom', true)
-            ->composition('alpha', $length)
-            ->count() * pow(2, $length);
-        $numOrSymbol = Url::where('is_custom', true)
-            ->composition('has_num_or_symbol', $length)
-            ->count() * pow(2, $length - 1);
-        $numAndSymbol = Url::where('is_custom', true)
-            ->composition('has_num_and_symbol', $length)
-            ->count() * pow(2, $length - 2);
-        $onlyNumSymbol = Url::where('is_custom', true)
-            ->composition('only_num_symbol', $length)->count();
+        return Url::where('is_custom', true)
+            ->whereRaw('LENGTH(keyword) = ?', [$length])
+            ->get(['keyword'])
+            ->sum(function (Url $url) {
+                preg_match_all('/[a-zA-Z]/', $url->keyword, $letters);
 
-        return $regular + $numOrSymbol + $numAndSymbol + $onlyNumSymbol;
+                return 2 ** count($letters[0]);
+            });
     }
 
     /**
