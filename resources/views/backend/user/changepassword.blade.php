@@ -109,7 +109,11 @@
                     <span class="text-xs text-slate-500 dark:text-dark-400">
                         You will stay logged in after changing your password.
                     </span>
-                    <button type="submit" class="btn-prim">Change Password</button>
+                    <button type="submit" :disabled="confirmPassword.length > 0 && newPassword !== confirmPassword"
+                        class="btn-prim disabled:opacity-50 disabled:cursor-not-allowed"
+                    >
+                        Change Password
+                    </button>
                 </div>
             </div>
         </form>
