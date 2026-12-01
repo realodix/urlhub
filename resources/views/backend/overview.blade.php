@@ -268,10 +268,10 @@
             <p class="mt-1 text-sm font-light leading-relaxed text-gray-600 dark:text-dark-400">
                 <strong class="font-medium text-gray-800 dark:text-dark-200">Capacity</strong> is the total number of unique keywords that can be generated, after accounting for keywords that are not allowed. <strong class="font-medium text-gray-800 dark:text-dark-200">Keyword Space Used</strong> shows how much of this capacity is already occupied. As more keyword space is used, fewer unique keywords remain available.
             </p>
-            <br>
             <p class="mt-1 text-sm font-light leading-relaxed text-gray-600 dark:text-dark-400">
                 Note: based on the current character length configuration.
             </p>
+
             <dl class="mt-4 grid grid-cols-1 gap-4 sm:grid-cols-2">
                 <!-- Capacity -->
                 <div class="relative overflow-hidden rounded-xl border border-gray-200/80 bg-white p-4 dark:border-dark-800 dark:bg-dark-900">
