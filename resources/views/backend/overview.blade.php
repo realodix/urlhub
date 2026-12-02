@@ -36,13 +36,10 @@
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
                             <dt class="text-sm font-medium text-gray-600 dark:text-dark-300">
-                                User
+                                Users
                             </dt>
-                            <span class="rounded-md bg-indigo-50 px-2 py-0.5 text-[11px] font-medium text-indigo-600 dark:bg-indigo-950/70 dark:text-indigo-400">
-                                Registered
-                            </span>
                         </div>
-                        <div class="text-indigo-600 dark:text-indigo-400">
+                        <div class="grid size-7 flex-none place-items-center rounded-md bg-indigo-50 dark:bg-indigo-950/70 text-indigo-600 dark:text-indigo-400">
                             @svg('icon-people', 'size-5')
                         </div>
                     </div>
@@ -50,10 +47,6 @@
                     <dd class="mt-3 text-2xl font-bold tracking-tight text-gray-900 tabular-nums dark:text-white">
                         <span title="{{ number_format($userCount) }}">{{ n_abb($userCount) }}</span>
                     </dd>
-
-                    <p class="mt-1.5 text-xs text-gray-500 dark:text-dark-400">
-                        Registered accounts
-                    </p>
                 </div>
 
                 <!-- Guest Users -->
@@ -61,13 +54,10 @@
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
                             <dt class="text-sm font-medium text-gray-600 dark:text-dark-300">
-                                Guest
+                                Guests
                             </dt>
-                            <span class="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-400">
-                                Public
-                            </span>
                         </div>
-                        <div class="text-slate-600 dark:text-slate-400">
+                        <div class="grid size-7 place-items-center rounded-md bg-slate-100 dark:bg-slate-950/50 text-slate-600 dark:text-slate-400">
                             @svg('icon-people', 'size-5')
                         </div>
                     </div>
@@ -75,10 +65,6 @@
                     <dd class="mt-3 text-2xl font-bold tracking-tight text-gray-900 tabular-nums dark:text-white">
                         <span title="{{ number_format($guestUsers) }}">{{ n_abb($guestUsers) }}</span>
                     </dd>
-
-                    <p class="mt-1.5 text-xs text-gray-500 dark:text-dark-400">
-                        Non-registered users
-                    </p>
                 </div>
             </dl>
         </div>
@@ -100,7 +86,7 @@
                                 All
                             </span>
                         </div>
-                        <div class="text-emerald-600 dark:text-emerald-400">
+                        <div class="grid size-7 flex-none place-items-center rounded-md bg-emerald-50 dark:bg-emerald-950/70 text-emerald-600 dark:text-emerald-400">
                             @svg('icon-link', 'size-5')
                         </div>
                     </div>
@@ -121,11 +107,8 @@
                             <dt class="text-sm font-medium text-gray-600 dark:text-dark-300">
                                 User
                             </dt>
-                            <span class="rounded-md bg-indigo-50 px-2 py-0.5 text-[11px] font-medium text-indigo-600 dark:bg-indigo-950/70 dark:text-indigo-400">
-                                Registered
-                            </span>
                         </div>
-                        <div class="text-indigo-600 dark:text-indigo-400">
+                        <div class="grid size-7 place-items-center rounded-md bg-indigo-50 dark:bg-indigo-950/70 text-indigo-600 dark:text-indigo-400">
                             @svg('icon-link', 'size-5')
                         </div>
                     </div>
@@ -146,11 +129,8 @@
                             <dt class="text-sm font-medium text-gray-600 dark:text-dark-300">
                                 Guest
                             </dt>
-                            <span class="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-400">
-                                Public
-                            </span>
                         </div>
-                        <div class="text-slate-600 dark:text-slate-400">
+                        <div class="grid size-7 place-items-center rounded-md bg-slate-100 dark:bg-slate-950/50 text-slate-600 dark:text-slate-400">
                             @svg('icon-link', 'size-5')
                         </div>
                     </div>
@@ -183,7 +163,7 @@
                                 All
                             </span>
                         </div>
-                        <div class="text-amber-600 dark:text-amber-400">
+                        <div class="grid size-7 flex-none place-items-center rounded-md bg-amber-100/70 dark:bg-amber-950/70 text-amber-600 dark:text-amber-400">
                             @svg('icon-chart-line-alt', 'size-5')
                         </div>
                     </div>
@@ -204,11 +184,8 @@
                             <dt class="text-sm font-medium text-gray-600 dark:text-dark-300">
                                 User
                             </dt>
-                            <span class="rounded-md bg-indigo-50 px-2 py-0.5 text-[11px] font-medium text-indigo-600 dark:bg-indigo-950/70 dark:text-indigo-400">
-                                Registered
-                            </span>
                         </div>
-                        <div class="text-indigo-600 dark:text-indigo-400">
+                        <div class="grid size-7 place-items-center rounded-md bg-indigo-50 dark:bg-indigo-950/70 text-indigo-600 dark:text-indigo-400">
                             @svg('icon-chart-line-alt', 'size-5')
                         </div>
                     </div>
@@ -229,11 +206,8 @@
                             <dt class="text-sm font-medium text-gray-600 dark:text-dark-300">
                                 Guest
                             </dt>
-                            <span class="rounded-md bg-slate-100 px-2 py-0.5 text-[11px] font-medium text-slate-600 dark:bg-slate-800 dark:text-slate-400">
-                                Public
-                            </span>
                         </div>
-                        <div class="text-slate-600 dark:text-slate-400">
+                        <div class="grid size-7 place-items-center rounded-md bg-slate-100 dark:bg-slate-950/50 text-slate-600 dark:text-slate-400">
                             @svg('icon-chart-line-alt', 'size-5')
                         </div>
                     </div>
