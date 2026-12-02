@@ -11,7 +11,7 @@
             <button
                 x-on:click="activeTab = '{{ $key }}'"
                 x-bind:class="{
-                    'bg-white dark:bg-dark-800 text-gray-800 dark:text-emerald-500 border-x border-t border-border-300 dark:border-dark-700 {{$activeTabClass}}': activeTab === '{{ $key }}',
+                    'bg-white dark:bg-dark-800 text-gray-800 dark:text-emerald-500 border-x border-t border-gray-200/80 dark:border-dark-800 {{$activeTabClass}}': activeTab === '{{ $key }}',
                     'text-dark-500 dark:hover:text-emerald-700 {{ $inactiveTabClass }}': activeTab !== '{{ $key }}'
                 }"
                 class="px-4 py-2 rounded-t-lg font-medium focus:outline-none cursor-pointer"
@@ -20,7 +20,7 @@
             </button>
         @endforeach
     </div>
-    <div class="card border-border-300! dark:border-dark-700! {{ $contentClass }}">
+    <div class="card {{ $contentClass }}">
         <div class="">
             @foreach ($tabs as $key => $label)
             <div x-show="activeTab === '{{ $key }}'">

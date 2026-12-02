@@ -82,7 +82,7 @@
                             <dt class="text-sm font-medium text-gray-600 dark:text-dark-300">
                                 Total
                             </dt>
-                            <span class="rounded-md bg-emerald-50 px-2 py-0.5 text-[11px] font-medium text-emerald-600 dark:bg-emerald-950/70 dark:text-emerald-400">
+                            <span class="bg-emerald-50 dark:bg-emerald-950/70 text-emerald-600 dark:text-emerald-400 text-[11px] font-medium rounded-md px-2 py-0.5">
                                 All
                             </span>
                         </div>
@@ -159,7 +159,7 @@
                             <dt class="text-sm font-medium text-gray-600 dark:text-dark-300">
                                 Total
                             </dt>
-                            <span class="rounded-md bg-amber-50 px-2 py-0.5 text-[11px] font-medium text-amber-600 dark:bg-amber-950/70 dark:text-amber-400">
+                            <span class="bg-amber-50 dark:bg-amber-950/70 text-amber-600 dark:text-amber-400 text-[11px] font-medium rounded-md px-2 py-0.5">
                                 All
                             </span>
                         </div>
