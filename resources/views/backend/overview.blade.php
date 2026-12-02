@@ -309,6 +309,7 @@
 
     <x-tabs
         :tabs="['a' => 'URLs', 'b' => 'Referrers', 'c' => 'Browsers', 'd' => 'OS']"
+        tabsClass="border-border-300! dark:border-dark-700!"
         contentClass="px-4 md:px-8 md:py-4"
     >
         {{-- URLs --}}

@@ -1,5 +1,6 @@
 @props([
     'tabs' => [],
+    'tabsClass' => '',
     'activeTabClass' => '',
     'inactiveTabClass' => '',
     'contentClass' => '',
@@ -14,7 +15,7 @@
                     'bg-white dark:bg-dark-800 text-gray-800 dark:text-emerald-500 border-x border-t border-gray-200/80 dark:border-dark-800 {{$activeTabClass}}': activeTab === '{{ $key }}',
                     'text-dark-500 dark:hover:text-emerald-700 {{ $inactiveTabClass }}': activeTab !== '{{ $key }}'
                 }"
-                class="px-4 py-2 rounded-t-lg font-medium focus:outline-none cursor-pointer"
+                class="px-4 py-2 rounded-t-lg font-medium focus:outline-none cursor-pointer {{ $tabsClass }}"
             >
                 {{ $label }}
             </button>
