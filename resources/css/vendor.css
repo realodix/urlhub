@@ -68,7 +68,8 @@
         @layer utilities { @apply dark:bg-transparent!; }
 
         thead {
-            @apply shadow-none rounded-t-lg;
+            @apply bg-gray-50 dark:bg-dark-950/40;
+            @apply not-visited:shadow-none rounded-t-lg;
         }
 
         tr {
