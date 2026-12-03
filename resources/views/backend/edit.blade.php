@@ -260,18 +260,18 @@
                                         </div>
                                         <div class="flex shrink-0 items-center gap-2">
                                             @if($url->isProtected())
-                                                <button type="button" x-on:click="$dispatch('open-modal', 'edit-password-modal')"
-                                                    class="inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 text-xs font-semibold text-slate-700 shadow-2xs transition-colors hover:bg-slate-50 dark:border-dark-700 dark:bg-dark-900 dark:text-slate-200 dark:hover:bg-dark-800">
-                                                    @svg('icon-key', 'size-3.5')
-                                                    <span>Edit Password</span>
-                                                </button>
-
                                                 <button type="button" x-on:click="$dispatch('open-modal', 'remove-password-modal')"
                                                     class="text-xs font-medium inline-flex items-center gap-1.5 px-3 h-8 border shadow-2xs rounded-lg transition
                                                     bg-white hover:bg-red-50 text-red-600 border-red-200/80 hover:border-red-300
                                                     dark:bg-dark-800 dark:hover:bg-red-950/40 dark:text-red-400 dark:hover:text-red-500 dark:border-red-900/50 dark:hover:border-red-500"
                                                 >
                                                     Remove
+                                                </button>
+
+                                                <button type="button" x-on:click="$dispatch('open-modal', 'edit-password-modal')"
+                                                    class="inline-flex h-8 cursor-pointer items-center gap-1.5 rounded-lg border border-slate-200 bg-white px-3 text-xs font-semibold text-slate-700 shadow-2xs transition-colors hover:bg-slate-50 dark:border-dark-700 dark:bg-dark-800 dark:text-slate-200 dark:hover:bg-dark-900"
+                                                >
+                                                    <span>Edit Password</span>
                                                 </button>
                                             @else
                                                 <button type="button" x-on:click="$dispatch('open-modal', 'add-password-modal')"
