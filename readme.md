@@ -1,4 +1,4 @@
-<img width="1024" height="254" alt="image" src="resources/art/banner.png" />
+<img alt="image" src="resources/art/banner.png" />
 
 [![LaravelVersion](https://img.shields.io/badge/Laravel-13-f53003.svg?style=flat-square)](https://laravel.com/docs/13.x/releases)
 [![GitHub license](https://img.shields.io/github/license/realodix/urlhub.svg?style=flat-square)](https://github.com/realodix/urlhub/blob/master/LICENSE)
