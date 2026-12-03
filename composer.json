@@ -31,7 +31,6 @@
         "tuupola/base62": "^2.1"
     },
     "require-dev": {
-        "baer-software/larabeacon": "^3.6",
         "brianium/paratest": "^7.8",
         "fakerphp/faker": "^1.24",
         "fruitcake/laravel-debugbar": "^4.0",
