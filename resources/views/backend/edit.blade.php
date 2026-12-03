@@ -267,7 +267,10 @@
                                                 </button>
 
                                                 <button type="button" x-on:click="$dispatch('open-modal', 'remove-password-modal')"
-                                                    class="inline-flex h-8 cursor-pointer items-center rounded-lg border border-rose-200 bg-rose-50 px-3 text-xs font-semibold text-rose-600 transition-colors hover:bg-rose-100 dark:border-rose-500/30 dark:bg-rose-500/10 dark:text-rose-400 dark:hover:bg-rose-500/20">
+                                                    class="text-xs font-medium inline-flex items-center gap-1.5 px-3 h-8 border shadow-2xs rounded-lg transition
+                                                    bg-white hover:bg-red-50 text-red-600 border-red-200/80 hover:border-red-300
+                                                    dark:bg-dark-800 dark:hover:bg-red-950/40 dark:text-red-400 dark:hover:text-red-500 dark:border-red-900/50 dark:hover:border-red-500"
+                                                >
                                                     Remove
                                                 </button>
                                             @else
@@ -415,7 +418,10 @@
                     @csrf @method('DELETE')
                     <input type="hidden" name="redirect_to" value="dashboard">
                     <button type="submit"
-                        class="inline-flex h-9 w-full cursor-pointer items-center justify-center gap-1.5 rounded-xl border border-rose-200 bg-rose-50 px-3.5 text-xs font-semibold text-rose-600 transition-colors hover:border-red-300 hover:bg-rose-100 dark:border-red-900/50 dark:bg-dark-800 dark:text-red-400 dark:hover:bg-red-500/20">
+                        class="text-xs font-semibold inline-flex gap-1.5 items-center justify-center h-9 w-full cursor-pointer rounded-xl border px-3.5 transition-colors
+                            bg-white hover:bg-red-50 text-red-600 border-red-200/80 hover:border-red-300
+                            dark:bg-dark-800 dark:hover:bg-red-950/40 dark:text-red-400 dark:hover:text-red-500 dark:border-red-900/50 dark:hover:border-red-500"
+                    >
                         @svg('icon-trash', 'size-3.5')
                         <span>Delete Link</span>
                     </button>

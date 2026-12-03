@@ -48,7 +48,11 @@
                         <button
                             type="submit"
                             title="Delete link"
-                            class="inline-flex items-center gap-1.5 rounded-lg border border-red-200/80 bg-white px-3 py-1.5 text-xs font-medium text-red-600 shadow-2xs transition hover:border-red-300 hover:bg-red-50 dark:border-red-900/50 dark:bg-dark-800 dark:text-red-400 dark:hover:bg-red-950/40"
+                            class="
+                                text-xs font-medium inline-flex items-center gap-1.5 px-3 py-1.5 border shadow-2xs rounded-lg transition
+                                bg-white hover:bg-red-50 text-red-600 border-red-200/80 hover:border-red-300
+                                dark:bg-dark-800 dark:hover:bg-red-950/40 dark:text-red-400 dark:hover:text-red-500 dark:border-red-900/50 dark:hover:border-red-500
+                            "
                         >
                             @svg('icon-trash', 'size-3.5')
                             <span class="hidden sm:inline">Delete</span>
