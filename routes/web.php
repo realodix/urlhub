@@ -11,7 +11,9 @@ use Illuminate\Support\Facades\Route;
 
 Route::view('/', 'frontend.homepage')->name('home');
 Route::post('/shorten', [LinkController::class, 'create'])->name('link.create');
-Route::get('/+{url:keyword}', [LinkController::class, 'showDetail'])->name('link_detail');
+Route::get('/+{url:keyword}', [LinkController::class, 'showDetail'])
+    ->name('link_detail')
+    ->missing(fn() => response()->view('errors.404-mistyped'));
 
 Route::prefix('admin')->middleware(['auth', 'auth.session'])->group(function () {
     // Dashboard (My URLs)
@@ -54,7 +56,10 @@ Route::prefix('admin')->middleware(['auth', 'auth.session'])->group(function () 
     Route::get('/about', [DashboardController::class, 'aboutView'])->name('dboard.about');
 });
 
-Route::get('/{url:keyword}/expired', [LinkController::class, 'expiredLink'])->name('link.expired');
-Route::get('/{url:keyword}/password', [LinkController::class, 'password'])->name('link.password');
-Route::post('/{url:keyword}/password', [LinkController::class, 'validatePassword'])->name('link.password.validate');
-Route::get('/{url:keyword}', RedirectController::class);
+Route::missing(fn() => response()->view('errors.404-mistyped'))
+    ->group(function () {
+        Route::get('/{url:keyword}/expired', [LinkController::class, 'expiredLink'])->name('link.expired');
+        Route::get('/{url:keyword}/password', [LinkController::class, 'password'])->name('link.password');
+        Route::post('/{url:keyword}/password', [LinkController::class, 'validatePassword'])->name('link.password.validate');
+        Route::get('/{url:keyword}', RedirectController::class);
+    });
