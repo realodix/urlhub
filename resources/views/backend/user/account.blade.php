@@ -4,18 +4,18 @@
 @section('content')
 <div class="container-alt max-w-5xl">
     {{-- Page Header --}}
-    <div class="mb-8 flex flex-col gap-4 border-b border-slate-200/80 pb-6 dark:border-dark-800 sm:flex-row sm:items-center sm:justify-between">
-        <div class="mx-4 flex items-center gap-4 sm:mx-0">
+    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8 pb-6 border-b border-slate-200/80 dark:border-dark-800">
+        <div class="flex items-center gap-4 mx-4 sm:mx-0">
             {{-- Avatar Initials Badge --}}
-            <div class="flex size-12 shrink-0 items-center justify-center rounded-2xl border border-slate-200/80 bg-white text-lg font-bold uppercase text-slate-700 shadow-2xs dark:border-dark-700 dark:bg-dark-900 dark:text-slate-200">
+            <div class="flex shrink-0 items-center justify-center size-12 border border-slate-200/80 dark:border-dark-700 rounded-2xl bg-white dark:bg-dark-900 shadow-2xs font-bold text-lg uppercase text-slate-700 dark:text-slate-200">
                 {{ mb_substr($user->name, 0, 2) }}
             </div>
             <div>
                 <div class="flex items-center gap-2.5">
-                    <h1 class="text-xl font-bold tracking-tight text-slate-900 dark:text-white sm:text-2xl">
+                    <h1 class="font-bold text-xl sm:text-2xl tracking-tight text-slate-900 dark:text-white">
                         Account Settings
                     </h1>
-                    <span class="inline-flex items-center rounded-full border border-slate-200 bg-slate-100/80 px-2.5 py-0.5 font-mono text-xs font-medium text-slate-600 dark:border-emerald-500/30 dark:bg-emerald-500/10 dark:text-emerald-400">
+                    <span class="inline-flex items-center px-2.5 py-0.5 border border-slate-200 dark:border-emerald-500/30 rounded-full bg-slate-100/80 dark:bg-emerald-500/10 font-mono font-medium text-xs text-slate-600 dark:text-emerald-400">
                         {{ '@' . $user->name }}
                     </span>
                 </div>
@@ -26,7 +26,7 @@
         </div>
 
         {{-- Single Global Save Button --}}
-        <div class="mx-4 flex shrink-0 justify-end sm:mx-0 mt-4 sm:mt-0">
+        <div class="flex shrink-0 justify-end mx-4 sm:mx-0 mt-4 sm:mt-0">
             <button type="submit" form="account-settings-form" class="btn-prim">Save Changes</button>
         </div>
     </div>
@@ -40,10 +40,10 @@
         @csrf
 
         {{-- Section 1: Profile & Regional --}}
-        <div class="grid grid-cols-1 gap-6 lg:grid-cols-12 lg:gap-8">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8">
             {{-- Left Column: Section Description --}}
-            <div class="mx-4 lg:col-span-4 sm:mx-0">
-                <h2 class="text-base font-semibold text-slate-900 dark:text-white">
+            <div class="lg:col-span-4 mx-4 sm:mx-0">
+                <h2 class="font-semibold text-base text-slate-900 dark:text-white">
                     General Information
                 </h2>
                 <p class="mt-1 text-sm leading-relaxed text-slate-500 dark:text-dark-400">
@@ -58,36 +58,36 @@
                         {{-- Username Field --}}
                         <div class="p-6">
                             <div class="flex items-center justify-between">
-                                <label for="username" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">
+                                <label for="username" class="block font-semibold text-sm text-slate-800 dark:text-slate-200">
                                     Username
                                 </label>
                             </div>
                             <div class="mt-2.5 max-w-md">
-                                <input disabled name="name" value="{{ $user->name }}" id="username" class="form-input cursor-not-allowed text-slate-500! dark:text-slate-400!">
+                                <input disabled name="name" value="{{ $user->name }}" id="username" class="form-input text-slate-500! dark:text-slate-400! cursor-not-allowed">
                             </div>
                         </div>
 
                         {{-- Email Address Field --}}
                         <div class="p-6">
-                            <label for="email" class="block text-sm font-semibold text-slate-800 dark:text-slate-200">
+                            <label for="email" class="block font-semibold text-sm text-slate-800 dark:text-slate-200">
                                 Email Address
                             </label>
                             <p class="mt-1 text-xs text-slate-500 dark:text-dark-400">
                                 Used for account notifications and password recovery. Leave blank to keep <span class="font-medium text-slate-700 dark:text-slate-300">{{ $user->email }}</span>.
                             </p>
                             <div class="relative mt-3 max-w-md">
-                                <div class="pointer-events-none absolute inset-y-0 left-0 flex items-center pl-3.5 text-gray-400 dark:text-dark-500">
+                                <div class="absolute inset-y-0 left-0 flex items-center pl-3.5 text-gray-400 dark:text-dark-500 pointer-events-none">
                                     <svg class="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25h-15a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5h-15a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
                                     </svg>
                                 </div>
-                                <input type="email" name="email" value="{{ old('email') }}" placeholder="{{ $user->email }}"  id="email" class="form-input pl-10! pr-3.5!">
+                                <input type="email" name="email" value="{{ old('email') }}" placeholder="{{ $user->email }}"  id="email" class="form-input pr-3.5! pl-10!">
                             </div>
                         </div>
 
                         {{-- Timezone Field --}}
                         <div class="p-6">
-                            <label class="block text-sm font-semibold text-slate-800 dark:text-slate-200">
+                            <label class="block font-semibold text-sm text-slate-800 dark:text-slate-200">
                                 Timezone
                             </label>
                             <p class="mt-1 text-xs text-slate-500 dark:text-dark-400">
@@ -107,10 +107,10 @@
 
         {{-- Section 2: Link Behavior (Only shown if settings()->forward_query is enabled) --}}
         @if (settings()->forward_query)
-            <div class="grid grid-cols-1 gap-6 border-t border-slate-200/80 pt-8 dark:border-dark-800 lg:grid-cols-12 lg:gap-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 pt-8 border-t border-slate-200/80 dark:border-dark-800">
                 {{-- Left Column --}}
-                <div class="mx-4 lg:col-span-4 sm:mx-0">
-                    <h2 class="text-base font-semibold text-slate-900 dark:text-white">
+                <div class="lg:col-span-4 mx-4 sm:mx-0">
+                    <h2 class="font-semibold text-base text-slate-900 dark:text-white">
                         Link Behavior
                     </h2>
                     <p class="mt-1 text-sm leading-relaxed text-slate-500 dark:text-dark-400">
@@ -124,19 +124,19 @@
                         <div class="flex items-start justify-between gap-4">
                             <div class="space-y-2">
                                 <div class="flex items-center gap-2">
-                                    <span class="text-sm font-semibold text-slate-800 dark:text-slate-200">
+                                    <span class="font-semibold text-sm text-slate-800 dark:text-slate-200">
                                         Forward Query Parameters
                                     </span>
                                 </div>
                                 <p class="text-xs leading-relaxed text-gray-500 dark:text-dark-400">
                                     Forward query parameters from your short link to the destination URL. For example,
-                                    <code class="rounded bg-gray-100 px-1.5 py-0.5 font-mono text-[11px] text-gray-700 dark:bg-dark-800 dark:text-dark-300">https://short.link/abc?utm_medium=social</code>
+                                    <code class="px-1.5 py-0.5 rounded bg-gray-100 dark:bg-dark-800 font-mono text-[11px] text-gray-700 dark:text-dark-300">https://short.link/abc?utm_medium=social</code>
                                     will redirect to
-                                    <code class="rounded bg-gray-100 px-1.5 py-0.5 font-mono text-[11px] text-gray-700 dark:bg-dark-800 dark:text-dark-300">https://example.com?utm_medium=social</code>.
+                                    <code class="px-1.5 py-0.5 rounded bg-gray-100 dark:bg-dark-800 font-mono text-[11px] text-gray-700 dark:text-dark-300">https://example.com?utm_medium=social</code>.
                                 </p>
                             </div>
 
-                            <label class="switch mt-1 shrink-0">
+                            <label class="switch shrink-0 mt-1">
                                 <input type="checkbox" name="forward_query" value="1" {{ $user->forward_query ? 'checked' : '' }}>
                                 <span class="slider"></span>
                             </label>

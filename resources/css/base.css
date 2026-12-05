@@ -51,16 +51,16 @@ main {
 }
 
 .btn-prim {
-    @apply px-5 py-2 inline-flex shrink-0 cursor-pointer items-center justify-center rounded-xl shadow-xs transition-all;
+    @apply inline-flex shrink-0 items-center justify-center px-5 py-2 rounded-xl shadow-xs transition-all cursor-pointer;
     @apply text-sm font-semibold text-white bg-dark-900 hover:bg-dark-800 active:scale-[0.99];
     @apply dark:bg-white dark:text-slate-950 dark:hover:bg-slate-100;
     @apply hover:ring-4 hover:ring-neutral-300 dark:hover:ring-neutral-800;
 }
 
 .btn {
-    @apply inline-flex items-center justify-center px-4 h-10 min-h-10 ;
+    @apply inline-flex items-center justify-center h-10 min-h-10 px-4;
     @apply border border-border-300 rounded-md duration-300 ease-out cursor-pointer select-none disabled:opacity-25;
-    @apply text-base text-slate-800 hover:bg-gray-100 font-normal text-center no-underline align-middle tracking-wide;
+    @apply align-middle hover:bg-gray-100 font-normal text-base tracking-wide text-center no-underline text-slate-800;
     @apply dark:text-dark-400 dark:bg-dark-950 dark:hover:bg-dark-900 dark:border-dark-700;
 
     &.btn-secondary {
@@ -150,7 +150,7 @@ main {
 }
 .form-input {
     @apply h-10 w-full px-3.5 text-sm;
-    @apply rounded-lg border border-slate-200 bg-white text-slate-900 placeholder-slate-400 focus:border-slate-900 focus:outline-none focus:ring-4 focus:ring-slate-900/10 dark:border-dark-700 dark:bg-dark-950 dark:text-white dark:placeholder-gray-500 dark:focus:border-slate-400 dark:focus:ring-white/10;
+    @apply border border-slate-200 focus:border-slate-900 dark:border-dark-700 dark:focus:border-slate-400 focus:outline-none rounded-lg bg-white dark:bg-dark-950 focus:ring-4 focus:ring-slate-900/10 dark:focus:ring-white/10 text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-gray-500;
     @apply shadow-2xs transition-all;
 }
 

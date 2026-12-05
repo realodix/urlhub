@@ -2,17 +2,17 @@
 
 @section('title', 'Change User Password "'.$user->name.'" ‹ '.str()->title(auth()->user()->name))
 @section('content')
-<div class="container-alt max-w-340 flex flex-wrap">
-    <div class="md:w-3/12 flex justify-between">
+<div class="container-alt flex flex-wrap max-w-340">
+    <div class="flex justify-between md:w-3/12">
         <div class="px-4 sm:px-0">
-            <h3 class="text-lg font-medium text-slate-900 dark:text-white">Change Password</h3>
+            <h3 class="font-medium text-lg text-slate-900 dark:text-white">Change Password</h3>
             <p class="mt-1 text-sm text-slate-600 dark:text-dark-400">
                 Ensure your account is using a long, random password to stay secure.
             </p>
         </div>
     </div>
 
-    <div class="w-full md:w-8/12 lg:w-6/12 mt-5 md:mt-0 md:ml-4">
+    <div class="mt-5 md:mt-0 md:ml-4 w-full md:w-8/12 lg:w-6/12">
         @include('partials.messages')
 
         <form method="post" action="{{ route('user.password.update', $user) }}">
@@ -50,8 +50,8 @@
 
                             <button type="button"
                                     x-on:click="generatePassword()"
-                                    class="inline-flex items-center gap-1.5 text-xs font-medium px-2.5 py-1 rounded-md border border-indigo-200 bg-indigo-50 text-indigo-700 hover:bg-indigo-100 dark:border-indigo-500/40 dark:bg-indigo-500/15 dark:text-indigo-300 dark:hover:bg-indigo-500/25 transition cursor-pointer">
-                                <svg xmlns="http://www.w3.org/2000/svg" class="h-3.5 w-3.5 text-indigo-600 dark:text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    class="inline-flex items-center gap-1.5 px-2.5 py-1 border border-indigo-200 dark:border-indigo-500/40 rounded-md bg-indigo-50 hover:bg-indigo-100 dark:bg-indigo-500/15 dark:hover:bg-indigo-500/25 transition font-medium text-xs text-indigo-700 dark:text-indigo-300 cursor-pointer">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="w-3.5 h-3.5 text-indigo-600 dark:text-indigo-400" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                                     <path stroke-linecap="round" stroke-linejoin="round" d="M15 7a2 2 0 012 2m4 0a6 6 0 01-7.743 5.743L11 17H9v2H7v2H4a1 1 0 01-1-1v-2.586a1 1 0 01.293-.707l5.964-5.964A6 6 0 1121 9z" />
                                 </svg>
                                 Generate Password
@@ -65,8 +65,8 @@
                                    name="new_password"
                                    required
                                    placeholder="Enter or generate a new password"
-                                   class="form-input mt-1 block pr-10">
-                            <div class="absolute inset-y-0 right-0 pr-3 flex items-center text-sm leading-5 cursor-pointer">
+                                   class="form-input block mt-1 pr-10">
+                            <div class="flex items-center pr-3 text-sm leading-5 absolute inset-y-0 right-0 cursor-pointer">
                                 <x-icon-eye-slash x-on:click="show=!show" x-bind:class="{'hidden!': !show, 'block': show}" />
                                 <x-icon-eye x-on:click="show=!show" x-bind:class="{'block text-red-700': !show, 'hidden!': show}" />
                             </div>
@@ -83,8 +83,8 @@
                                    name="new_password_confirmation"
                                    required
                                    placeholder="Retype the new password"
-                                   class="form-input mt-1 block pr-10">
-                            <div class="absolute inset-y-0 right-0 pr-3 flex items-center text-sm leading-5 cursor-pointer">
+                                   class="form-input block mt-1 pr-10">
+                            <div class="absolute inset-y-0 right-0 flex items-center pr-3 text-sm leading-5 cursor-pointer">
                                 <x-icon-eye-slash x-on:click="show=!show" x-bind:class="{'hidden!': !show, 'block': show}" />
                                 <x-icon-eye x-on:click="show=!show" x-bind:class="{'block text-red-700': !show, 'hidden!': show}" />
                             </div>
@@ -105,7 +105,7 @@
                 </div>
 
                 {{-- Card Footer Action Bar --}}
-                <div class="flex items-center justify-between gap-4 border-t border-slate-200/80 bg-slate-50/70 px-6 py-4 dark:border-dark-800 dark:bg-dark-950/50">
+                <div class="flex items-center justify-between gap-4 px-6 py-4 border-t border-slate-200/80 dark:border-dark-800 bg-slate-50/70 dark:bg-dark-950/50">
                     <span class="text-xs text-slate-500 dark:text-dark-400">
                         You will stay logged in after changing your password.
                     </span>

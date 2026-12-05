@@ -21,7 +21,7 @@ $maxWidthClasses = [
     x-on:open-modal.window="$event.detail == '{{ $attributes->get('name', 'default-modal') }}' ? showModal = true : null"
     x-on:close-modal.window="$event.detail == '{{ $attributes->get('name', 'default-modal') }}' ? showModal = false : null"
     x-on:keydown.escape.window="showModal = false"
-    class="fixed inset-0 z-50 overflow-y-auto flex items-center justify-center"
+    class="fixed inset-0 z-50 flex overflow-y-auto items-center justify-center"
     style="display: none;" {{-- Hide initially to prevent flash --}}
 >
     {{-- Background Overlay --}}
@@ -53,14 +53,13 @@ $maxWidthClasses = [
         <button
             aria-label="Close modal"
             x-on:click="showModal = false"
-            class="absolute top-3 right-3 focus:outline-none hover:bg-gray-100 dark:hover:bg-transparent
-                border border-border-200 dark:border-dark-700 rounded-lg pr-1 pl-1"
+            class="absolute top-3 right-3 pr-1 pl-1 border border-border-200 dark:border-dark-700 focus:outline-none rounded-lg hover:bg-gray-100 dark:hover:bg-transparent"
         >
             @svg('icon-close', 'size-4 text-gray-500 dark:hover:text-red-400')
         </button>
 
         @if ($title)
-            <div class="text-lg font-medium leading-6 text-gray-900 dark:text-dark-100 mb-4">
+            <div class="mb-4 font-medium text-lg leading-6 text-gray-900 dark:text-dark-100">
                 {{ $title }}
             </div>
         @endif

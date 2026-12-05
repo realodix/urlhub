@@ -3,8 +3,8 @@
 @section('title', $user->name)
 @section('content')
 <div class="container-alt">
-    <div class="card max-w-4xl ml-0 lg:ml-12 p-8">
-        <div class="font-bold text-xl mb-4">Confirm User Deletion</div>
+    <div class="card ml-0 lg:ml-12 max-w-4xl p-8">
+        <div class="mb-4 font-bold text-xl">Confirm User Deletion</div>
         <div class="card-body">
             <p>Are you sure you want to delete user: <strong class="text-primary-700 dark:text-emerald-500">{{ $user->name }}</strong> <span class="text-primary-700 dark:text-emerald-500">({{ $user->email }})</span>? All of the user's data will be permanently deleted. This action cannot be undone.</p>
 

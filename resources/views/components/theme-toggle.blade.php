@@ -1,7 +1,6 @@
-<div class="bg-gray-950/5 dark:bg-dark-900 border border-border-200 dark:border-dark-800 rounded-full p-0.75 inline-flex">
+<div class="inline-flex p-0.75 border border-border-200 dark:border-dark-800 rounded-full bg-gray-950/5 dark:bg-dark-900">
     <button x-data x-on:click="$store.darkMode.light()"
-        class="rounded-full flex items-center justify-center focus:outline-none
-            text-gray-500 hover:text-gray-800 dark:hover:text-emerald-500"
+        class="flex items-center justify-center focus:outline-none rounded-full text-gray-500 hover:text-gray-800 dark:hover:text-emerald-500"
         x-bind:class="$store.darkMode.mode == 'light' ?
             'bg-white text-gray-800 hover:text-gray-600 ring ring-gray-950/10'
             : ''
@@ -13,9 +12,8 @@
     </button>
 
     <button x-data x-on:click="$store.darkMode.system()"
-        class="rounded-full flex items-center justify-center focus:outline-none
-            text-gray-500 hover:text-gray-800 dark:hover:text-emerald-500
-            ml-2"
+        class="flex items-center justify-center ml-2 focus:outline-none rounded-full
+            text-gray-500 hover:text-gray-800 dark:hover:text-emerald-500"
         x-bind:class="$store.darkMode.mode == 'system' ?
             'bg-white dark:bg-dark-950 text-gray-800 dark:text-emerald-500 ring ring-gray-950/10 dark:ring-dark-700'
             : ''
@@ -27,9 +25,8 @@
     </button>
 
     <button x-data x-on:click="$store.darkMode.dark()"
-        class="rounded-full flex items-center justify-center focus:outline-none
-            text-gray-500 hover:text-gray-800 dark:hover:text-emerald-500
-            ml-2"
+        class="flex items-center justify-center ml-2 focus:outline-none rounded-full
+            text-gray-500 hover:text-gray-800 dark:hover:text-emerald-500"
         x-bind:class="$store.darkMode.mode == 'dark' ?
             'bg-dark-950 text-emerald-500! ring ring-dark-700'
             : ''

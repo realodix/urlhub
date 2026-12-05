@@ -4,7 +4,7 @@
 @section('title', 'Login')
 @section('css_class', 'auth')
 @section('content')
-<div class="flex flex-col min-h-screen sm:justify-center items-center pt-6 sm:pt-0">
+<div class="flex flex-col items-center sm:justify-center min-h-screen pt-6 sm:pt-0">
     @if ($errors->any())
         <div class="alert alert-error">
             <div class="font-bold">Whoops! Something went wrong.</div>

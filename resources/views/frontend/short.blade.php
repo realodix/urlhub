@@ -6,19 +6,19 @@
     $canManage = auth()->check() && (auth()->user()->id === $url->user_id || auth()->user()->hasRole('admin'));
 @endphp
 
-<div class="mx-auto max-w-5xl px-4 py-8 sm:px-6 lg:py-12">
+<div class="mx-auto max-w-5xl px-4 sm:px-6 py-8 lg:py-12">
     <!-- Top Link Overview Card -->
     <div class="card card-master overflow-hidden">
         <!-- Card Header: Metadata & Action Buttons -->
-        <div class="flex flex-wrap items-center justify-between gap-4 px-6 py-4 bg-gray-50/60 dark:bg-dark-950/40 border-b border-gray-200/80 dark:border-dark-800">
+        <div class="flex flex-wrap items-center justify-between gap-4 px-6 py-4 border-b border-gray-200/80 dark:border-dark-800 bg-gray-50/60 dark:bg-dark-950/40">
             <div class="flex flex-wrap items-center gap-2.5 text-xs text-gray-500 dark:text-dark-400">
-                <span class="inline-flex items-center gap-1.5 rounded-md border border-gray-200/80 bg-white px-2.5 py-1 font-medium text-gray-600 dark:border-dark-700 dark:bg-dark-800 dark:text-dark-300">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 border border-gray-200/80 dark:border-dark-700 rounded-md bg-white dark:bg-dark-800 font-medium text-gray-600 dark:text-dark-300">
                     @svg('icon-calendar', 'size-3.5 text-gray-400 dark:text-dark-400')
                     <span>{{ $createdAt->toFormattedDateString() }}</span>
                 </span>
 
                 @if ($canManage)
-                    <span class="inline-flex items-center gap-1.5 rounded-md border border-emerald-200/70 bg-emerald-50 px-2.5 py-1 font-medium text-emerald-700 tabular-nums dark:border-emerald-800/40 dark:bg-emerald-950/60 dark:text-emerald-400" title="{{ number_format($visitsCount) }} total clicks">
+                    <span class="inline-flex items-center gap-1.5 px-2.5 py-1 border border-emerald-200/70 dark:border-emerald-800/40 rounded-md bg-emerald-50 dark:bg-emerald-950/60 font-medium tabular-nums text-emerald-700 dark:text-emerald-400" title="{{ number_format($visitsCount) }} total clicks">
                         @svg('icon-chart-line-alt', 'size-3.5')
                         <span>{{ n_abb($visitsCount) }} {{ Str::plural('click', $visitsCount) }}</span>
                     </span>
@@ -31,7 +31,7 @@
                     <a
                         href="{{ route('link.edit', $url) }}"
                         title="Edit link"
-                        class="inline-flex items-center gap-1.5 rounded-lg border border-gray-200 bg-white px-3 py-1.5 text-xs font-medium text-gray-700 shadow-2xs transition hover:border-gray-300 hover:bg-gray-50 dark:border-dark-700 dark:bg-dark-800 dark:text-dark-200 dark:hover:border-dark-600 dark:hover:bg-dark-800 dark:hover:text-emerald-500"
+                        class="inline-flex items-center gap-1.5 px-3 py-1.5 border border-gray-200 hover:border-gray-300 dark:border-dark-700 dark:hover:border-dark-600 rounded-lg bg-white hover:bg-gray-50 dark:bg-dark-800 dark:hover:bg-dark-800 shadow-2xs transition font-medium text-xs text-gray-700 dark:text-dark-200 dark:hover:text-emerald-500"
                     >
                         @svg('icon-edit', 'size-3.5')
                         <span>Edit</span>
@@ -48,14 +48,13 @@
                         <button
                             type="submit"
                             title="Delete link"
-                            class="
-                                text-xs font-medium inline-flex items-center gap-1.5 px-3 py-1.5 border shadow-2xs rounded-lg transition
+                            class="inline-flex items-center gap-1.5 px-3 py-1.5 border rounded-lg shadow-2xs transition font-medium text-xs
                                 bg-white hover:bg-red-50 text-red-600 border-red-200/80 hover:border-red-300
                                 dark:bg-dark-800 dark:hover:bg-red-950/40 dark:text-red-400 dark:hover:text-red-500 dark:border-red-900/50 dark:hover:border-red-500
                             "
                         >
                             @svg('icon-trash', 'size-3.5')
-                            <span class="hidden sm:inline">Delete</span>
+                            <span class="sm:inline hidden">Delete</span>
                         </button>
                     </form>
                 </div>
@@ -63,30 +62,30 @@
         </div>
 
         <!-- Card Body: Link Info (Left) & QR Code (Right) -->
-        <div class="grid grid-cols-1 gap-6 p-6 md:grid-cols-[1fr_auto] md:items-center md:p-8">
-            <div class="min-w-0 space-y-4">
-                <h1 class="text-lg font-semibold leading-snug tracking-tight text-gray-900 sm:text-xl dark:text-white">
+        <div class="grid md:items-center grid-cols-1 md:grid-cols-[1fr_auto] gap-6 p-6 md:p-8">
+            <div class="space-y-4 min-w-0">
+                <h1 class="font-semibold text-lg sm:text-xl leading-snug tracking-tight text-gray-900 dark:text-white">
                     {{ $url->title }}
                 </h1>
 
                 <div class="flex items-start gap-3.5">
                     <!-- Favicon Badge -->
-                    <div class="flex h-11 w-11 shrink-0 items-center justify-center rounded-full border border-gray-200/80 bg-gray-50 p-2 dark:border-dark-700 dark:bg-dark-800">
+                    <div class="flex shrink-0 items-center justify-center w-11 h-11 p-2 border border-gray-200/80 dark:border-dark-700 rounded-full bg-gray-50 dark:bg-dark-800">
                         <img
                             src="{{ \App\Helpers\Helper::faviconUrl($url->destination) }}"
                             alt=""
-                            class="h-6 w-6 rounded-full object-contain"
+                            class="object-contain w-6 h-6 rounded-full"
                         >
                     </div>
 
-                    <div class="min-w-0 flex-1">
+                    <div class="flex-1 min-w-0">
                         <!-- Short URL -->
                         <div class="flex items-center gap-2">
                             <a
                                 href="{{ $url->short_url }}"
                                 target="_blank"
                                 id="copy"
-                                class="truncate text-xl font-bold tracking-tight text-gray-900 transition sm:text-2xl dark:text-white dark:hover:text-emerald-400"
+                                class="transition font-bold text-xl sm:text-2xl tracking-tight truncate text-gray-900 dark:text-white dark:hover:text-emerald-400"
                             >
                                 {{ urlDisplay($url->short_url, scheme: false) }}
                             </a>
@@ -96,7 +95,7 @@
                                 type="button"
                                 title="Copy shortened URL"
                                 data-clipboard-text="{{ $url->short_url }}"
-                                class="inline-flex h-8 w-8 shrink-0 items-center justify-center rounded-lg border border-transparent text-gray-400 transition hover:border-gray-200 hover:bg-gray-100 hover:text-gray-700 active:scale-95 dark:text-dark-400 dark:hover:border-dark-700 dark:hover:bg-dark-800 dark:hover:text-dark-200"
+                                class="inline-flex shrink-0 items-center justify-center w-8 h-8 border border-transparent hover:border-gray-200 dark:hover:border-dark-700 rounded-lg hover:bg-gray-100 dark:hover:bg-dark-800 active:scale-95 transition text-gray-400 hover:text-gray-700 dark:text-dark-400 dark:hover:text-dark-200"
                             >
                                 @svg('icon-clone', 'size-4')
                                 <span class="sr-only">Copy</span>
@@ -105,15 +104,15 @@
 
                         @if ((!$url->isExpired() && !$url->isProtected()) || $canManage)
                             <!-- Destination URL -->
-                            <div class="mt-1.5 flex items-start gap-1.5 text-sm text-gray-500 dark:text-dark-400">
-                                <span class="mt-0.5 shrink-0 text-gray-400 dark:text-dark-500">
+                            <div class="flex items-start gap-1.5 mt-1.5 text-sm text-gray-500 dark:text-dark-400">
+                                <span class="shrink-0 mt-0.5 text-gray-400 dark:text-dark-500">
                                     @svg('icon-arrow-turn-right', 'size-4')
                                 </span>
                                 <a
                                     href="{{ $url->destination }}"
                                     target="_blank"
                                     rel="noopener noreferrer"
-                                    class="break-all transition hover:text-gray-800 hover:underline dark:hover:text-dark-200"
+                                    class="transition break-all hover:underline hover:text-gray-800 dark:hover:text-dark-200"
                                 >
                                     {{ $url->destination }}
                                 </a>
@@ -124,11 +123,11 @@
             </div>
 
             <!-- QR Code Box -->
-            <div class="flex flex-col items-center justify-center self-center rounded-2xl border border-gray-200/80 bg-gray-50/70 p-4 dark:border-dark-800 dark:bg-dark-950/50">
-                <div class="overflow-hidden rounded-xl bg-white p-2.5 shadow-2xs ring-1 ring-gray-200/60">
-                    <img class="qrcode h-28 w-28 sm:h-32 sm:w-32" src="{{ $qrCode->getDataUri() }}" alt="QR Code">
+            <div class="flex flex-col self-center items-center justify-center p-4 border border-gray-200/80 dark:border-dark-800 rounded-2xl bg-gray-50/70 dark:bg-dark-950/50">
+                <div class="overflow-hidden p-2.5 rounded-xl bg-white shadow-2xs ring-1 ring-gray-200/60">
+                    <img class="qrcode w-28 sm:w-32 h-28 sm:h-32" src="{{ $qrCode->getDataUri() }}" alt="QR Code">
                 </div>
-                <span class="mt-2 text-[11px] font-medium tracking-wide text-gray-400 uppercase dark:text-dark-500">
+                <span class="mt-2 font-medium text-[11px] tracking-wide uppercase text-gray-400 dark:text-dark-500">
                     QR Code
                 </span>
             </div>
@@ -138,7 +137,7 @@
     <!-- Analytics Section -->
     <div class="mt-6">
         @if ($canManage)
-            <div class="overflow-hidden rounded-lg border border-gray-200/80 bg-white p-5 shadow-xs sm:p-6 dark:border-dark-800 dark:bg-dark-900">
+            <div class="overflow-hidden p-5 sm:p-6 border border-gray-200/80 dark:border-dark-800 rounded-lg bg-white dark:bg-dark-900 shadow-xs">
                 <x-tabs
                     :tabs="['day' => 'Day', 'week' => 'Week', 'month' => 'Month']"
                     activeTabClass="bg-gray-50! dark:bg-dark-800!"
@@ -175,11 +174,11 @@
                                     : 0;
                             @endphp
 
-                            <div class="py-3.5 border-b border-border-200 dark:border-dark-800 last:border-b-0">
+                            <div class="py-3.5 border-b last:border-b-0 border-border-200 dark:border-dark-800">
                                 <div class="flex items-center justify-between gap-4 mb-2">
                                     {{-- Referrer --}}
-                                    <div class="min-w-0 flex items-center gap-3">
-                                        <span class="shrink-0 text-xs tabular-nums text-gray-400 dark:text-dark-500">
+                                    <div class="flex items-center gap-3 min-w-0">
+                                        <span class="shrink-0 tabular-nums text-xs text-gray-400 dark:text-dark-500">
                                             {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
                                         </span>
 
@@ -188,31 +187,31 @@
                                                 href="{{ $referrerData->referer }}"
                                                 target="_blank"
                                                 rel="noopener noreferrer"
-                                                class="truncate text-sm font-medium text-gray-700 hover:text-blue-600 dark:text-dark-200 dark:hover:text-emerald-400 transition-colors"
+                                                class="transition-colors font-medium text-sm truncate text-gray-700 hover:text-blue-600 dark:text-dark-200 dark:hover:text-emerald-400"
                                             >
                                                 {{ Str::limit($referrerData->referer, 60) }}
                                             </a>
                                         @else
-                                            <span class="text-sm font-medium text-gray-500 dark:text-dark-400">
+                                            <span class="font-medium text-sm text-gray-500 dark:text-dark-400">
                                                 Direct / Unknown
                                             </span>
                                         @endif
                                     </div>
 
                                     {{-- Visits --}}
-                                    <div class="shrink-0 flex items-center gap-2">
-                                        <span class="text-sm font-semibold tabular-nums text-gray-900 dark:text-white">
+                                    <div class="flex shrink-0 items-center gap-2">
+                                        <span class="font-semibold tabular-nums text-sm text-gray-900 dark:text-white">
                                             {{ number_format($referrerData->total) }}
                                         </span>
 
-                                        <span class="text-xs tabular-nums text-gray-500 dark:text-dark-400">
+                                        <span class="tabular-nums text-xs text-gray-500 dark:text-dark-400">
                                             {{ $percentage }}%
                                         </span>
                                     </div>
                                 </div>
 
                                 {{-- Progress --}}
-                                <div class="h-1.5 w-full overflow-hidden rounded-full bg-gray-100 dark:bg-dark-800">
+                                <div class="overflow-hidden w-full h-1.5 rounded-full bg-gray-100 dark:bg-dark-800">
                                     <div
                                         class="h-full rounded-full bg-blue-500 dark:bg-emerald-500 transition-all duration-500"
                                         style="width: {{ $percentage }}%"
@@ -239,33 +238,33 @@
                                     : 0;
                             @endphp
 
-                            <div class="py-3.5 border-b border-border-200 dark:border-dark-800 last:border-b-0">
+                            <div class="py-3.5 border-b last:border-b-0 border-border-200 dark:border-dark-800">
                                 <div class="flex items-center justify-between gap-4 mb-2">
                                     {{-- Browser --}}
-                                    <div class="min-w-0 flex items-center gap-3">
-                                        <span class="shrink-0 text-xs tabular-nums text-gray-400 dark:text-dark-500">
+                                    <div class="flex items-center gap-3 min-w-0">
+                                        <span class="shrink-0 tabular-nums text-xs text-gray-400 dark:text-dark-500">
                                             {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
                                         </span>
 
-                                        <span class="truncate text-sm font-medium text-gray-700 dark:text-dark-200">
+                                        <span class="font-medium text-sm truncate text-gray-700 dark:text-dark-200">
                                             {{ $browserData->browser ?: 'Unknown' }}
                                         </span>
                                     </div>
 
                                     {{-- Visits --}}
-                                    <div class="shrink-0 flex items-center gap-2">
-                                        <span class="text-sm font-semibold tabular-nums text-gray-900 dark:text-white">
+                                    <div class="flex shrink-0 items-center gap-2">
+                                        <span class="font-semibold tabular-nums text-sm text-gray-900 dark:text-white">
                                             {{ number_format($browserData->total) }}
                                         </span>
 
-                                        <span class="text-xs tabular-nums text-gray-500 dark:text-dark-400">
+                                        <span class="tabular-nums text-xs text-gray-500 dark:text-dark-400">
                                             {{ $percentage }}%
                                         </span>
                                     </div>
                                 </div>
 
                                 {{-- Progress --}}
-                                <div class="h-1.5 w-full overflow-hidden rounded-full bg-gray-100 dark:bg-dark-800">
+                                <div class="overflow-hidden w-full h-1.5 rounded-full bg-gray-100 dark:bg-dark-800">
                                     <div
                                         class="h-full rounded-full bg-blue-500 dark:bg-emerald-500 transition-all duration-500"
                                         style="width: {{ $percentage }}%"
@@ -292,33 +291,33 @@
                                     : 0;
                             @endphp
 
-                            <div class="py-3.5 border-b border-border-200 dark:border-dark-800 last:border-b-0">
+                            <div class="py-3.5 border-b last:border-b-0 border-border-200 dark:border-dark-800">
                                 <div class="flex items-center justify-between gap-4 mb-2">
                                     {{-- OS --}}
-                                    <div class="min-w-0 flex items-center gap-3">
-                                        <span class="shrink-0 text-xs tabular-nums text-gray-400 dark:text-dark-500">
+                                    <div class="flex items-center gap-3 min-w-0">
+                                        <span class="shrink-0 tabular-nums text-xs text-gray-400 dark:text-dark-500">
                                             {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
                                         </span>
 
-                                        <span class="truncate text-sm font-medium text-gray-700 dark:text-dark-200">
+                                        <span class="font-medium text-sm truncate text-gray-700 dark:text-dark-200">
                                             {{ $osData->os ?: 'Unknown' }}
                                         </span>
                                     </div>
 
                                     {{-- Visits --}}
-                                    <div class="shrink-0 flex items-center gap-2">
-                                        <span class="text-sm font-semibold tabular-nums text-gray-900 dark:text-white">
+                                    <div class="flex shrink-0 items-center gap-2">
+                                        <span class="font-semibold tabular-nums text-sm text-gray-900 dark:text-white">
                                             {{ number_format($osData->total) }}
                                         </span>
 
-                                        <span class="text-xs tabular-nums text-gray-500 dark:text-dark-400">
+                                        <span class="tabular-nums text-xs text-gray-500 dark:text-dark-400">
                                             {{ $percentage }}%
                                         </span>
                                     </div>
                                 </div>
 
                                 {{-- Progress --}}
-                                <div class="h-1.5 w-full overflow-hidden rounded-full bg-gray-100 dark:bg-dark-800">
+                                <div class="overflow-hidden w-full h-1.5 rounded-full bg-gray-100 dark:bg-dark-800">
                                     <div
                                         class="h-full rounded-full bg-blue-500 dark:bg-emerald-500 transition-all duration-500"
                                         style="width: {{ $percentage }}%"
@@ -335,16 +334,16 @@
             </div>
         @else
             <!-- Guest / Unauthorized Notice -->
-            <div class="flex flex-col items-center justify-center rounded-2xl border border-gray-200/80 bg-white px-6 py-10 text-center shadow-xs dark:border-dark-800 dark:bg-dark-900">
-                <div class="flex h-11 w-11 items-center justify-center rounded-xl border border-amber-200/70 bg-amber-50 text-amber-600 dark:border-amber-800/40 dark:bg-amber-950/60 dark:text-amber-400">
+            <div class="flex flex-col items-center justify-center px-6 py-10 border border-gray-200/80 dark:border-dark-800 rounded-2xl bg-white dark:bg-dark-900 shadow-xs text-center">
+                <div class="flex items-center justify-center w-11 h-11 border border-amber-200/70 dark:border-amber-800/40 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400">
                     @svg('icon-chart-line-alt', 'size-5')
                 </div>
-                <h3 class="mt-3 text-sm font-semibold text-gray-900 dark:text-white">
+                <h3 class="mt-3 font-semibold text-sm text-gray-900 dark:text-white">
                     Link Analytics Restricted
                 </h3>
                 <p class="mt-1 max-w-md text-xs leading-relaxed text-gray-500 dark:text-dark-400">
                     If this is a link you created from your account, please
-                    <a href="{{ route('login') }}" class="font-medium text-gray-900 underline underline-offset-4 hover:text-emerald-600 dark:text-white dark:hover:text-emerald-400">log in</a>
+                    <a href="{{ route('login') }}" class="font-medium underline underline-offset-4 text-gray-900 hover:text-emerald-600 dark:text-white dark:hover:text-emerald-400">log in</a>
                     to view detailed click statistics.
                 </p>
             </div>

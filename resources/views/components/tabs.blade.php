@@ -7,7 +7,7 @@
 ])
 
 <div x-data="{ activeTab: '{{ $defaultTab ?? array_key_first($tabs) }}' }">
-    <div class="flex space-x-2 -mb-px ml-2">
+    <div class="flex ml-2 -mb-px space-x-2">
         @foreach ($tabs as $key => $label)
             <button
                 x-on:click="activeTab = '{{ $key }}'"

@@ -1,17 +1,17 @@
 <x-modal name="add-password-modal" maxWidth="md">
     <x-slot:title>
         <div class="flex items-center gap-3">
-            <div class="flex items-center justify-center w-10 h-10 rounded-full bg-emerald-50 text-emerald-600 dark:bg-emerald-900/30 dark:text-emerald-400 shrink-0">
+            <div class="flex shrink-0 items-center justify-center w-10 h-10 rounded-full bg-emerald-50 dark:bg-emerald-900/30 text-emerald-600 dark:text-emerald-400">
                 <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path>
                 </svg>
             </div>
             <div>
-                <h3 class="text-lg font-semibold text-gray-900 dark:text-gray-100 leading-tight">
+                <h3 class="font-semibold text-lg leading-tight text-gray-900 dark:text-gray-100">
                     Protect Link with Password
                 </h3>
-                <p class="text-xs text-gray-500 dark:text-gray-400 mt-0.5">
-                    Target link: <span class="font-mono font-medium text-emerald-600 dark:text-emerald-400 bg-emerald-50 dark:bg-emerald-900/30 px-1.5 py-0.5 rounded">{{ $url->keyword }}</span>
+                <p class="mt-0.5 text-xs text-gray-500 dark:text-gray-400">
+                    Target link: <span class="px-1.5 py-0.5 rounded bg-emerald-50 dark:bg-emerald-900/30 font-mono font-medium text-emerald-600 dark:text-emerald-400">{{ $url->keyword }}</span>
                 </p>
             </div>
         </div>
@@ -38,8 +38,8 @@
     >
         @csrf
 
-        <div class="p-3 text-xs text-blue-800 bg-blue-50 border border-blue-200 rounded-lg dark:bg-blue-900/20 dark:text-blue-300 dark:border-blue-800/50 flex items-start gap-2.5">
-            <svg class="w-4 h-4 text-blue-500 shrink-0 mt-0.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+        <div class="flex items-start gap-2.5 p-3 border border-blue-200 dark:border-blue-800/50 rounded-lg bg-blue-50 dark:bg-blue-900/20 text-xs text-blue-800 dark:text-blue-300">
+            <svg class="shrink-0 mt-0.5 w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
             </svg>
             <span>This link will be locked. Visitors must enter a password before being redirected to the destination URL.</span>
@@ -50,7 +50,7 @@
             <div>
                 <div class="flex items-center justify-between mb-1">
                     <label for="add_password" class="form-label mb-0">Password</label>
-                    <button type="button" @click="generatePassword()" class="text-xs font-medium text-indigo-600 hover:text-indigo-500 dark:text-indigo-400 flex items-center gap-1 transition">
+                    <button type="button" @click="generatePassword()" class="flex items-center gap-1 transition font-medium text-xs text-indigo-600 hover:text-indigo-500 dark:text-indigo-400">
                         <svg class="w-3.5 h-3.5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
                         </svg>
@@ -65,11 +65,11 @@
                            x-model="password"
                            required
                            placeholder="Masukkan kata sandi..."
-                           class="form-input pr-10 w-full">
+                           class="form-input w-full pr-10">
 
                     <button type="button"
                             @click="showPass = !showPass"
-                            class="absolute inset-y-0 right-0 flex items-center pr-3 text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 focus:outline-none">
+                            class="absolute inset-y-0 right-0 flex items-center pr-3 focus:outline-none text-gray-400 hover:text-gray-600 dark:hover:text-gray-300">
                         <svg x-show="!showPass" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
@@ -94,11 +94,11 @@
                            x-model="passwordConfirmation"
                            required
                            placeholder="Ulangi kata sandi..."
-                           class="form-input pr-10 w-full">
+                           class="form-input w-full pr-10">
 
                     <button type="button"
                             @click="showConfirm = !showConfirm"
-                            class="absolute inset-y-0 right-0 flex items-center pr-3 text-gray-400 hover:text-gray-600 dark:hover:text-gray-300 focus:outline-none">
+                            class="absolute inset-y-0 right-0 flex items-center pr-3 focus:outline-none text-gray-400 hover:text-gray-600 dark:hover:text-gray-300">
                         <svg x-show="!showConfirm" class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"></path>
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.458 12C3.732 7.943 7.523 5 12 5c4.478 0 8.268 2.943 9.542 7-1.274 4.057-5.064 7-9.542 7-4.477 0-8.268-2.943-9.542-7z"></path>
