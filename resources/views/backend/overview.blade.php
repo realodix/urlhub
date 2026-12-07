@@ -357,9 +357,8 @@
                                     </div>
 
                                     <p class="mt-1 text-xs text-gray-400 dark:text-dark-500">
-                                        Created by
-                                        <a
-                                            href="{{ route('dboard.allurl.u-user', $url->author) }}"
+                                        by
+                                        <a href="{{ route('dboard.allurl.u-user', $url->author) }}"
                                             class="text-gray-500 hover:text-blue-600 dark:text-dark-400 dark:hover:text-emerald-400"
                                         >
                                             {{ $url->author->name }}
