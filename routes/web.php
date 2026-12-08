@@ -9,7 +9,7 @@ use App\Http\Controllers\LinkPasswordController;
 use App\Http\Controllers\RedirectController;
 use Illuminate\Support\Facades\Route;
 
-Route::view('/', 'frontend.homepage')->name('home');
+Route::view('/', 'public.homepage')->name('home');
 Route::post('/shorten', [LinkController::class, 'create'])->name('link.create');
 Route::get('/+{url:keyword}', [LinkController::class, 'showDetail'])
     ->name('link_detail')

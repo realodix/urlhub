@@ -15,7 +15,7 @@ class SettingsPageTest extends TestCase
         $this->actingAs($this->adminUser())
             ->get(route('dboard.settings'))
             ->assertOk()
-            ->assertViewIs('backend.settings');
+            ->assertViewIs('admin.settings');
     }
 
     #[PHPUnit\Test]

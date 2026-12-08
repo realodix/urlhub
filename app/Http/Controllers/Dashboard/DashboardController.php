@@ -33,7 +33,7 @@ class DashboardController extends Controller implements HasMiddleware
      */
     public function view()
     {
-        return view('backend.dashboard', [
+        return view('admin.dashboard', [
             'url' => app(Url::class),
         ]);
     }
@@ -45,7 +45,7 @@ class DashboardController extends Controller implements HasMiddleware
      */
     public function allUrlView()
     {
-        return view('backend.url-list');
+        return view('admin.url-list');
     }
 
     /**
@@ -55,7 +55,7 @@ class DashboardController extends Controller implements HasMiddleware
      */
     public function overview()
     {
-        return view('backend.overview', [
+        return view('admin.overview', [
             'url' => app(Url::class),
             'user' => app(User::class),
             'visit' => app(Visit::class),
@@ -75,7 +75,7 @@ class DashboardController extends Controller implements HasMiddleware
     {
         Gate::authorize('authorOrAdmin', $user);
 
-        return view('backend.overview_peruser', [
+        return view('admin.overview_peruser', [
             'user' => $user,
             'url' => app(Url::class),
             'linkService' => app(LinkService::class),
@@ -90,7 +90,7 @@ class DashboardController extends Controller implements HasMiddleware
      */
     public function userLinkView(string $author)
     {
-        return view('backend.url-list-by-user', [
+        return view('admin.url-list-by-user', [
             'author' => $author,
         ]);
     }
@@ -102,7 +102,7 @@ class DashboardController extends Controller implements HasMiddleware
      */
     public function restrictedLinkView()
     {
-        return view('backend.url-list-restricted');
+        return view('admin.url-list-restricted');
     }
 
     /**
@@ -114,7 +114,7 @@ class DashboardController extends Controller implements HasMiddleware
     {
         Gate::authorize('authorOrAdmin', $user);
 
-        return view('backend.url-list-restricted', [
+        return view('admin.url-list-restricted', [
             'author' => $user,
         ]);
     }
@@ -126,7 +126,7 @@ class DashboardController extends Controller implements HasMiddleware
      */
     public function aboutView()
     {
-        return view('backend.about', [
+        return view('admin.about', [
             'keyGenService' => app(KeyGeneratorService::class),
             'blockedStringService' => app(BlockedStringService::class),
         ]);

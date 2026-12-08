@@ -18,7 +18,7 @@ class SettingController extends Controller implements HasMiddleware
      */
     public function view(GeneralSettings $settings)
     {
-        return view('backend.settings', ['settings' => $settings]);
+        return view('admin.settings', ['settings' => $settings]);
     }
 
     /**
