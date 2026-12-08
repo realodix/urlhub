@@ -1,4 +1,4 @@
-@extends('layouts.backend')
+@extends('layouts.admin')
 
 @section('title', 'Edit "'.$url->keyword.'" ‹ '.str()->title(auth()->user()->name))
 @section('content')
@@ -427,9 +427,9 @@
 
     {{-- Password Modals (kept outside the main form) --}}
     @if(!$url->isProtected())
-        @include('backend.linkpassword.create')
+        @include('admin.linkpassword.create')
     @else
-        @include('backend.linkpassword.edit')
+        @include('admin.linkpassword.edit')
 
         <x-modal name="remove-password-modal" maxWidth="md">
             <x-slot:title>Remove Password for <span class="font-semibold dark:text-emerald-500">{{ $url->keyword }}</span></x-slot:title>

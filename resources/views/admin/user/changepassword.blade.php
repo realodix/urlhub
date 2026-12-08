@@ -1,4 +1,4 @@
-@extends('layouts.backend')
+@extends('layouts.admin')
 
 @section('title', 'Change User Password "'.$user->name.'" ‹ '.str()->title(auth()->user()->name))
 @section('content')

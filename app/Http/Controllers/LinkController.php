@@ -85,7 +85,7 @@ class LinkController extends Controller implements HasMiddleware
             'updatedAt' => $url->updated_at->inUserTz(),
         ];
 
-        return view('backend.edit', $data);
+        return view('admin.edit', $data);
     }
 
     /**

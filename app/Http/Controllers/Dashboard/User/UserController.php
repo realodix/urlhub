@@ -23,7 +23,7 @@ class UserController extends Controller implements HasMiddleware
      */
     public function view()
     {
-        return view('backend.user.index');
+        return view('admin.user.index');
     }
 
     /**
@@ -33,7 +33,7 @@ class UserController extends Controller implements HasMiddleware
      */
     public function create()
     {
-        return view('backend.user.create');
+        return view('admin.user.create');
     }
 
     /**
@@ -80,7 +80,7 @@ class UserController extends Controller implements HasMiddleware
                 'class' => 'form-input',
             ]);
 
-        return view('backend.user.account', [
+        return view('admin.user.account', [
             'user' => $user,
             'timezoneList' => $tzList,
         ]);
@@ -145,6 +145,6 @@ class UserController extends Controller implements HasMiddleware
     {
         Gate::authorize('forceDelete', $user);
 
-        return view('backend.user.delete-confirm', ['user' => $user]);
+        return view('admin.user.delete-confirm', ['user' => $user]);
     }
 }

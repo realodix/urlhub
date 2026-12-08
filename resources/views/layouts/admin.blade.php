@@ -13,7 +13,7 @@
     @vite(['resources/css/main.css', 'resources/js/app.js'])
 </head>
 
-<body class="backend">
+<body class="admin">
     @include('partials.header')
 
     <main>

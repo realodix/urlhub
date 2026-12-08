@@ -22,7 +22,7 @@ class ChangePasswordController extends Controller
     {
         Gate::authorize('authorOrAdmin', $user);
 
-        return view('backend.user.changepassword', ['user' => $user]);
+        return view('admin.user.changepassword', ['user' => $user]);
     }
 
     /**
