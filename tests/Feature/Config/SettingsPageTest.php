@@ -18,7 +18,6 @@ class SettingsPageTest extends TestCase
             ->assertViewIs('admin.settings');
     }
 
-
     #[PHPUnit\Test]
     public function access_Page_BasicUser_WillBeForbidden(): void
     {
