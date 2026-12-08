@@ -64,7 +64,7 @@ class LinkController extends Controller implements HasMiddleware
             'qrCode' => app(GenerateQrCode::class)->handle($url->short_url),
         ];
 
-        return view('frontend.short', $data);
+        return view('public.short', $data);
     }
 
     /**
@@ -157,7 +157,7 @@ class LinkController extends Controller implements HasMiddleware
             return to_route('link_detail', $url->keyword);
         }
 
-        return view('frontend.link-password', ['url' => $url]);
+        return view('public.link-password', ['url' => $url]);
     }
 
     /**
@@ -187,6 +187,6 @@ class LinkController extends Controller implements HasMiddleware
             return to_route('link_detail', $url->keyword);
         }
 
-        return view('frontend.link-expired', ['url' => $url]);
+        return view('public.link-expired', ['url' => $url]);
     }
 }

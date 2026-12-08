@@ -1,6 +1,6 @@
-@extends('layouts.frontend')
+@extends('layouts.public')
 
-@section('css_class', 'frontend home')
+@section('css_class', 'public home')
 @section('content')
 <div class="relative flex overflow-hidden isolate items-center justify-center min-h-[calc(100vh-8rem)] px-4 sm:px-6 lg:px-8 py-14">
     {{-- Subtle Grid & Warm Ambient Glow --}}

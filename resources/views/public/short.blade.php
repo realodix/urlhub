@@ -1,6 +1,6 @@
-@extends('layouts.frontend')
+@extends('layouts.public')
 
-@section('css_class', 'frontend view_short')
+@section('css_class', 'public view_short')
 @section('content')
 @php
     $canManage = auth()->check() && (auth()->user()->id === $url->user_id || auth()->user()->hasRole('admin'));

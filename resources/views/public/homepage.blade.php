@@ -1,6 +1,6 @@
-@extends('layouts.frontend')
+@extends('layouts.public')
 
-@section('css_class', 'frontend home')
+@section('css_class', 'public home')
 @section('content')
 <div class="relative overflow-hidden isolate pt-14 sm:pt-24 pb-24 sm:pb-32">
     {{-- Background Decorative Elements (Subtle Grid + Ambient Glow) --}}
