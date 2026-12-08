@@ -64,7 +64,7 @@
                            id="add_password"
                            x-model="password"
                            required
-                           placeholder="Masukkan kata sandi..."
+                           placeholder="Enter new password"
                            class="form-input w-full pr-10">
 
                     <button type="button"
@@ -93,7 +93,7 @@
                            id="add_password_confirmation"
                            x-model="passwordConfirmation"
                            required
-                           placeholder="Ulangi kata sandi..."
+                           placeholder="Retype the new password"
                            class="form-input w-full pr-10">
 
                     <button type="button"

@@ -64,7 +64,7 @@
                                    x-model="newPassword"
                                    name="new_password"
                                    required
-                                   placeholder="Enter or generate a new password"
+                                   placeholder="Enter new password"
                                    class="form-input block mt-1 pr-10">
                             <div class="flex items-center pr-3 text-sm leading-5 absolute inset-y-0 right-0 cursor-pointer">
                                 <x-icon-eye-slash x-on:click="show=!show" x-bind:class="{'hidden!': !show, 'block': show}" />

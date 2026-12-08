@@ -69,7 +69,7 @@
 
                 <div class="relative">
                     <input :type="showPass ? 'text' : 'password'" name="password" id="password" x-model="password"
-                        required placeholder="Masukkan kata sandi baru..." class="form-input w-full pr-10">
+                        required placeholder="Enter new password" class="form-input w-full pr-10">
 
                     <button type="button" @click="showPass = !showPass"
                         class="absolute inset-y-0 right-0 flex items-center pr-3 focus:outline-none text-gray-400 hover:text-gray-600 dark:hover:text-gray-300">
@@ -99,7 +99,7 @@
                 <div class="relative">
                     <input :type="showConfirm ? 'text' : 'password'" name="password_confirmation"
                         id="password_confirmation" x-model="passwordConfirmation" required
-                        placeholder="Ulangi kata sandi baru..." class="form-input w-full pr-10">
+                        placeholder="Retype the new password" class="form-input w-full pr-10">
 
                     <button type="button" @click="showConfirm = !showConfirm"
                         class="absolute inset-y-0 right-0 flex items-center pr-3 focus:outline-none text-gray-400 hover:text-gray-600 dark:hover:text-gray-300">
