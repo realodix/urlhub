@@ -5,16 +5,16 @@
 <div class="container-alt max-w-340">
     <div class="gird-cols-1 grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 mb-8">
         <!-- Card 1: Links -->
-        <div class="group relative overflow-hidden p-4 border border-gray-200/80 hover:border-gray-300 dark:border-neutral-800 dark:hover:border-neutral-700 rounded-2xl bg-white dark:bg-neutral-900 shadow-xs duration-200">
+        <div class="group relative overflow-hidden p-4 border border-neutral-200/80 hover:border-neutral-300 dark:border-neutral-800 dark:hover:border-neutral-700 rounded-2xl bg-white dark:bg-neutral-900 shadow-xs duration-200">
             <!-- Subtle decorative background glow -->
             <div class="absolute -top-7 -right-7 w-24 h-24 rounded-full bg-emerald-500/5 dark:bg-emerald-400/10 group-hover:scale-125 transition-transform duration-300 pointer-events-none"></div>
 
             <div class="flex items-start justify-between">
                 <div>
-                    <p class="font-medium text-sm text-gray-500 dark:text-neutral-400">
+                    <p class="font-medium text-sm text-neutral-500 dark:text-neutral-400">
                         Links
                     </p>
-                    <p class="mt-2 font-bold text-2xl tracking-tight text-gray-900 dark:text-white">
+                    <p class="mt-2 font-bold text-2xl tracking-tight text-neutral-900 dark:text-white">
                         {{ n_abb(auth()->user()->urls()->count()) }}
                     </p>
                 </div>
@@ -23,23 +23,23 @@
                 </div>
             </div>
 
-            <div class="flex items-center gap-1.5 mt-4 pt-3 border-t border-gray-100 dark:border-neutral-800 text-xs text-gray-500 dark:text-neutral-400">
+            <div class="flex items-center gap-1.5 mt-4 pt-3 border-t border-neutral-200 dark:border-neutral-800 text-xs text-neutral-500 dark:text-neutral-400">
                 <span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
                 <span>Your shortened URLs</span>
             </div>
         </div>
 
         <!-- Card 2: Visits -->
-        <div class="group relative overflow-hidden p-4 border border-gray-200/80 hover:border-gray-300 dark:border-neutral-800 dark:hover:border-neutral-700 rounded-2xl bg-white dark:bg-neutral-900 shadow-xs duration-200">
+        <div class="group relative overflow-hidden p-4 border border-neutral-200/80 hover:border-neutral-300 dark:border-neutral-800 dark:hover:border-neutral-700 rounded-2xl bg-white dark:bg-neutral-900 shadow-xs duration-200">
             <!-- Subtle decorative background glow -->
             <div class="absolute -top-7 -right-7 w-24 h-24 rounded-full bg-amber-500/5 dark:bg-amber-400/10 group-hover:scale-125 transition-transform duration-300 pointer-events-none"></div>
 
             <div class="flex items-start justify-between">
                 <div>
-                    <p class="font-medium text-sm text-gray-500 dark:text-neutral-400">
+                    <p class="font-medium text-sm text-neutral-500 dark:text-neutral-400">
                         Visits
                     </p>
-                    <p class="mt-2 font-bold text-2xl tracking-tight text-gray-900 dark:text-white">
+                    <p class="mt-2 font-bold text-2xl tracking-tight text-neutral-900 dark:text-white">
                         {{ n_abb(auth()->user()->visits()->count()) }}
                     </p>
                 </div>
@@ -48,23 +48,23 @@
                 </div>
             </div>
 
-            <div class="flex items-center gap-1.5 mt-4 pt-3 border-t border-gray-100 dark:border-neutral-800 text-xs text-gray-500 dark:text-neutral-400">
+            <div class="flex items-center gap-1.5 mt-4 pt-3 border-t border-neutral-200 dark:border-neutral-800 text-xs text-neutral-500 dark:text-neutral-400">
                 <span class="inline-block w-1.5 h-1.5 rounded-full bg-amber-500"></span>
                 <span>Total clicks on your links</span>
             </div>
         </div>
 
         <!-- Card 3: Visitors -->
-        <div class="group relative overflow-hidden p-4 border border-gray-200/80 hover:border-gray-300 dark:border-neutral-800 dark:hover:border-neutral-700 rounded-2xl bg-white dark:bg-neutral-900 shadow-xs duration-200">
+        <div class="group relative overflow-hidden p-4 border border-neutral-200/80 hover:border-neutral-300 dark:border-neutral-800 dark:hover:border-neutral-700 rounded-2xl bg-white dark:bg-neutral-900 shadow-xs duration-200">
             <!-- Subtle decorative background glow -->
             <div class="absolute -top-7 -right-7 w-24 h-24 rounded-full bg-blue-500/5 dark:bg-blue-400/10 group-hover:scale-125 transition-transform duration-300 pointer-events-none"></div>
 
             <div class="flex items-start justify-between">
                 <div>
-                    <p class="font-medium text-sm text-gray-500 dark:text-neutral-400">
+                    <p class="font-medium text-sm text-neutral-500 dark:text-neutral-400">
                         Visitors
                     </p>
-                    <p class="mt-2 font-bold text-2xl tracking-tight text-gray-900 dark:text-white">
+                    <p class="mt-2 font-bold text-2xl tracking-tight text-neutral-900 dark:text-white">
                         {{ n_abb(auth()->user()->visits()->distinct('visits.user_uid')->count()) }}
                     </p>
                 </div>
@@ -73,7 +73,7 @@
                 </div>
             </div>
 
-            <div class="flex items-center gap-1.5 mt-4 pt-3 border-t border-gray-100 dark:border-neutral-800 text-xs text-gray-500 dark:text-neutral-400">
+            <div class="flex items-center gap-1.5 mt-4 pt-3 border-t border-neutral-200 dark:border-neutral-800 text-xs text-neutral-500 dark:text-neutral-400">
                 <span class="inline-block w-1.5 h-1.5 rounded-full bg-blue-500"></span>
                 <span>Unique visitors reached</span>
             </div>
@@ -105,18 +105,18 @@
     {{-- First Row: Visited URLs & Referrers --}}
     <div class="grid grid-cols-1 lg:grid-cols-[3fr_2fr] gap-5">
         {{-- Visited URLs --}}
-        <div class="border border-gray-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
-            <div class="flex items-center justify-between px-5 py-4 border-b border-gray-100 dark:border-dark-800">
+        <div class="border border-neutral-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-100 dark:border-dark-800">
                 <div>
-                    <h2 class="font-semibold text-sm text-gray-900 dark:text-white">
+                    <h2 class="font-semibold text-sm text-neutral-900 dark:text-white">
                         Visited URLs
                     </h2>
-                    <p class="mt-1 text-xs text-gray-500 dark:text-dark-400">
+                    <p class="mt-1 text-xs text-neutral-500 dark:text-dark-400">
                         Most visited short links
                     </p>
                 </div>
 
-                <span class="text-xs text-gray-400 dark:text-dark-500">
+                <span class="text-xs text-neutral-400 dark:text-dark-500">
                     Top links
                 </span>
             </div>
@@ -129,10 +129,10 @@
                             : 0;
                     @endphp
 
-                    <div class="group px-3 py-3 rounded-lg hover:bg-gray-50 dark:hover:bg-dark-800/50 transition-colors">
+                    <div class="group px-3 py-3 rounded-lg hover:bg-neutral-50 dark:hover:bg-dark-800/50 transition-colors">
                         <div class="flex items-center justify-between gap-4">
                             <div class="flex items-center gap-3 min-w-0">
-                                <span class="shrink-0 w-5 tabular-nums text-xs text-gray-400 dark:text-dark-500">
+                                <span class="shrink-0 w-5 tabular-nums text-xs text-neutral-400 dark:text-dark-500">
                                     {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
                                 </span>
 
@@ -141,37 +141,37 @@
                                         <a
                                             href="{{ $url->short_url }}"
                                             target="_blank"
-                                            class="font-medium text-sm truncate text-gray-900 hover:text-emerald-600 dark:text-white dark:hover:text-emerald-400"
+                                            class="font-medium text-sm truncate text-neutral-900 hover:text-emerald-600 dark:text-white dark:hover:text-emerald-400"
                                         >
                                             {{ $url->keyword }}
                                         </a>
 
                                         <a
                                             href="{{ route('link.edit', $url) }}"
-                                            class="shrink-0 opacity-0 group-hover:opacity-100 transition-opacity text-xs text-gray-400 hover:text-gray-700 dark:hover:text-dark-200"
+                                            class="shrink-0 opacity-0 group-hover:opacity-100 transition-opacity text-xs text-neutral-400 hover:text-neutral-700 dark:hover:text-dark-200"
                                         >
                                             Edit
                                         </a>
                                     </div>
 
-                                    <p class="mt-0.5 text-xs truncate text-gray-500 dark:text-dark-400" title="{{ $url->destination }}">
+                                    <p class="mt-0.5 text-xs truncate text-neutral-500 dark:text-dark-400" title="{{ $url->destination }}">
                                         {{ Str::limit($url->destination, 55) }}
                                     </p>
                                 </div>
                             </div>
 
                             <div class="flex shrink-0 items-center gap-3 tabular-nums text-right">
-                                <span class="font-medium text-sm text-gray-900 dark:text-white">
+                                <span class="font-medium text-sm text-neutral-900 dark:text-white">
                                     {{ number_format($url->visits_count) }}
                                 </span>
 
-                                <span class="w-10 text-xs text-gray-400 dark:text-dark-500">
+                                <span class="w-10 text-xs text-neutral-400 dark:text-dark-500">
                                     {{ $percentage }}%
                                 </span>
                             </div>
                         </div>
 
-                        <div class="overflow-hidden mt-2 ml-8 h-1 rounded-full bg-gray-100 dark:bg-dark-800">
+                        <div class="overflow-hidden mt-2 ml-8 h-1 rounded-full bg-neutral-100 dark:bg-dark-800">
                             <div
                                 class="h-full rounded-full bg-emerald-500/80 transition-all duration-300"
                                 style="width: {{ min($percentage, 100) }}%"
@@ -180,10 +180,10 @@
                     </div>
                 @empty
                     <div class="flex flex-col items-center justify-center h-40 text-center">
-                        <p class="text-sm text-gray-500 dark:text-dark-400">
+                        <p class="text-sm text-neutral-500 dark:text-dark-400">
                             No visit data yet
                         </p>
-                        <p class="mt-1 text-xs text-gray-400 dark:text-dark-500">
+                        <p class="mt-1 text-xs text-neutral-400 dark:text-dark-500">
                             Share your links to start tracking clicks.
                         </p>
                     </div>
@@ -192,18 +192,18 @@
         </div>
 
         {{-- Referrers --}}
-        <div class="border border-gray-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
-            <div class="flex items-center justify-between px-5 py-4 border-b border-gray-100 dark:border-dark-800">
+        <div class="border border-neutral-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-100 dark:border-dark-800">
                 <div>
-                    <h2 class="font-semibold text-sm text-gray-900 dark:text-white">
+                    <h2 class="font-semibold text-sm text-neutral-900 dark:text-white">
                         Referrers
                     </h2>
-                    <p class="mt-1 text-xs text-gray-500 dark:text-dark-400">
+                    <p class="mt-1 text-xs text-neutral-500 dark:text-dark-400">
                         Where your visitors come from
                     </p>
                 </div>
 
-                <span class="text-xs text-gray-400 dark:text-dark-500">
+                <span class="text-xs text-neutral-400 dark:text-dark-500">
                     Sources
                 </span>
             </div>
@@ -216,10 +216,10 @@
                             : 0;
                     @endphp
 
-                    <div class="px-3 py-3 rounded-lg hover:bg-gray-50 dark:hover:bg-dark-800/50 transition-colors">
+                    <div class="px-3 py-3 rounded-lg hover:bg-neutral-50 dark:hover:bg-dark-800/50 transition-colors">
                         <div class="flex items-center justify-between gap-3">
                             <div class="flex items-center gap-3 min-w-0">
-                                <span class="shrink-0 w-5 tabular-nums text-xs text-gray-400 dark:text-dark-500">
+                                <span class="shrink-0 w-5 tabular-nums text-xs text-neutral-400 dark:text-dark-500">
                                     {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
                                 </span>
 
@@ -229,12 +229,12 @@
                                             href="{{ $referrerData->referer }}"
                                             target="_blank"
                                             title="{{ $referrerData->referer }}"
-                                            class="block font-medium text-sm truncate text-gray-800 hover:text-emerald-600 dark:text-dark-200 dark:hover:text-emerald-400"
+                                            class="block font-medium text-sm truncate text-neutral-800 hover:text-emerald-600 dark:text-dark-200 dark:hover:text-emerald-400"
                                         >
                                             {{ Str::limit($referrerData->referer, 42) }}
                                         </a>
                                     @else
-                                        <span class="font-medium text-sm text-gray-500 dark:text-dark-400">
+                                        <span class="font-medium text-sm text-neutral-500 dark:text-dark-400">
                                             Direct / Unknown
                                         </span>
                                     @endif
@@ -242,17 +242,17 @@
                             </div>
 
                             <div class="flex shrink-0 items-center gap-3 tabular-nums text-right">
-                                <span class="font-medium text-sm text-gray-900 dark:text-white">
+                                <span class="font-medium text-sm text-neutral-900 dark:text-white">
                                     {{ number_format($referrerData->total) }}
                                 </span>
 
-                                <span class="w-10 text-xs text-gray-400 dark:text-dark-500">
+                                <span class="w-10 text-xs text-neutral-400 dark:text-dark-500">
                                     {{ $percentage }}%
                                 </span>
                             </div>
                         </div>
 
-                        <div class="overflow-hidden mt-2 ml-8 h-1 rounded-full bg-gray-100 dark:bg-dark-800">
+                        <div class="overflow-hidden mt-2 ml-8 h-1 rounded-full bg-neutral-100 dark:bg-dark-800">
                             <div
                                 class="h-full rounded-full bg-amber-400/80 transition-all duration-300"
                                 style="width: {{ min($percentage, 100) }}%"
@@ -261,10 +261,10 @@
                     </div>
                 @empty
                     <div class="flex flex-col items-center justify-center h-40 text-center">
-                        <p class="text-sm text-gray-500 dark:text-dark-400">
+                        <p class="text-sm text-neutral-500 dark:text-dark-400">
                             No referrer data yet
                         </p>
-                        <p class="mt-1 text-xs text-gray-400 dark:text-dark-500">
+                        <p class="mt-1 text-xs text-neutral-400 dark:text-dark-500">
                             Traffic sources will appear here once visited.
                         </p>
                     </div>
@@ -276,18 +276,18 @@
     {{-- Second Row: Browsers & Operating Systems --}}
     <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-5">
         {{-- Browsers --}}
-        <div class="border border-gray-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
-            <div class="flex items-center justify-between px-5 py-4 border-b border-gray-100 dark:border-dark-800">
+        <div class="border border-neutral-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-100 dark:border-dark-800">
                 <div>
-                    <h2 class="font-semibold text-sm text-gray-900 dark:text-white">
+                    <h2 class="font-semibold text-sm text-neutral-900 dark:text-white">
                         Browsers
                     </h2>
-                    <p class="mt-1 text-xs text-gray-500 dark:text-dark-400">
+                    <p class="mt-1 text-xs text-neutral-500 dark:text-dark-400">
                         Browsers used by your visitors
                     </p>
                 </div>
 
-                <span class="text-xs text-gray-400 dark:text-dark-500">
+                <span class="text-xs text-neutral-400 dark:text-dark-500">
                     Clients
                 </span>
             </div>
@@ -300,30 +300,30 @@
                             : 0;
                     @endphp
 
-                    <div class="px-3 py-3 rounded-lg hover:bg-gray-50 dark:hover:bg-dark-800/50 transition-colors">
+                    <div class="px-3 py-3 rounded-lg hover:bg-neutral-50 dark:hover:bg-dark-800/50 transition-colors">
                         <div class="flex items-center justify-between gap-3">
                             <div class="flex items-center gap-3 min-w-0">
-                                <span class="shrink-0 w-5 tabular-nums text-xs text-gray-400 dark:text-dark-500">
+                                <span class="shrink-0 w-5 tabular-nums text-xs text-neutral-400 dark:text-dark-500">
                                     {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
                                 </span>
 
-                                <span class="font-medium text-sm truncate text-gray-800 dark:text-dark-200">
+                                <span class="font-medium text-sm truncate text-neutral-800 dark:text-dark-200">
                                     {{ $browserData->browser ?: 'Unknown' }}
                                 </span>
                             </div>
 
                             <div class="flex shrink-0 items-center gap-3 tabular-nums text-right">
-                                <span class="font-medium text-sm text-gray-900 dark:text-white">
+                                <span class="font-medium text-sm text-neutral-900 dark:text-white">
                                     {{ number_format($browserData->total) }}
                                 </span>
 
-                                <span class="w-10 text-xs text-gray-400 dark:text-dark-500">
+                                <span class="w-10 text-xs text-neutral-400 dark:text-dark-500">
                                     {{ $percentage }}%
                                 </span>
                             </div>
                         </div>
 
-                        <div class="overflow-hidden mt-2 ml-8 h-1 rounded-full bg-gray-100 dark:bg-dark-800">
+                        <div class="overflow-hidden mt-2 ml-8 h-1 rounded-full bg-neutral-100 dark:bg-dark-800">
                             <div
                                 class="h-full rounded-full bg-indigo-400/80 transition-all duration-300"
                                 style="width: {{ min($percentage, 100) }}%"
@@ -332,10 +332,10 @@
                     </div>
                 @empty
                     <div class="flex flex-col items-center justify-center h-40 text-center">
-                        <p class="text-sm text-gray-500 dark:text-dark-400">
+                        <p class="text-sm text-neutral-500 dark:text-dark-400">
                             No browser data yet
                         </p>
-                        <p class="mt-1 text-xs text-gray-400 dark:text-dark-500">
+                        <p class="mt-1 text-xs text-neutral-400 dark:text-dark-500">
                             Visitor browser stats will appear here.
                         </p>
                     </div>
@@ -344,18 +344,18 @@
         </div>
 
         {{-- Operating Systems --}}
-        <div class="border border-gray-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
-            <div class="flex items-center justify-between px-5 py-4 border-b border-gray-100 dark:border-dark-800">
+        <div class="border border-neutral-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-100 dark:border-dark-800">
                 <div>
-                    <h2 class="font-semibold text-sm text-gray-900 dark:text-white">
+                    <h2 class="font-semibold text-sm text-neutral-900 dark:text-white">
                         Operating Systems
                     </h2>
-                    <p class="mt-1 text-xs text-gray-500 dark:text-dark-400">
+                    <p class="mt-1 text-xs text-neutral-500 dark:text-dark-400">
                         Platforms used by your visitors
                     </p>
                 </div>
 
-                <span class="text-xs text-gray-400 dark:text-dark-500">
+                <span class="text-xs text-neutral-400 dark:text-dark-500">
                     Platforms
                 </span>
             </div>
@@ -368,30 +368,30 @@
                             : 0;
                     @endphp
 
-                    <div class="px-3 py-3 rounded-lg hover:bg-gray-50 dark:hover:bg-dark-800/50 transition-colors">
+                    <div class="px-3 py-3 rounded-lg hover:bg-neutral-50 dark:hover:bg-dark-800/50 transition-colors">
                         <div class="flex items-center justify-between gap-3">
                             <div class="flex items-center gap-3 min-w-0">
-                                <span class="shrink-0 w-5 tabular-nums text-xs text-gray-400 dark:text-dark-500">
+                                <span class="shrink-0 w-5 tabular-nums text-xs text-neutral-400 dark:text-dark-500">
                                     {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
                                 </span>
 
-                                <span class="font-medium text-sm truncate text-gray-800 dark:text-dark-200">
+                                <span class="font-medium text-sm truncate text-neutral-800 dark:text-dark-200">
                                     {{ $osData->os ?: 'Unknown' }}
                                 </span>
                             </div>
 
                             <div class="flex shrink-0 items-center gap-3 tabular-nums text-right">
-                                <span class="font-medium text-sm text-gray-900 dark:text-white">
+                                <span class="font-medium text-sm text-neutral-900 dark:text-white">
                                     {{ number_format($osData->total) }}
                                 </span>
 
-                                <span class="w-10 text-xs text-gray-400 dark:text-dark-500">
+                                <span class="w-10 text-xs text-neutral-400 dark:text-dark-500">
                                     {{ $percentage }}%
                                 </span>
                             </div>
                         </div>
 
-                        <div class="overflow-hidden mt-2 ml-8 h-1 rounded-full bg-gray-100 dark:bg-dark-800">
+                        <div class="overflow-hidden mt-2 ml-8 h-1 rounded-full bg-neutral-100 dark:bg-dark-800">
                             <div
                                 class="h-full rounded-full bg-blue-400/80 transition-all duration-300"
                                 style="width: {{ min($percentage, 100) }}%"
@@ -400,10 +400,10 @@
                     </div>
                 @empty
                     <div class="flex flex-col items-center justify-center h-40 text-center">
-                        <p class="text-sm text-gray-500 dark:text-dark-400">
+                        <p class="text-sm text-neutral-500 dark:text-dark-400">
                             No OS data yet
                         </p>
-                        <p class="mt-1 text-xs text-gray-400 dark:text-dark-500">
+                        <p class="mt-1 text-xs text-neutral-400 dark:text-dark-500">
                             Visitor platform stats will appear here.
                         </p>
                     </div>

@@ -18,7 +18,7 @@
                 @svg('icon-sign-warning', 'size-5!')
                 <span class="text-xs/4 font-medium">Warning</span>
             </p>
-            <ul class="text-slate-600 dark:text-dark-400">
+            <ul class="text-neutral-600 dark:text-neutral-400">
                 @if ($env !== 'production')
                     <li>The environment was expected to be <span class="env_value env_value_expected">production</span>, but actually was <span class="env_value env_value_actual">{{ $env }}</span>.</li>
                 @endif
@@ -30,11 +30,11 @@
         @endif
 
         <div class="card card-master overflow-hidden">
-            <div class="grid grid-cols-1 md:grid-cols-[1.5fr_1fr_1fr] md:divide-x divide-y divide-slate-200/80 md:divide-y-0 dark:divide-dark-800">
+            <div class="grid grid-cols-1 md:grid-cols-[1.5fr_1fr_1fr] md:divide-x divide-y divide-neutral-200/80 md:divide-y-0 dark:divide-neutral-800">
                 <div class="flex items-center justify-between p-4 sm:px-6">
                     <div>
-                        <p class="font-medium text-xs text-slate-500 dark:text-slate-400">UrlHub</p>
-                        <p class="font-mono font-bold text-lg tracking-tight text-slate-800 dark:text-slate-100">
+                        <p class="font-medium text-xs text-neutral-500 dark:text-neutral-400">UrlHub</p>
+                        <p class="font-mono font-bold text-lg tracking-tight text-neutral-800 dark:text-neutral-100">
                             {{ $appVersion }}
                         </p>
                     </div>
@@ -52,8 +52,8 @@
                     @endif
                 </div>
 
-                <a href="https://www.php.net/ChangeLog-8.php#{{ phpversion() }}" target="_blank" class="group flex items-center gap-3.5 p-4 sm:px-6 hover:bg-linear-to-br hover:from-white dark:hover:from-dark-900 hover:via-white dark:hover:via-dark-900 hover:to-indigo-50/40 dark:hover:to-indigo-950/20 transition-colors">
-                    <span class="relative flex overflow-hidden isolate shrink-0 items-center justify-center size-10 rounded-xl bg-linear-to-b shadow-[inset_0_1px_0_rgb(255_255_255/0.9)] dark:shadow-[inset_0_1px_0_rgb(255_255_255/0.06)] ring-inset ring-1 ring-slate-200/80 dark:ring-dark-700">
+                <a href="https://www.php.net/ChangeLog-8.php#{{ phpversion() }}" target="_blank" class="group flex items-center gap-3.5 p-4 sm:px-6 hover:bg-linear-to-br hover:from-white dark:hover:from-neutral-900 hover:via-white dark:hover:via-neutral-900 hover:to-indigo-50/40 dark:hover:to-indigo-950/20 transition-colors">
+                    <span class="relative flex overflow-hidden isolate shrink-0 items-center justify-center size-10 rounded-xl bg-linear-to-b shadow-[inset_0_1px_0_rgb(255_255_255/0.9)] dark:shadow-[inset_0_1px_0_rgb(255_255_255/0.06)] ring-inset ring-1 ring-neutral-200/80 dark:ring-neutral-700">
                         <span aria-hidden="true" class="-z-10 absolute inset-0 bg-radial-[circle_at_50%_75%] from-[#777bb4]/22 to-transparent to-70%"></span>
                         <div class="text-[#777bb4]">
                             <svg role="img" viewBox="0 0 24 24" class="size-6" aria-label="PHP">
@@ -62,15 +62,15 @@
                         </div>
                     </span>
                     <div>
-                        <p class="text-xs text-slate-500 dark:text-slate-400">PHP</p>
-                        <p class="transition-colors font-semibold text-sm text-slate-800 group-hover:text-[#4f5b93] dark:text-slate-200 group-hover:dark:text-[#7583be]">
-                            {{ phpversion() }} <span class="-translate-x-1 shrink-0 size-4 opacity-0 group-hover:opacity-100 group-hover:translate-x-0 translate-y-1 group-hover:translate-y-0 transition-all duration-400 text-slate-400 group-hover:text-[#4f5b93] group-hover:dark:text-[#7583be]">↗</span>
+                        <p class="text-xs text-neutral-500 dark:text-neutral-400">PHP</p>
+                        <p class="transition-colors font-semibold text-sm text-neutral-800 group-hover:text-[#4f5b93] dark:text-neutral-200 group-hover:dark:text-[#7583be]">
+                            {{ phpversion() }} <span class="-translate-x-1 shrink-0 size-4 opacity-0 group-hover:opacity-100 group-hover:translate-x-0 translate-y-1 group-hover:translate-y-0 transition-all duration-400 text-neutral-400 group-hover:text-[#4f5b93] group-hover:dark:text-[#7583be]">↗</span>
                         </p>
                     </div>
                 </a>
 
-                <a href="https://github.com/laravel/framework/releases/tag/v{{ app()->version() }}" target="_blank" class="group flex items-center gap-3.5 p-4 sm:px-6 hover:bg-linear-to-br hover:from-white dark:hover:from-dark-900 hover:via-white dark:hover:via-dark-900 hover:to-amber-50/40 dark:hover:to-amber-950/20 transition-colors">
-                    <span class="relative flex overflow-hidden isolate shrink-0 items-center justify-center size-10 rounded-xl bg-linear-to-b shadow-[inset_0_1px_0_rgb(255_255_255/0.9)] dark:shadow-[inset_0_1px_0_rgb(255_255_255/0.06)] ring-inset ring-1 ring-slate-200/80 dark:ring-dark-700">
+                <a href="https://github.com/laravel/framework/releases/tag/v{{ app()->version() }}" target="_blank" class="group flex items-center gap-3.5 p-4 sm:px-6 hover:bg-linear-to-br hover:from-white dark:hover:from-neutral-900 hover:via-white dark:hover:via-neutral-900 hover:to-amber-50/40 dark:hover:to-amber-950/20 transition-colors">
+                    <span class="relative flex overflow-hidden isolate shrink-0 items-center justify-center size-10 rounded-xl bg-linear-to-b shadow-[inset_0_1px_0_rgb(255_255_255/0.9)] dark:shadow-[inset_0_1px_0_rgb(255_255_255/0.06)] ring-inset ring-1 ring-neutral-200/80 dark:ring-neutral-700">
                         <span aria-hidden="true" class="-z-10 absolute inset-0 bg-radial-[circle_at_50%_75%] from-[#f97556]/22 to-transparent to-70%"></span>
                         <div class="text-[#f53003]">
                             <svg role="img" viewBox="0 0 24 24" class="size-5" aria-label="Laravel">
@@ -79,9 +79,9 @@
                         </div>
                     </span>
                     <div>
-                        <p class="text-xs text-slate-500 dark:text-slate-400">Laravel</p>
-                        <p class="transition-colors font-semibold text-sm text-slate-800 group-hover:text-[#f53003] dark:text-slate-200">
-                            {{ app()->version() }} <span class="-translate-x-1 shrink-0 size-4 opacity-0 group-hover:opacity-100 group-hover:translate-x-0 translate-y-1 group-hover:translate-y-0 transition-all duration-400 text-slate-400 group-hover:text-[#f53003]">↗</span>
+                        <p class="text-xs text-neutral-500 dark:text-neutral-400">Laravel</p>
+                        <p class="transition-colors font-semibold text-sm text-neutral-800 group-hover:text-[#f53003] dark:text-neutral-200">
+                            {{ app()->version() }} <span class="-translate-x-1 shrink-0 size-4 opacity-0 group-hover:opacity-100 group-hover:translate-x-0 translate-y-1 group-hover:translate-y-0 transition-all duration-400 text-neutral-400 group-hover:text-[#f53003]">↗</span>
                         </p>
                     </div>
                 </a>
@@ -98,14 +98,14 @@
     <div class="config card card-master content-container">
         <h1 class="text-2xl">
             Configuration
-            <p class="float-right font-light text-sm"><span class="text-gray-500/85">.\config</span>\urlhub.php</p>
+            <p class="float-right font-light text-sm"><span class="text-neutral-500/85">.\config</span>\urlhub.php</p>
         </h1>
 
         <h3 class="text-xl">Shortened Links</h3>
         <dl>
             <dt class="mt-2">
                 <code>redirect_status_code</code>
-                <p class="font-light text-sm dark:text-dark-400">
+                <p class="font-light text-sm dark:text-neutral-400">
                     The HTTP status code to use when redirecting a visitor to the original URL.
                 </p>
             </dt>
@@ -115,7 +115,7 @@
 
             <dt class="mt-2">
                 <code>redirect_cache_lifetime</code>
-                <p class="font-light text-sm dark:text-dark-400">
+                <p class="font-light text-sm dark:text-neutral-400">
                     The maximum time (in seconds) a redirect response may be cached.
                 </p>
             </dt>
@@ -125,16 +125,16 @@
 
             <dt class="mt-2 mb-2">
                 <p>Disallowed Keywords</p>
-                <p class="font-light text-sm dark:text-dark-400">
+                <p class="font-light text-sm dark:text-neutral-400">
                     Strings blocked from use in short URL endings due to system reservations, blacklisting, or potential conflicts.
                 </p>
             </dt>
             <dd class="mt-2 mb-2">
-                <div class="card bg-gray-50! dark:bg-dark-950/50! rounded! px-3 py-2 text-sm">
-                    <code class="text-slate-500 dark:text-dark-600">// {{ $disallowedKeys->count() }} Strings</code> <br>
+                <div class="card rounded! px-3 py-2 bg-neutral-50! dark:bg-neutral-950/50! text-sm">
+                    <code class="text-neutral-500 dark:text-neutral-600">// {{ $disallowedKeys->count() }} Strings</code> <br>
                     @foreach ($disallowedKeys as $disallowedKey)
                         @php $separator = $loop->last ? '.' : ','; @endphp
-                        <code class="dark:text-dark-400">{{ $disallowedKey }}</code>
+                        <code class="dark:text-neutral-400">{{ $disallowedKey }}</code>
                         {{$separator}}
                     @endforeach
 
@@ -155,10 +155,10 @@
 
             <dt class="mt-2">
                 <code>blacklist_domain</code>
-                <p class="font-light text-sm dark:text-dark-400">This is a list of domain names that are not allowed to be shortened.</p>
+                <p class="font-light text-sm dark:text-neutral-400">This is a list of domain names that are not allowed to be shortened.</p>
             </dt>
             <dd class="mt-2">
-                <div class="card bg-gray-50! dark:bg-dark-950/50! rounded! px-3 py-2 text-sm">
+                <div class="card rounded! px-3 py-2 bg-neutral-50! dark:bg-neutral-950/50! text-sm">
                     @if ($domainBlacklist->isNotEmpty())
                         <code>{{ $domainBlacklist->implode(', ') }}</code>
 

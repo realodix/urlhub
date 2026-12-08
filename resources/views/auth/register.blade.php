@@ -10,24 +10,24 @@
 
     <div class="relative z-10 w-full max-w-100">
         <!-- Card Container -->
-        <div class="overflow-hidden border border-gray-200/80 dark:border-neutral-800 rounded-2xl bg-white dark:bg-neutral-900 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+        <div class="overflow-hidden border border-neutral-200/80 dark:border-neutral-800 rounded-2xl bg-white dark:bg-neutral-900 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
 
             <!-- Header Section -->
-            <div class="flex flex-col items-center justify-center px-6 pt-8 pb-6 border-b border-gray-100 dark:border-neutral-800 bg-white dark:bg-neutral-900 text-center">
-                <h1 class="font-semibold text-xl tracking-tight text-gray-900 dark:text-white">
+            <div class="flex flex-col items-center justify-center px-6 pt-8 pb-6 border-b border-neutral-100 dark:border-neutral-800 bg-white dark:bg-neutral-900 text-center">
+                <h1 class="font-semibold text-xl tracking-tight text-neutral-900 dark:text-white">
                     Create your {{ config('app.name') }} account
                 </h1>
-                <p class="mt-1 text-sm text-gray-500 dark:text-neutral-400">
+                <p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">
                     Get started for free. No credit card required.
                 </p>
             </div>
 
             <!-- Form Body -->
-            <div class="px-6 sm:px-8 py-7 bg-gray-50/50 dark:bg-neutral-900/50">
+            <div class="px-6 sm:px-8 py-7 dark:bg-neutral-900/50">
                 @if (settings()->public_registration === false)
-                    <div class="p-4 border border-gray-200 dark:border-neutral-800 rounded-lg bg-white dark:bg-neutral-900 text-center">
-                        <p class="font-medium text-sm text-gray-900 dark:text-white">Registration Closed</p>
-                        <p class="mt-1 text-xs text-gray-500 dark:text-neutral-400">
+                    <div class="p-4 border border-neutral-200 dark:border-neutral-800 rounded-lg bg-white dark:bg-neutral-900 text-center">
+                        <p class="font-medium text-sm text-neutral-900 dark:text-white">Registration Closed</p>
+                        <p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
                             Sorry, we are closed for registrations at this time.
                         </p>
                     </div>
@@ -51,35 +51,33 @@
                         }"
                     >
                         @csrf
-                        <div>
-                            <label for="name" class="block font-medium text-sm text-gray-700 dark:text-neutral-300">
+                        <div class="flex flex-col gap-1.5">
+                            <label for="name" class="form-label">
                                 Username
                             </label>
                             <input name="name" type="text" required autofocus value="{{ old('name') }}"
-                                id="name"
-                                class="block mt-1.5 w-full px-3.5 py-2 border border-gray-300 focus:border-black dark:border-neutral-700 dark:focus:border-white focus:outline-none rounded-lg bg-white dark:bg-neutral-800 shadow-xs focus:ring-2 focus:ring-black/10 dark:focus:ring-white/10 transition text-sm text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-neutral-500"
+                                id="name" class="form-input"
                             >
                             @if ($errors->has('name'))
                                 <p class="mt-1.5 font-medium text-xs text-red-600 dark:text-red-400">{{ $errors->first('name') }}</p>
                             @endif
                         </div>
 
-                        <div>
-                            <label for="email" class="block font-medium text-sm text-gray-700 dark:text-neutral-300">
+                        <div class="flex flex-col gap-1.5">
+                            <label for="email" class="form-label">
                                 Email
                             </label>
                             <input type="email" name="email" required value="{{ old('email') }}"
-                                id="email"
-                                class="block mt-1.5 w-full px-3.5 py-2 border border-gray-300 focus:border-black dark:border-neutral-700 dark:focus:border-white focus:outline-none rounded-lg bg-white dark:bg-neutral-800 shadow-xs focus:ring-2 focus:ring-black/10 dark:focus:ring-white/10 transition text-sm text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-neutral-500"
+                                id="email" class="form-input"
                             >
                             @if ($errors->has('email'))
                                 <p class="mt-1.5 font-medium text-xs text-red-600 dark:text-red-400">{{ $errors->first('email') }}</p>
                             @endif
                         </div>
 
-                        <div>
+                        <div class="flex flex-col gap-1.5">
                             <div class="flex items-center justify-between gap-2">
-                                <label for="password" class="block font-medium text-sm text-gray-700 dark:text-neutral-300">
+                                <label for="password" class="form-label">
                                     Password
                                 </label>
 
@@ -94,7 +92,7 @@
                                 </button>
                             </div>
 
-                            <div class="relative mt-1.5">
+                            <div class="relative">
                                 <input x-bind:type="show ? 'password' : 'text'"
                                     x-model="password"
                                     name="password"
@@ -102,9 +100,9 @@
                                     autocomplete="new-password"
                                     placeholder="••••••••"
                                     id="password"
-                                    class="block w-full px-3.5 py-2 pr-10 border border-gray-300 focus:border-black dark:border-neutral-700 dark:focus:border-white focus:outline-none rounded-lg bg-white dark:bg-neutral-800 shadow-xs focus:ring-2 focus:ring-black/10 dark:focus:ring-white/10 transition text-sm text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-neutral-500"
+                                    class="form-input"
                                 >
-                                <div class="absolute inset-y-0 right-0 flex items-center pr-3 text-gray-500 dark:text-neutral-400 cursor-pointer">
+                                <div class="absolute inset-y-0 right-0 flex items-center pr-3 text-neutral-500 dark:text-neutral-400 cursor-pointer">
                                     <x-icon-eye-slash x-on:click="show = !show" x-bind:class="{'hidden!': !show, 'block': show}" />
                                     <x-icon-eye x-on:click="show = !show" x-bind:class="{'block text-red-600 dark:text-red-400': !show, 'hidden!': show}" />
                                 </div>
@@ -114,11 +112,11 @@
                             @endif
                         </div>
 
-                        <div>
-                            <label for="password_confirmation" class="block font-medium text-sm text-gray-700 dark:text-neutral-300">
+                        <div class="flex flex-col gap-1.5">
+                            <label for="password_confirmation" class="form-label">
                                 Confirm Password
                             </label>
-                            <div class="relative mt-1.5">
+                            <div class="relative">
                                 <input x-bind:type="show ? 'password' : 'text'"
                                     x-model="passwordConfirmation"
                                     name="password_confirmation"
@@ -126,9 +124,9 @@
                                     autocomplete="new-password"
                                     placeholder="••••••••"
                                     id="password_confirmation"
-                                    class="block w-full px-3.5 py-2 pr-10 border border-gray-300 focus:border-black dark:border-neutral-700 dark:focus:border-white focus:outline-none rounded-lg bg-white dark:bg-neutral-800 shadow-xs focus:ring-2 focus:ring-black/10 dark:focus:ring-white/10 transition text-sm text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-neutral-500"
+                                    class="form-input"
                                 >
-                                <div class="absolute inset-y-0 right-0 flex items-center pr-3 text-gray-500 dark:text-neutral-400 cursor-pointer">
+                                <div class="absolute inset-y-0 right-0 flex items-center pr-3 text-neutral-500 dark:text-neutral-400 cursor-pointer">
                                     <x-icon-eye-slash x-on:click="show = !show" x-bind:class="{'hidden!': !show, 'block': show}" />
                                     <x-icon-eye x-on:click="show = !show" x-bind:class="{'block text-red-600 dark:text-red-400': !show, 'hidden!': show}" />
                                 </div>
@@ -157,9 +155,9 @@
 
         <!-- Bottom Link -->
         @if (Route::has('login'))
-            <p class="mt-6 text-sm text-center text-gray-500 dark:text-neutral-400">
+            <p class="mt-6 text-sm text-center text-neutral-500 dark:text-neutral-400">
                 Already have an account?
-                <a href="{{ route('login') }}" class="font-medium hover:underline underline-offset-4 text-gray-900 dark:text-white">
+                <a href="{{ route('login') }}" class="font-medium hover:underline underline-offset-4 text-neutral-900 dark:text-white">
                     Sign in
                 </a>
             </p>

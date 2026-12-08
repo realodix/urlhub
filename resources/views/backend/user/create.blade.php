@@ -92,7 +92,7 @@
                     </div>
 
                     {{-- Card Footer Action Bar --}}
-                    <div class="flex items-center justify-between gap-4 px-6 py-4 border-t border-slate-200/80 dark:border-dark-800 bg-slate-50/70 dark:bg-dark-950/50">
+                    <div class="flex items-center justify-between gap-4 px-6 py-4 border-t border-neutral-200 dark:border-dark-800 bg-zinc-50 dark:bg-dark-950/50">
                         <span class="text-xs text-slate-500 dark:text-dark-400">
                             The new user can sign in immediately after creation.
                         </span>

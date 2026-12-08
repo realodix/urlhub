@@ -18,9 +18,9 @@
     @endif
     @include('partials.messages')
 
-    <div class="auth-box overflow-hidden border border-gray-200/80 dark:border-neutral-800 rounded-2xl bg-white dark:bg-neutral-900 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+    <div class="auth-box overflow-hidden border border-neutral-200/80 dark:border-neutral-800 rounded-2xl bg-white dark:bg-neutral-900 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
         <h1 class="mb-6 font-extrabold text-2xl lg:text-5xl tracking-tight">Forgot Password</h1>
-        <p class="text-sm text-gray-600 dark:text-dark-400">
+        <p class="text-sm text-neutral-600 dark:text-dark-400">
             Just let us know your email address and we will email you a password reset link that will allow you to choose a new one.
         </p>
 
@@ -28,7 +28,7 @@
 
         <form method="POST" action="{{ route('password.email') }}" class="space-y-4">
         @csrf
-            <div>
+            <div class="flex flex-col gap-1.5">
                 <label class="form-label">Email</label>
                 <input type="email" name="email" required value="{{ old('email') }}" class="form-input" autofocus>
             </div>

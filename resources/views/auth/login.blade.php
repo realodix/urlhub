@@ -10,20 +10,20 @@
 
     <div class="relative z-10 w-full max-w-100">
         <!-- Card Container -->
-        <div class="overflow-hidden border border-gray-200/80 dark:border-neutral-800 rounded-2xl bg-white dark:bg-neutral-900 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
+        <div class="overflow-hidden border border-neutral-200/80 dark:border-neutral-800 rounded-2xl bg-white dark:bg-neutral-900 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
 
             <!-- Header Section -->
-            <div class="flex flex-col items-center justify-center px-6 pt-8 pb-6 border-b border-gray-100 dark:border-neutral-800 bg-white dark:bg-neutral-900 text-center">
-                <h1 class="font-semibold text-xl tracking-tight text-gray-900 dark:text-white">
+            <div class="flex flex-col items-center justify-center px-6 pt-8 pb-6 border-b border-neutral-100 dark:border-neutral-800 bg-white dark:bg-neutral-900 text-center">
+                <h1 class="font-semibold text-xl tracking-tight text-neutral-900 dark:text-white">
                     Sign in to {{ config('app.name') }}
                 </h1>
-                <p class="mt-1 text-sm text-gray-500 dark:text-neutral-400">
+                <p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">
                     Start managing your links and analytics
                 </p>
             </div>
 
             <!-- Form Body -->
-            <div class="px-6 sm:px-8 py-7 bg-gray-50/50 dark:bg-neutral-900/50">
+            <div class="px-6 sm:px-8 py-7 dark:bg-neutral-900/50">
                 @if(session()->has('login_error'))
                     <div class="flex items-center gap-2.5 mb-5 px-3.5 py-2.5 border border-red-200 dark:border-red-900/50 rounded-lg bg-red-50 dark:bg-red-950/50 text-sm text-red-600 dark:text-red-400" role="alert">
                         <svg class="shrink-0 w-4 h-4" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor">
@@ -36,28 +36,26 @@
 
                 <form method="POST" action="{{ route('login') }}" aria-label="Login" class="space-y-4">
                     @csrf
-                    <div>
-                        <label for="identity" class="block font-medium text-sm text-gray-700 dark:text-neutral-300">
+                    <div class="flex flex-col gap-1.5">
+                        <label for="identity" class="form-label">
                             Email or Username
                         </label>
                         <input name="identity" type="text" required autofocus value="{{ old('identity') }}"
-                            id="identity"
-                            class="block mt-1.5 w-full px-3.5 py-2 border border-gray-300 focus:border-black dark:border-neutral-700 dark:focus:border-white focus:outline-none rounded-lg bg-white dark:bg-neutral-800 shadow-xs focus:ring-2 focus:ring-black/10 dark:focus:ring-white/10 transition text-sm text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-neutral-500"
+                            id="identity" class="form-input"
                         >
                     </div>
 
-                    <div>
-                        <label for="password" class="block font-medium text-sm text-gray-700 dark:text-neutral-300">
+                    <div class="flex flex-col gap-1.5">
+                        <label for="password" class="form-label">
                             Password
                         </label>
                         <input type="password" name="password" required autocomplete="current-password" placeholder="••••••••"
-                            id="password"
-                            class="block mt-1.5 w-full px-3.5 py-2 border border-gray-300 focus:border-black dark:border-neutral-700 dark:focus:border-white focus:outline-none rounded-lg bg-white dark:bg-neutral-800 shadow-xs focus:ring-2 focus:ring-black/10 dark:focus:ring-white/10 transition text-sm text-gray-900 dark:text-white placeholder-gray-400 dark:placeholder-neutral-500"
+                            id="password" class="form-input"
                         >
 
                         <div class="flex items-center justify-end mt-4 mb-4">
                         @if (Route::has('password.request'))
-                            <a href="{{ route('password.request') }}" class="transition font-medium text-xs text-gray-500 hover:text-gray-900 dark:text-neutral-400 dark:hover:text-white">
+                            <a href="{{ route('password.request') }}" class="transition font-medium text-xs text-neutral-500 hover:text-neutral-900 dark:text-neutral-400 dark:hover:text-white">
                                 Forgot password?
                             </a>
                         @endif
@@ -73,9 +71,9 @@
 
         <!-- Bottom Link -->
         @if (Route::has('register') && settings()->public_registration)
-            <p class="mt-6 text-sm text-center text-gray-500 dark:text-neutral-400">
+            <p class="mt-6 text-sm text-center text-neutral-500 dark:text-neutral-400">
                 Don't have an account?
-                <a href="{{ route('register') }}" class="font-medium hover:underline underline-offset-4 text-gray-900 dark:text-white">
+                <a href="{{ route('register') }}" class="font-medium hover:underline underline-offset-4 text-neutral-900 dark:text-white">
                     Sign up
                 </a>
             </p>

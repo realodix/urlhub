@@ -8,7 +8,7 @@
     </div>
 
     <div class="card card-master overflow-hidden">
-        <div class="flex flex-wrap items-center justify-between gap-4 px-6 py-4 border-b border-gray-200/80 dark:border-dark-800 bg-gray-50/60 dark:bg-dark-950/40">
+        <div class="flex flex-wrap items-center justify-between gap-4 px-6 py-4 border-b border-gray-200/80 dark:border-dark-800 bg-gray-50 dark:bg-dark-950/40">
             <div>
                 <h1 class="font-semibold text-lg sm:text-xl tracking-tight text-gray-900 dark:text-white">
                     All Users
@@ -16,10 +16,8 @@
             </div>
 
             <div class="flex items-center gap-2">
-                <a
-                    href="{{ route('user.new') }}"
-                    title="Add New User"
-                    class="btn btn-secondary btn-sm"
+                <a href="{{ route('user.new') }}" title="Add New User"
+                    class="btn-prim text-xs!"
                 >
                     @svg('icon-user-add', 'size-3.5')
                     <span class="sm:inline hidden">Add New User</span>

@@ -28,14 +28,14 @@
         <!-- Section: Users -->
         <div>
             <div class="flex items-center justify-between mb-4">
-                <h3 class="font-semibold text-lg tracking-tight text-gray-900 dark:text-white">Users</h3>
+                <h3 class="font-semibold text-lg tracking-tight text-neutral-900 dark:text-white">Users</h3>
             </div>
             <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <!-- Registered Users -->
-                <div class="p-4 border border-gray-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-indigo-50/40 dark:to-indigo-950/20">
+                <div class="p-4 border border-neutral-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-indigo-50/40 dark:to-indigo-950/20">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
-                            <dt class="font-medium text-sm text-gray-600 dark:text-dark-300">
+                            <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
                                 Users
                             </dt>
                         </div>
@@ -44,16 +44,16 @@
                         </div>
                     </div>
 
-                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-gray-900 dark:text-white">
+                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-neutral-900 dark:text-white">
                         <span title="{{ number_format($userCount) }}">{{ n_abb($userCount) }}</span>
                     </dd>
                 </div>
 
                 <!-- Guest Users -->
-                <div class="p-4 border border-gray-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-slate-100/50 dark:to-slate-800/25">
+                <div class="p-4 border border-neutral-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-slate-100/50 dark:to-slate-800/25">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
-                            <dt class="font-medium text-sm text-gray-600 dark:text-dark-300">
+                            <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
                                 Guests
                             </dt>
                         </div>
@@ -62,7 +62,7 @@
                         </div>
                     </div>
 
-                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-gray-900 dark:text-white">
+                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-neutral-900 dark:text-white">
                         <span title="{{ number_format($guestUsers) }}">{{ n_abb($guestUsers) }}</span>
                     </dd>
                 </div>
@@ -72,14 +72,14 @@
         <!-- Section: Links -->
         <div>
             <div class="flex items-center justify-between mb-4">
-                <h3 class="font-semibold text-lg tracking-tight text-gray-900 dark:text-white">Links</h3>
+                <h3 class="font-semibold text-lg tracking-tight text-neutral-900 dark:text-white">Links</h3>
             </div>
             <dl class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <!-- Total Links -->
-                <div class="p-4 border border-gray-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-emerald-50/40 dark:to-emerald-950/20">
+                <div class="p-4 border border-neutral-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-emerald-50/40 dark:to-emerald-950/20">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
-                            <dt class="font-medium text-sm text-gray-600 dark:text-dark-300">
+                            <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
                                 Total
                             </dt>
                             <span class="px-2 py-0.5 rounded-md bg-emerald-50 dark:bg-emerald-950/70 font-medium text-[11px] text-emerald-600 dark:text-emerald-400">
@@ -91,20 +91,20 @@
                         </div>
                     </div>
 
-                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-gray-900 dark:text-white">
+                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-neutral-900 dark:text-white">
                         <span title="{{ number_format($linkCount) }}">{{ n_abb($linkCount) }}</span>
                     </dd>
 
-                    <p class="mt-1.5 text-xs text-gray-500 dark:text-dark-400">
+                    <p class="mt-1.5 text-xs text-neutral-500 dark:text-dark-400">
                         All shortened URLs
                     </p>
                 </div>
 
                 <!-- User Links -->
-                <div class="p-4 border border-gray-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-indigo-50/40 dark:to-indigo-950/20">
+                <div class="p-4 border border-neutral-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-indigo-50/40 dark:to-indigo-950/20">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
-                            <dt class="font-medium text-sm text-gray-600 dark:text-dark-300">
+                            <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
                                 User
                             </dt>
                         </div>
@@ -113,20 +113,20 @@
                         </div>
                     </div>
 
-                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-gray-900 dark:text-white">
+                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-neutral-900 dark:text-white">
                         <span title="{{ number_format($userLinks) }}">{{ n_abb($userLinks) }}</span>
                     </dd>
 
-                    <p class="mt-1.5 text-xs text-gray-500 dark:text-dark-400" title="{{ number_format($visitsOnUserLinks) }}">
+                    <p class="mt-1.5 text-xs text-neutral-500 dark:text-dark-400" title="{{ number_format($visitsOnUserLinks) }}">
                         {{ n_abb($visitsOnUserLinks) }} visits
                     </p>
                 </div>
 
                 <!-- Guest Links -->
-                <div class="p-4 border border-gray-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-slate-100/50 dark:to-slate-800/25">
+                <div class="p-4 border border-neutral-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-slate-100/50 dark:to-slate-800/25">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
-                            <dt class="font-medium text-sm text-gray-600 dark:text-dark-300">
+                            <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
                                 Guest
                             </dt>
                         </div>
@@ -135,11 +135,11 @@
                         </div>
                     </div>
 
-                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-gray-900 dark:text-white">
+                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-neutral-900 dark:text-white">
                         <span title="{{ number_format($guestUrlCount) }}">{{ n_abb($guestUrlCount) }}</span>
                     </dd>
 
-                    <p class="mt-1.5 text-xs text-gray-500 dark:text-dark-400" title="{{ number_format($visitsOnGuestLinks) }}">
+                    <p class="mt-1.5 text-xs text-neutral-500 dark:text-dark-400" title="{{ number_format($visitsOnGuestLinks) }}">
                         {{ n_abb($visitsOnGuestLinks) }} visits
                     </p>
                 </div>
@@ -149,14 +149,14 @@
         <!-- Section: Visits -->
         <div>
             <div class="flex items-center justify-between mb-4">
-                <h3 class="font-semibold text-lg tracking-tight text-gray-900 dark:text-white">Visits</h3>
+                <h3 class="font-semibold text-lg tracking-tight text-neutral-900 dark:text-white">Visits</h3>
             </div>
             <dl class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <!-- Total Visits -->
-                <div class="p-4 border border-gray-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-amber-50/40 dark:to-amber-950/20">
+                <div class="p-4 border border-neutral-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-amber-50/40 dark:to-amber-950/20">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
-                            <dt class="font-medium text-sm text-gray-600 dark:text-dark-300">
+                            <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
                                 Total
                             </dt>
                             <span class="px-2 py-0.5 rounded-md bg-amber-50 dark:bg-amber-950/70 font-medium text-[11px] text-amber-600 dark:text-amber-400">
@@ -168,20 +168,20 @@
                         </div>
                     </div>
 
-                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-gray-900 dark:text-white">
+                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-neutral-900 dark:text-white">
                         {{ n_abb($visitCount) }}
                     </dd>
 
-                    <p class="mt-1.5 text-xs text-gray-500 dark:text-dark-400">
+                    <p class="mt-1.5 text-xs text-neutral-500 dark:text-dark-400">
                         {{ n_abb($visitService->visitors()) }} unique visitors
                     </p>
                 </div>
 
                 <!-- User Visits -->
-                <div class="p-4 border border-gray-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-indigo-50/40 dark:to-indigo-950/20">
+                <div class="p-4 border border-neutral-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-indigo-50/40 dark:to-indigo-950/20">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
-                            <dt class="font-medium text-sm text-gray-600 dark:text-dark-300">
+                            <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
                                 User
                             </dt>
                         </div>
@@ -190,20 +190,20 @@
                         </div>
                     </div>
 
-                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-gray-900 dark:text-white">
+                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-neutral-900 dark:text-white">
                         {{ n_abb($visitService->userVisits()) }}
                     </dd>
 
-                    <p class="mt-1.5 text-xs text-gray-500 dark:text-dark-400">
+                    <p class="mt-1.5 text-xs text-neutral-500 dark:text-dark-400">
                         {{ n_abb($visitService->userVisitors()) }} unique visitors
                     </p>
                 </div>
 
                 <!-- Guest Visits -->
-                <div class="p-4 border border-gray-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-slate-100/50 dark:to-slate-800/25">
+                <div class="p-4 border border-neutral-200/80 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-slate-100/50 dark:to-slate-800/25">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
-                            <dt class="font-medium text-sm text-gray-600 dark:text-dark-300">
+                            <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
                                 Guest
                             </dt>
                         </div>
@@ -212,11 +212,11 @@
                         </div>
                     </div>
 
-                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-gray-900 dark:text-white">
+                    <dd class="mt-3 font-bold tabular-nums text-2xl tracking-tight text-neutral-900 dark:text-white">
                         {{ n_abb($visitService->guestVisits()) }}
                     </dd>
 
-                    <p class="mt-1.5 text-xs text-gray-500 dark:text-dark-400">
+                    <p class="mt-1.5 text-xs text-neutral-500 dark:text-dark-400">
                         {{ n_abb($visitService->guestVisitors()) }} unique visitors
                     </p>
                 </div>
@@ -238,25 +238,25 @@
 
         <!-- Section: Random String -->
         <div>
-            <h3 class="font-semibold text-lg tracking-tight text-gray-900 dark:text-white">Random String</h3>
-            <p class="mt-1 font-light text-sm leading-relaxed text-gray-600 dark:text-dark-400">
-                <strong class="font-medium text-gray-800 dark:text-dark-200">Capacity</strong> is the total number of unique keywords that can be generated, after accounting for keywords that are not allowed. <strong class="font-medium text-gray-800 dark:text-dark-200">Keyword Space Used</strong> shows how much of this capacity is already occupied. As more keyword space is used, fewer unique keywords remain available.
+            <h3 class="font-semibold text-lg tracking-tight text-neutral-900 dark:text-white">Random String</h3>
+            <p class="mt-1 font-light text-sm leading-relaxed text-neutral-600 dark:text-dark-400">
+                <strong class="font-medium text-neutral-800 dark:text-dark-200">Capacity</strong> is the total number of unique keywords that can be generated, after accounting for keywords that are not allowed. <strong class="font-medium text-neutral-800 dark:text-dark-200">Keyword Space Used</strong> shows how much of this capacity is already occupied. As more keyword space is used, fewer unique keywords remain available.
             </p>
-            <p class="mt-1 font-light text-sm leading-relaxed text-gray-600 dark:text-dark-400">
+            <p class="mt-1 font-light text-sm leading-relaxed text-neutral-600 dark:text-dark-400">
                 Note: based on the current character length configuration.
             </p>
 
             <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
                 <!-- Capacity -->
-                <div class="relative overflow-hidden p-4 border border-gray-200/80 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
+                <div class="relative overflow-hidden p-4 border border-neutral-200/80 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
                     <div class="absolute -top-6 -right-6 w-22 h-22 rounded-full bg-purple-500/5 dark:bg-purple-400/10 pointer-events-none"></div>
 
                     <div class="flex items-start justify-between gap-4">
                         <div class="min-w-0">
-                            <dt class="font-medium text-sm text-gray-500 dark:text-dark-400">
+                            <dt class="font-medium text-sm text-neutral-500 dark:text-dark-400">
                                 Capacity
                             </dt>
-                            <dd class="mt-2 font-bold tabular-nums text-xl tracking-tight truncate text-gray-900 dark:text-white" title="{{ number_format($capacity) }}">
+                            <dd class="mt-2 font-bold tabular-nums text-xl tracking-tight truncate text-neutral-900 dark:text-white" title="{{ number_format($capacity) }}">
                                 {{ number_format($capacity) }}
                             </dd>
                         </div>
@@ -267,22 +267,22 @@
                         </div>
                     </div>
 
-                    <div class="flex items-center gap-1.5 pt-3 dark:border-dark-800 text-xs text-gray-500 dark:text-dark-400">
+                    <div class="flex items-center gap-1.5 pt-3 dark:border-dark-800 text-xs text-neutral-500 dark:text-dark-400">
                         <span class="inline-block w-1.5 h-1.5 rounded-full bg-purple-500"></span>
                         <span>Maximum number of available keywords</span>
                     </div>
                 </div>
 
                 <!-- Keyword Space Used -->
-                <div class="relative overflow-hidden p-4 border border-gray-200/80 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
+                <div class="relative overflow-hidden p-4 border border-neutral-200/80 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
                     <div class="absolute -top-6 -right-6 w-22 h-22 rounded-full bg-rose-500/5 dark:bg-rose-400/10 pointer-events-none"></div>
 
                     <div class="flex items-start justify-between gap-4">
                         <div class="min-w-0">
-                            <dt class="font-medium text-sm text-gray-500 dark:text-dark-400">
+                            <dt class="font-medium text-sm text-neutral-500 dark:text-dark-400">
                                 Keyword Space Used
                             </dt>
-                            <dd class="mt-2 font-bold tabular-nums text-xl tracking-tight truncate text-gray-900 dark:text-white" title="{{ number_format($spaceUsed) }}">
+                            <dd class="mt-2 font-bold tabular-nums text-xl tracking-tight truncate text-neutral-900 dark:text-white" title="{{ number_format($spaceUsed) }}">
                                 {{ number_format($spaceUsed) }}
                             </dd>
                         </div>
@@ -294,7 +294,7 @@
                         </div>
                     </div>
 
-                    <div class="flex items-center justify-between pt-3 dark:border-dark-800 text-xs text-gray-500 dark:text-dark-400">
+                    <div class="flex items-center justify-between pt-3 dark:border-dark-800 text-xs text-neutral-500 dark:text-dark-400">
                         <div class="flex items-center gap-1.5">
                             <span class="inline-block w-1.5 h-1.5 rounded-full bg-rose-500"></span>
                             <span>{{ $spacePercentage }}</span>
@@ -314,7 +314,7 @@
     >
         {{-- URLs --}}
         <x-slot:a>
-            <p class="mb-5 text-sm text-gray-500 dark:text-dark-400">
+            <p class="mb-5 text-sm text-neutral-500 dark:text-dark-400">
                 The most visited URLs.
             </p>
 
@@ -333,7 +333,7 @@
                     <div class="group py-4 first:pt-1 last:pb-1">
                         <div class="flex items-start justify-between gap-4">
                             <div class="flex flex-1 items-start gap-3 min-w-0">
-                                <span class="shrink-0 mt-0.5 w-6 font-medium tabular-nums text-xs text-gray-400 dark:text-dark-500">
+                                <span class="shrink-0 mt-0.5 w-6 font-medium tabular-nums text-xs text-neutral-400 dark:text-dark-500">
                                     {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
                                 </span>
 
@@ -342,24 +342,24 @@
                                         <a
                                             href="{{ $url->short_url }}"
                                             target="_blank"
-                                            class="font-medium text-sm truncate text-gray-900 hover:text-blue-600 dark:text-white dark:hover:text-emerald-400"
+                                            class="font-medium text-sm truncate text-neutral-900 hover:text-blue-600 dark:text-white dark:hover:text-emerald-400"
                                         >
                                             {{ $url->keyword }}
                                         </a>
 
                                         <a
                                             href="{{ route('link.edit', $url) }}"
-                                            class="text-sm truncate text-gray-500 hover:text-gray-900 dark:text-dark-400 dark:hover:text-white"
+                                            class="text-sm truncate text-neutral-500 hover:text-neutral-900 dark:text-dark-400 dark:hover:text-white"
                                             title="{{ $url->destination }}"
                                         >
                                             {{ Str::limit($url->destination, 50) }}
                                         </a>
                                     </div>
 
-                                    <p class="mt-1 text-xs text-gray-400 dark:text-dark-500">
+                                    <p class="mt-1 text-xs text-neutral-400 dark:text-dark-500">
                                         by
                                         <a href="{{ route('dboard.allurl.u-user', $url->author) }}"
-                                            class="text-gray-500 hover:text-blue-600 dark:text-dark-400 dark:hover:text-emerald-400"
+                                            class="text-neutral-500 hover:text-blue-600 dark:text-dark-400 dark:hover:text-emerald-400"
                                         >
                                             {{ $url->author->name }}
                                         </a>
@@ -370,10 +370,10 @@
                             </div>
 
                             <div class="shrink-0 tabular-nums text-right">
-                                <div class="font-medium text-sm text-gray-900 dark:text-white">
+                                <div class="font-medium text-sm text-neutral-900 dark:text-white">
                                     {{ number_format($url->visits_count) }}
                                 </div>
-                                <div class="mt-0.5 text-xs text-gray-400 dark:text-dark-500">
+                                <div class="mt-0.5 text-xs text-neutral-400 dark:text-dark-500">
                                     {{ $percentage }}%
                                 </div>
                             </div>
@@ -387,7 +387,7 @@
                         </div>
                     </div>
                 @empty
-                    <p class="py-12 text-sm text-center text-gray-400 dark:text-dark-500">
+                    <p class="py-12 text-sm text-center text-neutral-400 dark:text-dark-500">
                         Data is not yet available.
                     </p>
                 @endforelse
@@ -396,7 +396,7 @@
 
         {{-- Referrers --}}
         <x-slot:b>
-            <p class="mb-5 text-sm text-gray-500 dark:text-dark-400">
+            <p class="mb-5 text-sm text-neutral-500 dark:text-dark-400">
                 The most common sources of traffic to all short URLs.
             </p>
 
@@ -415,7 +415,7 @@
                     <div class="group py-4 first:pt-1 last:pb-1">
                         <div class="flex items-center justify-between gap-4">
                             <div class="flex flex-1 items-center gap-3 min-w-0">
-                                <span class="shrink-0 w-6 font-medium tabular-nums text-xs text-gray-400 dark:text-dark-500">
+                                <span class="shrink-0 w-6 font-medium tabular-nums text-xs text-neutral-400 dark:text-dark-500">
                                     {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
                                 </span>
 
@@ -425,12 +425,12 @@
                                             href="{{ $referrerData->referer }}"
                                             target="_blank"
                                             title="{{ $referrerData->referer }}"
-                                            class="block font-medium text-sm truncate text-gray-800 hover:text-blue-600 dark:text-dark-200 dark:hover:text-emerald-400"
+                                            class="block font-medium text-sm truncate text-neutral-800 hover:text-blue-600 dark:text-dark-200 dark:hover:text-emerald-400"
                                         >
                                             {{ Str::limit($referrerData->referer, 50) }}
                                         </a>
                                     @else
-                                        <span class="font-medium text-sm text-gray-500 dark:text-dark-400">
+                                        <span class="font-medium text-sm text-neutral-500 dark:text-dark-400">
                                             Direct / Unknown
                                         </span>
                                     @endif
@@ -438,10 +438,10 @@
                             </div>
 
                             <div class="shrink-0 tabular-nums text-right">
-                                <div class="font-medium text-sm text-gray-900 dark:text-white">
+                                <div class="font-medium text-sm text-neutral-900 dark:text-white">
                                     {{ number_format($referrerData->total) }}
                                 </div>
-                                <div class="mt-0.5 text-xs text-gray-400 dark:text-dark-500">
+                                <div class="mt-0.5 text-xs text-neutral-400 dark:text-dark-500">
                                     {{ $percentage }}%
                                 </div>
                             </div>
@@ -455,7 +455,7 @@
                         </div>
                     </div>
                 @empty
-                    <p class="py-12 text-sm text-center text-gray-400 dark:text-dark-500">
+                    <p class="py-12 text-sm text-center text-neutral-400 dark:text-dark-500">
                         Data is not yet available.
                     </p>
                 @endforelse
@@ -464,7 +464,7 @@
 
         {{-- Browsers --}}
         <x-slot:c>
-            <p class="mb-5 text-sm text-gray-500 dark:text-dark-400">
+            <p class="mb-5 text-sm text-neutral-500 dark:text-dark-400">
                 The most common browsers used to visit all short URLs.
             </p>
 
@@ -483,20 +483,20 @@
                     <div class="py-4 first:pt-1 last:pb-1">
                         <div class="flex items-center justify-between gap-4">
                             <div class="flex flex-1 items-center gap-3 min-w-0">
-                                <span class="shrink-0 w-6 font-medium tabular-nums text-xs text-gray-400 dark:text-dark-500">
+                                <span class="shrink-0 w-6 font-medium tabular-nums text-xs text-neutral-400 dark:text-dark-500">
                                     {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
                                 </span>
 
-                                <span class="font-medium text-sm truncate text-gray-800 dark:text-dark-200">
+                                <span class="font-medium text-sm truncate text-neutral-800 dark:text-dark-200">
                                     {{ $browserData->browser ?: 'Unknown' }}
                                 </span>
                             </div>
 
                             <div class="shrink-0 tabular-nums text-right">
-                                <div class="font-medium text-sm text-gray-900 dark:text-white">
+                                <div class="font-medium text-sm text-neutral-900 dark:text-white">
                                     {{ number_format($browserData->total) }}
                                 </div>
-                                <div class="mt-0.5 text-xs text-gray-400 dark:text-dark-500">
+                                <div class="mt-0.5 text-xs text-neutral-400 dark:text-dark-500">
                                     {{ $percentage }}%
                                 </div>
                             </div>
@@ -510,7 +510,7 @@
                         </div>
                     </div>
                 @empty
-                    <p class="py-12 text-sm text-center text-gray-400 dark:text-dark-500">
+                    <p class="py-12 text-sm text-center text-neutral-400 dark:text-dark-500">
                         Data is not yet available.
                     </p>
                 @endforelse
@@ -519,7 +519,7 @@
 
         {{-- Operating Systems --}}
         <x-slot:d>
-            <p class="mb-5 text-sm text-gray-500 dark:text-dark-400">
+            <p class="mb-5 text-sm text-neutral-500 dark:text-dark-400">
                 The most common operating systems used to visit all short URLs.
             </p>
 
@@ -538,20 +538,20 @@
                     <div class="py-4 first:pt-1 last:pb-1">
                         <div class="flex items-center justify-between gap-4">
                             <div class="flex flex-1 items-center gap-3 min-w-0">
-                                <span class="shrink-0 w-6 font-medium tabular-nums text-xs text-gray-400 dark:text-dark-500">
+                                <span class="shrink-0 w-6 font-medium tabular-nums text-xs text-neutral-400 dark:text-dark-500">
                                     {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
                                 </span>
 
-                                <span class="font-medium text-sm truncate text-gray-800 dark:text-dark-200">
+                                <span class="font-medium text-sm truncate text-neutral-800 dark:text-dark-200">
                                     {{ $osData->os ?: 'Unknown' }}
                                 </span>
                             </div>
 
                             <div class="shrink-0 tabular-nums text-right">
-                                <div class="font-medium text-sm text-gray-900 dark:text-white">
+                                <div class="font-medium text-sm text-neutral-900 dark:text-white">
                                     {{ number_format($osData->total) }}
                                 </div>
-                                <div class="mt-0.5 text-xs text-gray-400 dark:text-dark-500">
+                                <div class="mt-0.5 text-xs text-neutral-400 dark:text-dark-500">
                                     {{ $percentage }}%
                                 </div>
                             </div>
@@ -565,7 +565,7 @@
                         </div>
                     </div>
                 @empty
-                    <p class="py-12 text-sm text-center text-gray-400 dark:text-dark-500">
+                    <p class="py-12 text-sm text-center text-neutral-400 dark:text-dark-500">
                         Data is not yet available.
                     </p>
                 @endforelse

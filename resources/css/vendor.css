@@ -22,7 +22,7 @@
         .dd-wrapper {
             /* .btn-sec-subtle */
             button {
-                @apply bg-gray-100 hover:bg-gray-50 active:bg-gray-100 hover:border-stone-400/70;
+                @apply bg-neutral-100 hover:bg-neutral-50 active:bg-neutral-100 hover:border-stone-400/70;
                 @apply dark:hover:text-emerald-500 dark:bg-dark-800 dark:hover:bg-dark-800 dark:hover:border-emerald-500;
             }
 
@@ -37,7 +37,7 @@
                 }
 
                 input {
-                    @apply focus:ring-offset-1 focus:ring-offset-gray-400 ;
+                    @apply focus:ring-offset-1 focus:ring-offset-neutral-400 ;
                 }
 
                 .dd-apply {
@@ -45,10 +45,10 @@
                     /* btn btn-secondary with bg-dark-900 */
                     @apply inline-flex items-center justify-center px-4 h-10 min-h-10 ;
                     @apply border border-border-300 rounded-md duration-300 ease-out cursor-pointer select-none disabled:opacity-25;
-                    @apply text-base text-slate-800 hover:bg-gray-100 font-normal text-center no-underline align-middle tracking-wide;
+                    @apply text-base text-slate-800 hover:bg-neutral-100 font-normal text-center no-underline align-middle tracking-wide;
                     @apply dark:text-dark-400 dark:border-dark-700;
 
-                    @apply bg-gray-100 hover:bg-gray-50 active:bg-gray-100 hover:border-stone-400/70;
+                    @apply bg-neutral-100 hover:bg-neutral-50 active:bg-neutral-100 hover:border-stone-400/70;
                     @apply dark:hover:text-emerald-500 dark:bg-dark-900 dark:hover:bg-dark-800 dark:hover:border-emerald-500;
                 }
 
@@ -68,7 +68,7 @@
         @layer utilities { @apply dark:bg-transparent!; }
 
         thead {
-            @apply bg-gray-50 dark:bg-dark-950/40;
+            @apply bg-neutral-50 dark:bg-dark-950/40;
             @apply not-visited:shadow-none rounded-t-lg;
         }
 
@@ -84,7 +84,7 @@
     }
 
     button, input, select {
-        @apply focus-within:focus:ring-gray-400 focus-within:ring-gray-400 focus-within:ring-1;
+        @apply focus-within:focus:ring-neutral-400 focus-within:ring-neutral-400 focus-within:ring-1;
         @apply dark:bg-dark-800 dark:ring-dark-700 dark:focus-within:focus:ring-dark-600 dark:focus-within:ring-dark-600;
     }
 
@@ -115,7 +115,7 @@
             }
 
             a {
-                @apply bg-gray-100 hover:bg-gray-50 hover:text-slate-800;
+                @apply bg-neutral-100 hover:bg-neutral-50 hover:text-slate-800;
                 @apply dark:bg-dark-800 dark:hover:bg-dark-800! dark:text-dark-400 dark:hover:text-emerald-500;
                 @apply first:border-r-0 nth-last-[-n+2]:border-l-0;
             }

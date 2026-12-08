@@ -14,10 +14,18 @@
             <div class="flex justify-end">
                 <form action="{{ route('user.delete', $user) }}" method="POST">
                     @csrf @method('DELETE')
-                    <button type="submit" class="btn btn-sm btn-del">
+                    <button type="submit"
+                        class="inline-flex items-center gap-1.5 h-8 px-3 border rounded-lg shadow-2xs transition font-medium text-xs
+                            bg-white hover:bg-red-50 text-red-600 border-red-200/80 hover:border-red-300
+                            dark:bg-dark-800 dark:hover:bg-red-950/40 dark:text-red-400 dark:hover:text-red-500 dark:border-red-900/50 dark:hover:border-red-500"
+                    >
                         Confirm Deletion
                     </button>
-                    <a href="{{ url()->previous() }}" class="btn btn-sm btn-secondary ml-4">Cancel</a>
+                    <a href="{{ url()->previous() }}"
+                        class="btn-sec text-xs! ml-4"
+                    >
+                        Cancel
+                    </a>
                 </form>
             </div>
         </div>

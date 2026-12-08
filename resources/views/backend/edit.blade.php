@@ -9,11 +9,11 @@
 
 <div class="container-alt max-w-5xl">
     {{-- Page Header --}}
-    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8 pb-6 border-b border-slate-200/80 dark:border-dark-800">
+    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8 pb-6 border-b border-neutral-200/80 dark:border-neutral-800">
         <div class="flex items-start sm:items-center gap-4 mx-4 sm:mx-0">
             <div class="min-w-0">
                 <div class="flex flex-wrap items-center gap-2.5">
-                    <h1 class="font-bold text-xl sm:text-2xl tracking-tight truncate text-slate-900 dark:text-white">
+                    <h1 class="font-bold text-xl sm:text-2xl tracking-tight truncate text-neutral-900 dark:text-white">
                         {{ $url->keyword }}
                     </h1>
                     @if ($url->isExpired())
@@ -36,7 +36,7 @@
                         </span>
                     @endif
                 </div>
-                <p class="mt-1 text-sm text-slate-500 dark:text-dark-400">
+                <p class="mt-1 text-sm text-neutral-500 dark:text-neutral-400">
                     Manage destination routing, device targeting, password protection, and expiration rules.
                 </p>
             </div>
@@ -45,12 +45,12 @@
         {{-- Quick Action Links --}}
         <div class="flex shrink-0 items-center justify-end gap-2 mx-4 sm:mx-0 mt-4 sm:mt-0">
             <a href="{{ $url->short_url }}" target="_blank"
-                class="inline-flex items-center gap-1.5 h-9 px-3.5 border border-slate-200 dark:border-dark-700 rounded-xl bg-white hover:bg-slate-50 dark:bg-dark-900 dark:hover:bg-dark-800 shadow-2xs transition-colors font-semibold text-xs text-slate-700 dark:text-emerald-400">
+                class="btn-sec dark:bg-neutral-900! dark:hover:bg-neutral-800! font-semibold! text-xs! dark:text-emerald-400!">
                 @svg('open-link-in-new', 'size-3.5')
                 <span>Visit Link</span>
             </a>
             <a href="{{ route('link_detail', $url) }}" target="_blank"
-                class="inline-flex items-center gap-1.5 h-9 px-3.5 border border-slate-200 dark:border-dark-700 rounded-xl bg-white hover:bg-slate-50 dark:bg-dark-900 dark:hover:bg-dark-800 shadow-2xs transition-colors font-semibold text-xs text-slate-700 dark:text-emerald-400">
+                class="btn-sec dark:bg-neutral-900! dark:hover:bg-neutral-800! font-semibold! text-xs! dark:text-emerald-400!">
                 @svg('icon-item-detail', 'size-3.5')
                 <span>Stats &amp; QR</span>
             </a>
@@ -91,41 +91,41 @@
     <div class="grid items-start grid-cols-1 lg:grid-cols-12 lg:grid-rows-[auto_1fr] lg:gap-x-8 lg:gap-y-6 gap-6">
         {{-- 1. Link Metadata Card --}}
         <div class="card card-master overflow-hidden lg:col-span-4 lg:col-start-1 lg:row-start-1">
-            <div class="px-5 py-3.5 border-b border-slate-200/80 dark:border-dark-800 bg-gray-50/60 dark:bg-dark-950/60">
-                <h2 class="font-semibold text-xs tracking-wider uppercase text-slate-500 dark:text-dark-400">
+            <div class="px-5 py-3.5 border-b border-neutral-200/80 dark:border-neutral-800 bg-zinc-100 dark:bg-neutral-950/60">
+                <h2 class="font-semibold text-xs tracking-wider uppercase dark:text-neutral-400">
                     Metadata
                 </h2>
             </div>
-            <div class="divide-y divide-slate-200/80 dark:divide-dark-800 text-sm">
+            <div class="divide-y divide-neutral-200/80 dark:divide-neutral-800 text-sm">
                 <div class="flex items-center justify-between px-5 py-3.5">
-                    <span class="flex items-center gap-2 text-slate-500 dark:text-dark-400">
+                    <span class="flex items-center gap-2 text-neutral-500 dark:text-neutral-400">
                         @svg('icon-person', 'size-4')
                         <span>Author</span>
                     </span>
                     <a href="{{ route('dboard.allurl.u-user', $urlAuthorName) }}"
-                        class="transition-colors font-semibold underline decoration-dotted decoration-slate-300 dark:decoration-dark-600 underline-offset-4 text-slate-800 hover:text-blue-600 dark:text-slate-200 dark:hover:text-emerald-400"
+                        class="transition-colors font-semibold underline decoration-dotted decoration-neutral-300 dark:decoration-neutral-600 underline-offset-4 text-neutral-800 hover:text-blue-600 dark:text-neutral-200 dark:hover:text-emerald-400"
                         title="View all links from this user">
                         {{ $url->author->name }}
                     </a>
                 </div>
 
                 <div class="flex items-center justify-between px-5 py-3.5">
-                    <span class="flex items-center gap-2 text-slate-500 dark:text-dark-400">
+                    <span class="flex items-center gap-2 text-neutral-500 dark:text-neutral-400">
                         @svg('icon-calendar', 'size-4')
                         <span>Created</span>
                     </span>
-                    <span class="font-medium text-slate-700 dark:text-slate-300" title="{{ $createdAt->toDayDateTimeString() }} ({{ $createdAt->getOffsetString() }})">
+                    <span class="font-medium text-neutral-700 dark:text-neutral-300" title="{{ $createdAt->toDayDateTimeString() }} ({{ $createdAt->getOffsetString() }})">
                         {{ $createdAt->diffForHumans() }}
                     </span>
                 </div>
 
                 @if ($createdAt != $updatedAt)
                     <div class="flex items-center justify-between px-5 py-3.5">
-                        <span class="flex items-center gap-2 text-slate-500 dark:text-dark-400">
+                        <span class="flex items-center gap-2 text-neutral-500 dark:text-neutral-400">
                             @svg('icon-updated', 'size-4')
                             <span>Last Updated</span>
                         </span>
-                        <span class="font-medium text-slate-700 dark:text-slate-300" title="{{ $updatedAt->toDayDateTimeString() }} ({{ $updatedAt->getOffsetString() }})">
+                        <span class="font-medium text-neutral-700 dark:text-neutral-300" title="{{ $updatedAt->toDayDateTimeString() }} ({{ $updatedAt->getOffsetString() }})">
                             {{ $updatedAt->diffForHumans() }}
                         </span>
                     </div>
@@ -138,11 +138,11 @@
             <form method="post" action="{{ route('link.update', $url) }}">
                 @csrf
                 <div class="card card-master overflow-hidden">
-                    <div class="divide-y divide-slate-200/80 dark:divide-dark-800">
+                    <div class="divide-y divide-neutral-200/80 dark:divide-neutral-800">
                         {{-- Title & Destination URL --}}
                         <div class="space-y-5 p-6">
                             <div>
-                                <label for="title" class="block font-semibold text-sm text-slate-800 dark:text-slate-200">
+                                <label for="title" class="block font-semibold text-sm text-neutral-800 dark:text-neutral-200">
                                     Title
                                 </label>
                                 <input
@@ -155,7 +155,7 @@
                             </div>
 
                             <div>
-                                <label for="long_url" class="block font-semibold text-sm text-slate-800 dark:text-slate-200">
+                                <label for="long_url" class="block font-semibold text-sm text-neutral-800 dark:text-neutral-200">
                                     Destination URL
                                 </label>
                                 <input
@@ -173,18 +173,18 @@
                         <div class="space-y-5 p-6">
                             <div>
                                 <div class="flex items-center gap-2">
-                                    <h3 class="font-semibold text-sm text-slate-800 dark:text-slate-200">
+                                    <h3 class="font-semibold text-sm text-neutral-800 dark:text-neutral-200">
                                         Device Targeting
                                     </h3>
                                 </div>
-                                <p class="mt-1 text-xs text-slate-500 dark:text-dark-400">
+                                <p class="mt-0.5 text-xs text-neutral-500 dark:text-neutral-400">
                                     Redirect mobile visitors automatically to platform-specific app store or deep links.
                                 </p>
                             </div>
 
                             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                 <div>
-                                    <label for="dest_android" class="block font-semibold text-xs text-slate-700 dark:text-slate-300">
+                                    <label for="dest_android" class="block font-semibold text-xs text-neutral-700 dark:text-neutral-300">
                                         Android Link
                                     </label>
                                     <input
@@ -197,7 +197,7 @@
                                 </div>
 
                                 <div>
-                                    <label for="dest_ios" class="block font-semibold text-xs text-slate-700 dark:text-slate-300">
+                                    <label for="dest_ios" class="block font-semibold text-xs text-neutral-700 dark:text-neutral-300">
                                         iOS Link
                                     </label>
                                     <input
@@ -220,12 +220,12 @@
                             >
                                 <button type="button"
                                     x-on:click="open = !open"
-                                    class="flex items-center justify-between w-full px-4 py-3 border border-gray-200/80 dark:border-dark-700/80 rounded-xl bg-gray-50/80 hover:bg-gray-100/80 dark:bg-dark-950/60 dark:hover:bg-dark-800/70 transition-colors text-left cursor-pointer"
-                                    x-bind:class="open ? 'bg-gray-100/80! dark:bg-dark-800/70!' : ''"
+                                    class="flex items-center justify-between w-full px-4 py-3 border border-neutral-200/80 dark:border-neutral-700/80 rounded-xl bg-zinc-100 hover:bg-zinc-200 dark:bg-neutral-950/60 dark:hover:bg-neutral-800/70 transition-colors text-left cursor-pointer"
+                                    x-bind:class="open ? 'bg-neutral-200! dark:bg-neutral-800/70!' : ''"
                                 >
                                     <div class="flex items-center gap-2.5">
                                         <span
-                                            class="flex items-center justify-center size-7 rounded-lg bg-white dark:bg-dark-900 ring-inset ring-1 ring-slate-200/80 dark:ring-dark-700 transition-colors text-slate-600 dark:text-slate-300"
+                                            class="flex items-center justify-center size-7 rounded-lg bg-white dark:bg-neutral-900 ring-inset ring-1 ring-neutral-200/80 dark:ring-neutral-700 transition-colors text-neutral-600 dark:text-neutral-300"
                                             x-bind:class="open ? 'text-emerald-600! dark:text-emerald-400! ring-emerald-600/30 dark:ring-emerald-400' : ''"
                                         >
                                             <svg class="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
@@ -233,15 +233,15 @@
                                             </svg>
                                         </span>
                                         <div>
-                                            <span class="block font-semibold text-sm text-slate-800 dark:text-slate-200">
+                                            <span class="block font-semibold text-sm text-neutral-800 dark:text-neutral-200">
                                                 Advanced Options
                                             </span>
-                                            <span class="block text-xs text-slate-500 dark:text-dark-400">
+                                            <span class="block text-xs text-neutral-500 dark:text-neutral-400">
                                                 Password protection, expiration limits, and query forwarding
                                             </span>
                                         </div>
                                     </div>
-                                    <svg class="size-4 transition-transform duration-200 text-slate-400" x-bind:class="{ 'rotate-180': open }" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
+                                    <svg class="size-4 transition-transform duration-200 text-neutral-400" x-bind:class="{ 'rotate-180': open }" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                                         <path stroke-linecap="round" stroke-linejoin="round" d="M19 9l-7 7-7-7" />
                                     </svg>
                                 </button>
@@ -251,31 +251,30 @@
                                     {{-- Password Protection Sub-card --}}
                                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                                         <div>
-                                            <h4 class="font-semibold text-sm text-slate-800 dark:text-slate-200">
+                                            <h4 class="font-semibold text-sm text-neutral-800 dark:text-neutral-200">
                                                 Password Protection
                                             </h4>
-                                            <p class="mt-0.5 text-xs text-slate-500 dark:text-dark-400">
+                                            <p class="mt-0.5 text-xs text-neutral-500 dark:text-neutral-400">
                                                 Require visitors to enter a password before accessing this link.
                                             </p>
                                         </div>
                                         <div class="flex shrink-0 items-center gap-2">
                                             @if($url->isProtected())
                                                 <button type="button" x-on:click="$dispatch('open-modal', 'remove-password-modal')"
-                                                    class="inline-flex items-center gap-1.5 h-8 px-3 border rounded-lg shadow-2xs transition font-medium text-xs
-                                                    bg-white hover:bg-red-50 text-red-600 border-red-200/80 hover:border-red-300
-                                                    dark:bg-dark-800 dark:hover:bg-red-950/40 dark:text-red-400 dark:hover:text-red-500 dark:border-red-900/50 dark:hover:border-red-500"
+                                                    class="btn-del text-xs!"
                                                 >
                                                     Remove
                                                 </button>
 
                                                 <button type="button" x-on:click="$dispatch('open-modal', 'edit-password-modal')"
-                                                    class="inline-flex items-center gap-1.5 h-8 px-3 border border-slate-200 dark:border-dark-700 rounded-lg bg-white hover:bg-slate-50 dark:bg-dark-800 dark:hover:bg-dark-900 shadow-2xs transition-colors font-semibold text-xs text-slate-700 dark:text-slate-200 cursor-pointer"
+                                                    class="btn-sec text-xs!"
                                                 >
                                                     <span>Edit Password</span>
                                                 </button>
                                             @else
                                                 <button type="button" x-on:click="$dispatch('open-modal', 'add-password-modal')"
-                                                    class="inline-flex items-center gap-1.5 h-8 px-3 border border-slate-200 dark:border-dark-700 rounded-lg bg-white hover:bg-slate-50 dark:bg-dark-900 dark:hover:bg-dark-800 shadow-2xs transition-colors font-semibold text-xs text-slate-700 dark:text-slate-200 cursor-pointer">
+                                                    class="btn-sec text-xs!"
+                                                >
                                                     @svg('icon-key', 'size-3.5')
                                                     <span>Add Password</span>
                                                 </button>
@@ -286,17 +285,17 @@
                                     {{-- Expiration Sub-card --}}
                                     <div class="space-y-4">
                                         <div>
-                                            <h4 class="font-semibold text-sm text-slate-800 dark:text-slate-200">
+                                            <h4 class="font-semibold text-sm text-neutral-800 dark:text-neutral-200">
                                                 Link Expiration
                                             </h4>
-                                            <p class="mt-0.5 text-xs leading-relaxed text-slate-500 dark:text-dark-400">
+                                            <p class="mt-0.5 text-xs text-neutral-500 dark:text-neutral-400">
                                                 Set an expiration date or click limit. Once either condition is reached, visitors will see an expiration notice or be redirected to your fallback URL.
                                             </p>
                                         </div>
 
                                         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                                             <div>
-                                                <label class="block font-semibold text-xs text-slate-700 dark:text-slate-300">
+                                                <label class="block font-semibold text-xs text-neutral-700 dark:text-neutral-300">
                                                     Expiration Date (UTC)
                                                 </label>
                                                 <x-flat-pickr name="expires_at" value="{{ $url->expires_at }}"
@@ -306,7 +305,7 @@
                                             </div>
 
                                             <div>
-                                                <label for="expired_clicks" class="block font-semibold text-xs text-slate-700 dark:text-slate-300">
+                                                <label for="expired_clicks" class="block font-semibold text-xs text-neutral-700 dark:text-neutral-300">
                                                     Click Limit
                                                 </label>
                                                 <input
@@ -321,10 +320,10 @@
                                         </div>
 
                                         <div>
-                                            <label for="expired_url" class="block font-semibold text-xs text-slate-700 dark:text-slate-300">
+                                            <label for="expired_url" class="block font-semibold text-xs text-neutral-700 dark:text-neutral-300">
                                                 Expiration Fallback URL
                                             </label>
-                                            <p class="mt-0.5 text-[11px] text-slate-500 dark:text-dark-400">
+                                            <p class="mt-0.5 text-[11px] text-neutral-500 dark:text-neutral-400">
                                                 Visitors will be redirected here after the link expires.
                                             </p>
                                             <input
@@ -343,14 +342,14 @@
                                             x-effect="if (open) $nextTick(() => resize($refs.ta_expired_notes))"
                                         >
                                             <div class="flex items-center justify-between">
-                                                <label for="expired_notes" class="block font-semibold text-xs text-slate-700 dark:text-slate-300">
+                                                <label for="expired_notes" class="block font-semibold text-xs text-neutral-700 dark:text-neutral-300">
                                                     Expiration Notes
                                                 </label>
-                                                <span class="font-mono text-[11px] text-slate-400 dark:text-dark-400">
+                                                <span class="font-mono text-[11px] text-neutral-400 dark:text-neutral-400">
                                                     <span x-text="count"></span> / 200
                                                 </span>
                                             </div>
-                                            <p class="mt-0.5 text-[11px] text-slate-500 dark:text-dark-400">
+                                            <p class="mt-0.5 text-[11px] text-neutral-500 dark:text-neutral-400">
                                                 Custom message displayed on the expired link page.
                                             </p>
                                             <textarea
@@ -370,15 +369,15 @@
                                         <div class="flex items-start justify-between gap-4">
                                             <div class="space-y-2">
                                                 <div class="flex items-center gap-2">
-                                                    <span class="font-semibold text-sm text-slate-800 dark:text-slate-200">
+                                                    <span class="font-semibold text-sm text-neutral-800 dark:text-neutral-200">
                                                         Forward Query Parameters
                                                     </span>
                                                 </div>
-                                                <p class="text-xs leading-relaxed text-gray-500 dark:text-dark-400">
+                                                <p class="text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
                                                     Forward query parameters from your short link to the destination URL. For example,
-                                                    <code class="px-1.5 py-0.5 rounded bg-gray-100 dark:bg-dark-800 font-mono text-[11px] text-gray-700 dark:text-dark-300">https://short.link/abc?utm_medium=social</code>
+                                                    <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://short.link/abc?utm_medium=social</code>
                                                     will redirect to
-                                                    <code class="px-1.5 py-0.5 rounded bg-gray-100 dark:bg-dark-800 font-mono text-[11px] text-gray-700 dark:text-dark-300">https://example.com?utm_medium=social</code>.
+                                                    <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://example.com?utm_medium=social</code>.
                                                 </p>
                                             </div>
 
@@ -396,8 +395,8 @@
                     </div>
 
                     {{-- Card Footer Action Bar --}}
-                    <div class="flex items-center justify-between px-6 py-4 border-t border-slate-200/80 dark:border-dark-800 bg-slate-50/70 dark:bg-dark-950/50">
-                        <span class="text-xs text-slate-500 dark:text-dark-400">
+                    <div class="flex items-center justify-between px-6 py-4 border-t border-neutral-200/80 dark:border-neutral-800 bg-neutral-50/70 dark:bg-neutral-950/50">
+                        <span class="text-xs text-neutral-500 dark:text-neutral-400">
                             Changes take effect immediately upon saving.
                         </span>
                         <button type="submit" class="btn-prim">Save Changes</button>
@@ -407,9 +406,9 @@
         </div>
 
         {{-- 3. Danger Zone Card --}}
-        <div class="card card-master overflow-hidden lg:col-span-4 lg:col-start-1 lg:row-start-2 border-rose-200/80! dark:border-rose-500/25! dark:bg-dark-900!">
+        <div class="card card-master overflow-hidden lg:col-span-4 lg:col-start-1 lg:row-start-2 border-rose-200/80! dark:border-rose-500/25! dark:bg-neutral-900!">
             <div class="p-5">
-                <p class="mt-1 text-xs leading-relaxed text-slate-500 dark:text-dark-400">
+                <p class="mt-1 text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
                     Permanently remove this short link and all associated click analytics. This action cannot be undone.
                 </p>
                 <form method="post" action="{{ route('link.delete', $url) }}"
@@ -417,11 +416,7 @@
                     class="mt-4">
                     @csrf @method('DELETE')
                     <input type="hidden" name="redirect_to" value="dashboard">
-                    <button type="submit"
-                        class="inline-flex items-center justify-center gap-1.5 w-full h-9 px-3.5 border rounded-xl transition-colors font-semibold text-xs cursor-pointer
-                            bg-white hover:bg-red-50 text-red-600 border-red-200/80 hover:border-red-300
-                            dark:bg-dark-800 dark:hover:bg-red-950/40 dark:text-red-400 dark:hover:text-red-500 dark:border-red-900/50 dark:hover:border-red-500"
-                    >
+                    <button type="submit" class="btn-del w-full font-semibold! text-xs!">
                         @svg('icon-trash', 'size-3.5')
                         <span>Delete Link</span>
                     </button>
@@ -440,12 +435,14 @@
             <x-slot:title>Remove Password for <span class="font-semibold dark:text-emerald-500">{{ $url->keyword }}</span></x-slot:title>
             <form method="post" action="{{ route('link.password.delete', $url) }}" class="space-y-6">
                 @csrf @method('DELETE')
-                <p class="mt-2 mb-2 font-light text-sm dark:text-dark-400">
+                <p class="mt-2 mb-2 font-light text-sm dark:text-neutral-400">
                     Are you sure you want to remove the password for this link? This action cannot be undone.
                 </p>
 
                 <div class="flex items-center justify-end gap-2 mt-10">
-                    <button type="submit" class="btn btn-del btn-sm">Remove Password</button>
+                    <button type="submit" class="btn-del">
+                        Remove Password
+                    </button>
                 </div>
             </form>
         </x-modal>

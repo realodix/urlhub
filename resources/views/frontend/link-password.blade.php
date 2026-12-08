@@ -100,7 +100,7 @@
                             required
                             autofocus
                             placeholder="Enter link password..."
-                            class="w-full h-12 pr-11 pl-4 border border-slate-200 focus:border-slate-900 dark:border-dark-700 dark:focus:border-slate-400 focus:outline-none rounded-xl bg-white dark:bg-dark-950 shadow-2xs focus:ring-4 focus:ring-slate-900/10 dark:focus:ring-white/10 transition-all text-sm text-slate-900 dark:text-white placeholder-slate-400 dark:placeholder-slate-500"
+                            class="form-input"
                         >
                         <button
                             type="button"

@@ -34,7 +34,7 @@ $maxWidthClasses = [
         x-transition:leave-start="opacity-100"
         x-transition:leave-end="opacity-0"
         x-on:click="showModal = false" {{-- Close on overlay click --}}
-        class="fixed inset-0 bg-gray-50/50 bg-opacity-75 dark:bg-dark-950/50 transition-opacity"
+        class="fixed inset-0 bg-neutral-50/50 bg-opacity-75 dark:bg-dark-950/50 transition-opacity"
     ></div>
 
     {{-- Modal Content --}}
@@ -53,13 +53,13 @@ $maxWidthClasses = [
         <button
             aria-label="Close modal"
             x-on:click="showModal = false"
-            class="absolute top-3 right-3 pr-1 pl-1 border border-border-200 dark:border-dark-700 focus:outline-none rounded-lg hover:bg-gray-100 dark:hover:bg-transparent"
+            class="absolute top-3 right-3 pr-1 pl-1 border border-border-200 dark:border-dark-700 focus:outline-none rounded-lg hover:bg-neutral-100 dark:hover:bg-transparent"
         >
-            @svg('icon-close', 'size-4 text-gray-500 dark:hover:text-red-400')
+            @svg('icon-close', 'size-4 text-neutral-500 dark:hover:text-red-400')
         </button>
 
         @if ($title)
-            <div class="mb-4 font-medium text-lg leading-6 text-gray-900 dark:text-dark-100">
+            <div class="mb-4 font-medium text-lg leading-6 text-neutral-900 dark:text-dark-100">
                 {{ $title }}
             </div>
         @endif
