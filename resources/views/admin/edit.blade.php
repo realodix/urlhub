@@ -9,7 +9,7 @@
 
 <div class="container-alt max-w-5xl">
     {{-- Page Header --}}
-    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8 pb-6 border-b border-neutral-200/80 dark:border-neutral-800">
+    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8 pb-6 border-b border-neutral-200 dark:border-dark-800">
         <div class="flex items-start sm:items-center gap-4 mx-4 sm:mx-0">
             <div class="min-w-0">
                 <div class="flex flex-wrap items-center gap-2.5">
@@ -45,12 +45,12 @@
         {{-- Quick Action Links --}}
         <div class="flex shrink-0 items-center justify-end gap-2 mx-4 sm:mx-0 mt-4 sm:mt-0">
             <a href="{{ $url->short_url }}" target="_blank"
-                class="btn-sec dark:bg-neutral-900! dark:hover:bg-neutral-800! font-semibold! text-xs! dark:text-emerald-400!">
+                class="btn-sec dark:bg-dark-900! dark:hover:bg-dark-800! font-semibold! text-xs! dark:text-emerald-400!">
                 @svg('open-link-in-new', 'size-3.5')
                 <span>Visit Link</span>
             </a>
             <a href="{{ route('link_detail', $url) }}" target="_blank"
-                class="btn-sec dark:bg-neutral-900! dark:hover:bg-neutral-800! font-semibold! text-xs! dark:text-emerald-400!">
+                class="btn-sec dark:bg-dark-900! dark:hover:bg-dark-800! font-semibold! text-xs! dark:text-emerald-400!">
                 @svg('icon-item-detail', 'size-3.5')
                 <span>Stats &amp; QR</span>
             </a>
@@ -91,19 +91,19 @@
     <div class="grid items-start grid-cols-1 lg:grid-cols-12 lg:grid-rows-[auto_1fr] lg:gap-x-8 lg:gap-y-6 gap-6">
         {{-- 1. Link Metadata Card --}}
         <div class="card card-master overflow-hidden lg:col-span-4 lg:col-start-1 lg:row-start-1">
-            <div class="px-5 py-3.5 border-b border-neutral-200/80 dark:border-neutral-800 bg-zinc-100 dark:bg-neutral-950/60">
+            <div class="px-5 py-3.5 border-b border-neutral-200 dark:border-dark-800 bg-neutral-100 dark:bg-dark-950/60">
                 <h2 class="font-semibold text-xs tracking-wider uppercase dark:text-neutral-400">
                     Metadata
                 </h2>
             </div>
-            <div class="divide-y divide-neutral-200/80 dark:divide-neutral-800 text-sm">
+            <div class="divide-y divide-neutral-200/80 dark:divide-dark-800 text-sm">
                 <div class="flex items-center justify-between px-5 py-3.5">
                     <span class="flex items-center gap-2 text-neutral-500 dark:text-neutral-400">
                         @svg('icon-person', 'size-4')
                         <span>Author</span>
                     </span>
                     <a href="{{ route('dboard.allurl.u-user', $urlAuthorName) }}"
-                        class="transition-colors font-semibold underline decoration-dotted decoration-neutral-300 dark:decoration-neutral-600 underline-offset-4 text-neutral-800 hover:text-blue-600 dark:text-neutral-200 dark:hover:text-emerald-400"
+                        class="transition-colors font-semibold underline decoration-dotted decoration-neutral-300 dark:decoration-dark-600 underline-offset-4 text-neutral-800 hover:text-blue-600 dark:text-neutral-200 dark:hover:text-emerald-400"
                         title="View all links from this user">
                         {{ $url->author->name }}
                     </a>
@@ -138,7 +138,7 @@
             <form method="post" action="{{ route('link.update', $url) }}">
                 @csrf
                 <div class="card card-master overflow-hidden">
-                    <div class="divide-y divide-neutral-200/80 dark:divide-neutral-800">
+                    <div class="divide-y divide-neutral-200/80 dark:divide-dark-800">
                         {{-- Title & Destination URL --}}
                         <div class="space-y-5 p-6">
                             <div>
@@ -220,12 +220,12 @@
                             >
                                 <button type="button"
                                     x-on:click="open = !open"
-                                    class="flex items-center justify-between w-full px-4 py-3 border border-neutral-200/80 dark:border-neutral-700/80 rounded-xl bg-zinc-100 hover:bg-zinc-200 dark:bg-neutral-950/60 dark:hover:bg-neutral-800/70 transition-colors text-left cursor-pointer"
-                                    x-bind:class="open ? 'bg-neutral-200! dark:bg-neutral-800/70!' : ''"
+                                    class="flex items-center justify-between w-full px-4 py-3 border border-neutral-200 dark:border-dark-700/80 rounded-xl bg-neutral-100 hover:bg-neutral-200 dark:bg-dark-950/60 dark:hover:bg-dark-800/70 transition-colors text-left cursor-pointer"
+                                    x-bind:class="open ? 'bg-neutral-200! dark:bg-dark-800/70!' : ''"
                                 >
                                     <div class="flex items-center gap-2.5">
                                         <span
-                                            class="flex items-center justify-center size-7 rounded-lg bg-white dark:bg-neutral-900 ring-inset ring-1 ring-neutral-200/80 dark:ring-neutral-700 transition-colors text-neutral-600 dark:text-neutral-300"
+                                            class="flex items-center justify-center size-7 rounded-lg bg-white dark:bg-dark-900 ring-inset ring-1 ring-neutral-200/80 dark:ring-dark-700 transition-colors text-neutral-600 dark:text-neutral-300"
                                             x-bind:class="open ? 'text-emerald-600! dark:text-emerald-400! ring-emerald-600/30 dark:ring-emerald-400' : ''"
                                         >
                                             <svg class="size-4" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="1.8">
@@ -375,9 +375,9 @@
                                                 </div>
                                                 <p class="text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
                                                     Forward query parameters from your short link to the destination URL. For example,
-                                                    <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://short.link/abc?utm_medium=social</code>
+                                                    <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-dark-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://short.link/abc?utm_medium=social</code>
                                                     will redirect to
-                                                    <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://example.com?utm_medium=social</code>.
+                                                    <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-dark-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://example.com?utm_medium=social</code>.
                                                 </p>
                                             </div>
 
@@ -395,7 +395,7 @@
                     </div>
 
                     {{-- Card Footer Action Bar --}}
-                    <div class="flex items-center justify-between px-6 py-4 border-t border-neutral-200/80 dark:border-neutral-800 bg-neutral-50/70 dark:bg-neutral-950/50">
+                    <div class="flex items-center justify-between px-6 py-4 border-t border-neutral-200 dark:border-dark-800 bg-neutral-50/70 dark:bg-dark-950/50">
                         <span class="text-xs text-neutral-500 dark:text-neutral-400">
                             Changes take effect immediately upon saving.
                         </span>
@@ -406,7 +406,7 @@
         </div>
 
         {{-- 3. Danger Zone Card --}}
-        <div class="card card-master overflow-hidden lg:col-span-4 lg:col-start-1 lg:row-start-2 border-rose-200/80! dark:border-rose-500/25! dark:bg-neutral-900!">
+        <div class="card card-master overflow-hidden lg:col-span-4 lg:col-start-1 lg:row-start-2 border-rose-200/80! dark:border-rose-500/25! dark:bg-dark-900!">
             <div class="p-5">
                 <p class="mt-1 text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
                     Permanently remove this short link and all associated click analytics. This action cannot be undone.

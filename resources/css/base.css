@@ -42,7 +42,7 @@ main {
 }
 
 .card {
-    @apply bg-white border border-zinc-200 rounded-lg shadow-xs;
+    @apply bg-white border border-neutral-200 rounded-lg shadow-xs;
     @apply dark:bg-dark-900 dark:border-dark-800;
 
     &.card-master {
@@ -54,22 +54,22 @@ main {
     @apply inline-flex shrink-0 items-center justify-center gap-1.5 px-3 py-2 active:scale-[0.99] cursor-pointer;
     @apply font-medium text-sm rounded-md shadow-xs;
     @apply bg-neutral-900 hover:bg-neutral-800/90 text-white;
-    @apply dark:bg-white dark:hover:bg-neutral-200 dark:text-slate-950;
+    @apply dark:bg-white dark:hover:bg-dark-200 dark:text-slate-950;
 }
 
 .btn-sec {
     @apply inline-flex shrink-0 items-center justify-center gap-1.5 px-3 py-2 active:scale-[0.99] cursor-pointer;
     @apply font-medium text-sm rounded-md shadow-xs;
-    @apply bg-white hover:bg-stone-100 text-slate-950;
-    @apply dark:bg-neutral-950 dark:hover:bg-neutral-900 dark:text-white;
-    @apply ring ring-stone-300 hover:ring-stone-300 dark:ring-neutral-700 dark:hover:ring-neutral-700;
+    @apply bg-white hover:bg-neutral-100 text-slate-950;
+    @apply dark:bg-dark-950 dark:hover:bg-dark-900 dark:text-white;
+    @apply ring ring-neutral-300 hover:ring-neutral-300 dark:ring-dark-700 dark:hover:ring-dark-700;
 }
 
 .btn-del {
     @apply inline-flex shrink-0 items-center justify-center gap-1.5 px-3 py-2 active:scale-[0.99] cursor-pointer;
     @apply font-medium text-sm rounded-lg shadow-xs;
     @apply bg-white hover:bg-red-50 text-red-600;
-    @apply dark:bg-neutral-950 dark:hover:bg-neutral-900 dark:text-red-500;
+    @apply dark:bg-dark-950 dark:hover:bg-dark-900 dark:text-red-500;
     @apply ring ring-red-200 hover:ring-red-300 dark:ring-red-950 dark:hover:ring-red-500;
 }
 
@@ -77,16 +77,16 @@ main {
     @apply inline-flex align-middle shrink-0 items-center justify-center px-1.25 py-1.25 active:scale-[0.99] cursor-pointer;
     @apply font-medium text-xs rounded-md shadow-xs;
     @apply bg-neutral-100 hover:bg-neutral-50 text-neutral-700 ;
-    @apply dark:bg-neutral-950 dark:hover:bg-neutral-900 dark:text-neutral-400 dark:hover:text-emerald-500;
-    @apply border border-neutral-300 hover:border-neutral-400 dark:border-neutral-700 dark:hover:border-emerald-500;
+    @apply dark:bg-dark-950 dark:hover:bg-dark-900 dark:text-neutral-400 dark:hover:text-emerald-500;
+    @apply border border-neutral-300 hover:border-neutral-400 dark:border-dark-700 dark:hover:border-emerald-500;
 }
 
 .btn-tbl-act-del {
     @apply inline-flex align-middle shrink-0 items-center justify-center px-1.25 py-1.25 active:scale-[0.99] cursor-pointer;
     @apply font-medium text-xs rounded-md shadow-xs;
     @apply bg-neutral-100 hover:bg-red-50 text-neutral-700 hover:text-red-800;
-    @apply dark:bg-neutral-950! dark:hover:bg-neutral-900 dark:text-neutral-400 dark:hover:text-red-500;
-    @apply border border-neutral-300 hover:border-red-400 dark:border-neutral-700 dark:hover:border-red-500;
+    @apply dark:bg-dark-950! dark:hover:bg-dark-900 dark:text-neutral-400 dark:hover:text-red-500;
+    @apply border border-neutral-300 hover:border-red-400 dark:border-dark-700 dark:hover:border-red-500;
 }
 
 
@@ -122,7 +122,7 @@ main {
         height: 0; width: 0;
 
         &:checked + .slider {
-            @apply bg-neutral-900 dark:bg-neutral-950;
+            @apply bg-neutral-900 dark:bg-dark-950;
             @apply border border-neutral-900 dark:border-dark-700;
 
             @apply before:bg-white dark:before:bg-emerald-500;
@@ -138,7 +138,7 @@ main {
 .form-input {
     @apply w-full px-3.5 py-2 text-sm shadow-2xs transition-all;
     @apply border border-neutral-300 focus:border-neutral-900 focus:outline-none rounded-lg bg-white dark:bg-dark-950 focus:ring-3 focus:ring-neutral-900/10  text-neutral-900 placeholder-neutral-400;
-    @apply dark:border-dark-700 dark:focus:border-neutral-400 dark:focus:ring-white/10 dark:text-white dark:placeholder-neutral-500;
+    @apply dark:border-dark-700 dark:focus:border-dark-400 dark:focus:ring-white/10 dark:text-white dark:placeholder-dark-500;
 }
 
 .link_icon {

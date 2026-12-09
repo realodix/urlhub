@@ -10,9 +10,9 @@
     <!-- Top Link Overview Card -->
     <div class="card card-master overflow-hidden">
         <!-- Card Header: Metadata & Action Buttons -->
-        <div class="flex flex-wrap items-center justify-between gap-4 px-6 py-4 border-b border-neutral-200/80 dark:border-dark-800 bg-neutral-50 dark:bg-dark-950/40">
+        <div class="flex flex-wrap items-center justify-between gap-4 px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-neutral-50 dark:bg-dark-950/40">
             <div class="flex flex-wrap items-center gap-2.5 text-xs text-neutral-500 dark:text-dark-400">
-                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 border border-neutral-200/80 dark:border-dark-700 rounded-md bg-white dark:bg-dark-800 font-medium text-neutral-600 dark:text-dark-300">
+                <span class="inline-flex items-center gap-1.5 px-2.5 py-1 border border-neutral-200 dark:border-dark-700 rounded-md bg-white dark:bg-dark-800 font-medium text-neutral-600 dark:text-dark-300">
                     @svg('icon-calendar', 'size-3.5 text-neutral-400 dark:text-dark-400')
                     <span>{{ $createdAt->toFormattedDateString() }}</span>
                 </span>
@@ -56,7 +56,7 @@
 
                 <div class="flex items-start gap-3.5">
                     <!-- Favicon Badge -->
-                    <div class="flex shrink-0 items-center justify-center w-11 h-11 p-2 border border-neutral-200/80 dark:border-dark-700 rounded-full bg-neutral-50 dark:bg-dark-800">
+                    <div class="flex shrink-0 items-center justify-center w-11 h-11 p-2 border border-neutral-200 dark:border-dark-700 rounded-full bg-neutral-50 dark:bg-dark-800">
                         <img
                             src="{{ \App\Helpers\Helper::faviconUrl($url->destination) }}"
                             alt=""
@@ -109,7 +109,7 @@
             </div>
 
             <!-- QR Code Box -->
-            <div class="flex flex-col self-center items-center justify-center p-4 border border-neutral-200/80 dark:border-dark-800 rounded-2xl bg-neutral-50 dark:bg-dark-950/50">
+            <div class="flex flex-col self-center items-center justify-center p-4 border border-neutral-200 dark:border-dark-800 rounded-2xl bg-neutral-50 dark:bg-dark-950/50">
                 <div class="overflow-hidden p-2.5 rounded-xl bg-white shadow-2xs ring-1 ring-neutral-200/60">
                     <img class="qrcode w-28 sm:w-32 h-28 sm:h-32" src="{{ $qrCode->getDataUri() }}" alt="QR Code">
                 </div>
@@ -123,7 +123,7 @@
     <!-- Analytics Section -->
     <div class="mt-6">
         @if ($canManage)
-            <div class="overflow-hidden p-5 sm:p-6 border border-neutral-200/80 dark:border-dark-800 rounded-lg bg-white dark:bg-dark-900 shadow-xs">
+            <div class="overflow-hidden p-5 sm:p-6 border border-neutral-200 dark:border-dark-800 rounded-lg bg-white dark:bg-dark-900 shadow-xs">
                 <x-tabs
                     :tabs="['day' => 'Day', 'week' => 'Week', 'month' => 'Month']"
                     activeTabClass="bg-neutral-50! dark:bg-dark-800!"
@@ -320,7 +320,7 @@
             </div>
         @else
             <!-- Guest / Unauthorized Notice -->
-            <div class="flex flex-col items-center justify-center px-6 py-10 border border-neutral-200/80 dark:border-dark-800 rounded-2xl bg-white dark:bg-dark-900 shadow-xs text-center">
+            <div class="flex flex-col items-center justify-center px-6 py-10 border border-neutral-200 dark:border-dark-800 rounded-2xl bg-white dark:bg-dark-900 shadow-xs text-center">
                 <div class="flex items-center justify-center w-11 h-11 border border-amber-200/70 dark:border-amber-800/40 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400">
                     @svg('icon-chart-line-alt', 'size-5')
                 </div>

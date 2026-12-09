@@ -22,8 +22,8 @@
         .dd-wrapper {
             /* .btn-sec-subtle */
             button {
-                @apply bg-neutral-100 hover:bg-neutral-50 active:bg-neutral-100 hover:border-stone-400/70;
-                @apply dark:hover:text-emerald-500 dark:bg-dark-800 dark:hover:bg-dark-800 dark:hover:border-emerald-500;
+                @apply bg-neutral-100 hover:bg-neutral-50 active:bg-neutral-100 hover:border-neutral-400/70;
+                @apply dark:hover:text-emerald-500 dark:bg-dark-950 dark:hover:bg-dark-900 dark:ring-dark-800 dark:hover:ring-dark-700;
             }
 
             svg {
@@ -48,8 +48,8 @@
                     @apply text-base text-slate-800 hover:bg-neutral-100 font-normal text-center no-underline align-middle tracking-wide;
                     @apply dark:text-dark-400 dark:border-dark-700;
 
-                    @apply bg-neutral-100 hover:bg-neutral-50 active:bg-neutral-100 hover:border-stone-400/70;
-                    @apply dark:hover:text-emerald-500 dark:bg-dark-900 dark:hover:bg-dark-800 dark:hover:border-emerald-500;
+                    @apply bg-neutral-100 hover:bg-neutral-50 active:bg-neutral-100 hover:border-neutral-400/70;
+                    @apply dark:hover:text-emerald-500 dark:bg-dark-950 dark:hover:bg-dark-800 dark:hover:border-emerald-500;
                 }
 
                 .dd-reset {
@@ -68,8 +68,12 @@
         @layer utilities { @apply dark:bg-transparent!; }
 
         thead {
-            @apply bg-neutral-50 dark:bg-dark-950/40;
+            @apply bg-neutral-50 dark:bg-[#111111];
             @apply not-visited:shadow-none rounded-t-lg;
+
+            tr {
+                @apply dark:dark:bg-[#111111];
+            }
         }
 
         tr {
@@ -85,12 +89,12 @@
 
     button, input, select {
         @apply focus-within:focus:ring-neutral-400 focus-within:ring-neutral-400 focus-within:ring-1;
-        @apply dark:bg-dark-800 dark:ring-dark-700 dark:focus-within:focus:ring-dark-600 dark:focus-within:ring-dark-600;
+        @apply dark:bg-dark-950 dark:ring-dark-800 dark:focus-within:focus:ring-dark-600 dark:focus-within:ring-dark-600;
     }
 
     input, button {
-        @apply ring-border-300 hover:ring-stone-400/70;
-        @apply dark:ring-dark-700 dark:hover:ring-dark-600;
+        @apply ring-border-300 hover:ring-neutral-400/70;
+        @apply dark:ring-dark-800 dark:hover:ring-dark-600;
     }
 
     select {
@@ -106,17 +110,17 @@
         }
         nav {
             span, a {
-                @apply border-border-300/70 dark:border-dark-700;
+                @apply border-border-300/70 dark:border-dark-800;
             }
 
             span {
-                @apply bg-white text-slate-800 dark:bg-dark-800 dark:text-emerald-500;
+                @apply bg-white text-slate-800 dark:bg-dark-900 dark:text-emerald-500;
                 @apply first:rounded-l-md last:rounded-r-md;
             }
 
             a {
                 @apply bg-neutral-100 hover:bg-neutral-50 hover:text-slate-800;
-                @apply dark:bg-dark-800 dark:hover:bg-dark-800! dark:text-dark-400 dark:hover:text-emerald-500;
+                @apply dark:bg-dark-950 dark:hover:bg-dark-800! dark:text-dark-400 dark:hover:text-emerald-500;
                 @apply first:border-r-0 nth-last-[-n+2]:border-l-0;
             }
         }

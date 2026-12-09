@@ -4,7 +4,7 @@
 
 .navbar {
     @apply bg-white border-b border-border-300/70;
-    @apply dark:bg-dark-950/40 dark:border-dark-700;
+    @apply dark:bg-dark-950/40 dark:border-dark-800;
 
     .navbar-brand {
         @apply flex items-center text-3xl md:text-4xl;
@@ -15,7 +15,7 @@
     }
 
     .nav-item {
-        @apply text-sm text-slate-800 hover:bg-neutral-100 focus:bg-zinc-200 leading-5;
+        @apply text-sm text-slate-800 hover:bg-neutral-100 focus:bg-neutral-200 leading-5;
         @apply dark:text-dark-400 dark:hover:text-emerald-600 dark:hover:bg-dark-950/40 dark:focus:bg-dark-950/40;
         @apply block px-4 py-2 focus:outline-none transition;
 

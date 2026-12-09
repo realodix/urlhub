@@ -24,7 +24,7 @@
 
             <!-- Card 1: General Access -->
             <div class="card card-master overflow-hidden">
-                <div class="px-6 py-4 border-b border-neutral-200/80 dark:border-neutral-800 bg-zinc-100 dark:bg-neutral-950/40">
+                <div class="px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-neutral-50 dark:bg-dark-950/40">
                     <h2 class="font-semibold text-base text-neutral-900 dark:text-white">
                         General Access
                     </h2>
@@ -33,7 +33,7 @@
                     </p>
                 </div>
 
-                <div class="px-6 divide-y divide-neutral-100 dark:divide-neutral-800">
+                <div class="px-6 divide-y divide-neutral-100 dark:divide-dark-800">
                     <!-- Guest Shortening -->
                     <div class="flex items-start justify-between gap-6 py-5">
                         <div class="space-y-1">
@@ -74,7 +74,7 @@
 
             <!-- Card 2: Short URL -->
             <div class="card card-master overflow-hidden">
-                <div class="px-6 py-4 border-b border-neutral-200/80 dark:border-neutral-800 bg-zinc-100 dark:bg-neutral-950/40">
+                <div class="px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-neutral-50 dark:bg-dark-950/40">
                     <h2 class="font-semibold text-base text-neutral-900 dark:text-white">
                         Short URL
                     </h2>
@@ -83,7 +83,7 @@
                     </p>
                 </div>
 
-                <div class="px-6 divide-y divide-neutral-100 dark:divide-neutral-800">
+                <div class="px-6 divide-y divide-neutral-100 dark:divide-dark-800">
                     <!-- Keyword Length -->
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 py-5">
                         <div class="space-y-1 max-w-md">
@@ -93,7 +93,7 @@
                             <p class="text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
                                 Number of characters used in generated short URL keywords.
                             </p>
-                            <span class="inline-block px-2 py-0.5 rounded-md bg-neutral-100 dark:bg-neutral-800 font-medium tabular-nums text-[11px] text-neutral-600 dark:text-emerald-300">
+                            <span class="inline-block px-2 py-0.5 rounded-md bg-neutral-100 dark:bg-dark-800 font-medium tabular-nums text-[11px] text-neutral-600 dark:text-emerald-300">
                                 Range: {{ $settings::KEY_LEN_LOW }} – {{ $settings::KEY_LEN_UP }}
                             </span>
                         </div>
@@ -113,7 +113,7 @@
                             <p class="text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
                                 Minimum number of characters allowed when creating a custom keyword.
                             </p>
-                            <span class="inline-block px-2 py-0.5 rounded-md bg-neutral-100 dark:bg-neutral-800 font-medium tabular-nums text-[11px] text-neutral-600 dark:text-emerald-300">
+                            <span class="inline-block px-2 py-0.5 rounded-md bg-neutral-100 dark:bg-dark-800 font-medium tabular-nums text-[11px] text-neutral-600 dark:text-emerald-300">
                                 Range: {{ $settings::CST_KEY_MIN_LEN_LOW }} – {{ $settings::CST_KEY_MIN_LEN_UP }}
                             </span>
                         </div>
@@ -133,7 +133,7 @@
                             <p class="text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
                                 Maximum number of characters allowed when creating a custom keyword.
                             </p>
-                            <span class="inline-block px-2 py-0.5 rounded-md bg-neutral-100 dark:bg-neutral-800 font-medium tabular-nums text-[11px] text-neutral-600 dark:text-emerald-300">
+                            <span class="inline-block px-2 py-0.5 rounded-md bg-neutral-100 dark:bg-dark-800 font-medium tabular-nums text-[11px] text-neutral-600 dark:text-emerald-300">
                                 Range: {{ $settings::CST_KEY_MAX_LEN_LOW }} – {{ $settings::CST_KEY_MAX_LEN_UP }}
                             </span>
                         </div>
@@ -184,7 +184,7 @@
 
             <!-- Card 3: Redirection -->
             <div class="card card-master overflow-hidden">
-                <div class="px-6 py-4 border-b border-neutral-200/80 dark:border-neutral-800 bg-zinc-100 dark:bg-neutral-950/40">
+                <div class="px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-neutral-50 dark:bg-dark-950/40">
                     <h2 class="font-semibold text-base text-neutral-900 dark:text-white">
                         Redirection
                     </h2>
@@ -193,7 +193,7 @@
                     </p>
                 </div>
 
-                <div class="px-6 divide-y divide-neutral-100 dark:divide-neutral-800">
+                <div class="px-6 divide-y divide-neutral-100 dark:divide-dark-800">
                     <!-- Forward Query Parameters -->
                     <div class="flex items-start justify-between gap-6 py-5">
                         <div class="space-y-1.5">
@@ -202,9 +202,9 @@
                             </label>
                             <p class="text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
                                 Forward query parameters from your short link to the destination URL. For example,
-                                <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://short.link/abc?utm_medium=social</code>
+                                <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-dark-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://short.link/abc?utm_medium=social</code>
                                 will redirect to
-                                <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://example.com?utm_medium=social</code>.
+                                <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-dark-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://example.com?utm_medium=social</code>.
                             </p>
                         </div>
                         <div class="shrink-0 pt-0.5">
@@ -236,7 +236,7 @@
             </div>
 
             <!-- Sticky Global Action Bar -->
-            <div class="sticky bottom-4 z-20 flex items-center justify-between px-6 py-3.5 border border-neutral-200/90 dark:border-neutral-800 rounded-lg bg-white/90 dark:bg-neutral-950/80 shadow-lg backdrop-blur-md">
+            <div class="sticky bottom-4 z-20 flex items-center justify-between px-6 py-3.5 border border-neutral-200/90 dark:border-dark-800 rounded-lg bg-white/90 dark:bg-dark-950/80 shadow-lg backdrop-blur-md">
                 <p class="text-xs text-neutral-500 dark:text-neutral-400">
                     Changes take effect immediately after saving.
                 </p>

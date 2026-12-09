@@ -4,10 +4,10 @@
 @section('content')
 <div class="container-alt max-w-5xl">
     {{-- Page Header --}}
-    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8 pb-6 border-b border-neutral-200/80 dark:border-neutral-800">
+    <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8 pb-6 border-b border-neutral-200 dark:border-dark-800">
         <div class="flex items-center gap-4 mx-4 sm:mx-0">
             {{-- Avatar Initials Badge --}}
-            <div class="flex shrink-0 items-center justify-center size-12 border border-neutral-200/80 dark:border-neutral-700 rounded-2xl bg-white dark:bg-neutral-900 shadow-2xs font-bold text-lg uppercase text-neutral-700 dark:text-neutral-200">
+            <div class="flex shrink-0 items-center justify-center size-12 border border-neutral-200 dark:border-dark-700 rounded-2xl bg-white dark:bg-dark-900 shadow-2xs font-bold text-lg uppercase text-neutral-700 dark:text-neutral-200">
                 {{ mb_substr($user->name, 0, 2) }}
             </div>
             <div>
@@ -54,7 +54,7 @@
             {{-- Right Column --}}
             <div class="lg:col-span-8">
                 <div class="card card-master overflow-hidden">
-                    <div class="divide-y divide-neutral-200/80 dark:divide-neutral-800">
+                    <div class="divide-y divide-neutral-200/80 dark:divide-dark-800">
                         {{-- Username Field --}}
                         <div class="p-6">
                             <div class="flex items-center justify-between">
@@ -107,7 +107,7 @@
 
         {{-- Section 2: Link Behavior (Only shown if settings()->forward_query is enabled) --}}
         @if (settings()->forward_query)
-            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 pt-8 border-t border-neutral-200/80 dark:border-neutral-800">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 lg:gap-8 pt-8 border-t border-neutral-200 dark:border-dark-800">
                 {{-- Left Column --}}
                 <div class="lg:col-span-4 mx-4 sm:mx-0">
                     <h2 class="font-semibold text-base text-neutral-900 dark:text-white">
@@ -130,9 +130,9 @@
                                 </div>
                                 <p class="text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
                                     Forward query parameters from your short link to the destination URL. For example,
-                                    <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://short.link/abc?utm_medium=social</code>
+                                    <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-dark-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://short.link/abc?utm_medium=social</code>
                                     will redirect to
-                                    <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-neutral-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://example.com?utm_medium=social</code>.
+                                    <code class="px-1.5 py-0.5 rounded bg-neutral-100 dark:bg-dark-800 font-mono text-[11px] text-neutral-700 dark:text-neutral-300">https://example.com?utm_medium=social</code>.
                                 </p>
                             </div>
 

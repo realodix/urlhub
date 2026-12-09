@@ -5,7 +5,7 @@
 <div class="container-alt max-w-340">
     <div class="gird-cols-1 grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 mb-8">
         <!-- Card 1: Links -->
-        <div class="group relative overflow-hidden p-4 border border-neutral-200/80 hover:border-neutral-300 dark:border-neutral-800 dark:hover:border-neutral-700 rounded-2xl bg-white dark:bg-neutral-900 shadow-xs duration-200">
+        <div class="group relative overflow-hidden p-4 border border-neutral-200 hover:border-neutral-300 dark:border-dark-800 dark:hover:border-dark-700 rounded-2xl bg-white dark:bg-dark-900 shadow-xs duration-200">
             <!-- Subtle decorative background glow -->
             <div class="absolute -top-7 -right-7 w-24 h-24 rounded-full bg-emerald-500/5 dark:bg-emerald-400/10 group-hover:scale-125 transition-transform duration-300 pointer-events-none"></div>
 
@@ -23,14 +23,14 @@
                 </div>
             </div>
 
-            <div class="flex items-center gap-1.5 mt-4 pt-3 border-t border-neutral-200 dark:border-neutral-800 text-xs text-neutral-500 dark:text-neutral-400">
+            <div class="flex items-center gap-1.5 mt-4 pt-3 border-t border-neutral-200 dark:border-dark-800 text-xs text-neutral-500 dark:text-neutral-400">
                 <span class="inline-block w-1.5 h-1.5 rounded-full bg-emerald-500"></span>
                 <span>Your shortened URLs</span>
             </div>
         </div>
 
         <!-- Card 2: Visits -->
-        <div class="group relative overflow-hidden p-4 border border-neutral-200/80 hover:border-neutral-300 dark:border-neutral-800 dark:hover:border-neutral-700 rounded-2xl bg-white dark:bg-neutral-900 shadow-xs duration-200">
+        <div class="group relative overflow-hidden p-4 border border-neutral-200 hover:border-neutral-300 dark:border-dark-800 dark:hover:border-dark-700 rounded-2xl bg-white dark:bg-dark-900 shadow-xs duration-200">
             <!-- Subtle decorative background glow -->
             <div class="absolute -top-7 -right-7 w-24 h-24 rounded-full bg-amber-500/5 dark:bg-amber-400/10 group-hover:scale-125 transition-transform duration-300 pointer-events-none"></div>
 
@@ -48,14 +48,14 @@
                 </div>
             </div>
 
-            <div class="flex items-center gap-1.5 mt-4 pt-3 border-t border-neutral-200 dark:border-neutral-800 text-xs text-neutral-500 dark:text-neutral-400">
+            <div class="flex items-center gap-1.5 mt-4 pt-3 border-t border-neutral-200 dark:border-dark-800 text-xs text-neutral-500 dark:text-neutral-400">
                 <span class="inline-block w-1.5 h-1.5 rounded-full bg-amber-500"></span>
                 <span>Total clicks on your links</span>
             </div>
         </div>
 
         <!-- Card 3: Visitors -->
-        <div class="group relative overflow-hidden p-4 border border-neutral-200/80 hover:border-neutral-300 dark:border-neutral-800 dark:hover:border-neutral-700 rounded-2xl bg-white dark:bg-neutral-900 shadow-xs duration-200">
+        <div class="group relative overflow-hidden p-4 border border-neutral-200 hover:border-neutral-300 dark:border-dark-800 dark:hover:border-dark-700 rounded-2xl bg-white dark:bg-dark-900 shadow-xs duration-200">
             <!-- Subtle decorative background glow -->
             <div class="absolute -top-7 -right-7 w-24 h-24 rounded-full bg-blue-500/5 dark:bg-blue-400/10 group-hover:scale-125 transition-transform duration-300 pointer-events-none"></div>
 
@@ -73,7 +73,7 @@
                 </div>
             </div>
 
-            <div class="flex items-center gap-1.5 mt-4 pt-3 border-t border-neutral-200 dark:border-neutral-800 text-xs text-neutral-500 dark:text-neutral-400">
+            <div class="flex items-center gap-1.5 mt-4 pt-3 border-t border-neutral-200 dark:border-dark-800 text-xs text-neutral-500 dark:text-neutral-400">
                 <span class="inline-block w-1.5 h-1.5 rounded-full bg-blue-500"></span>
                 <span>Unique visitors reached</span>
             </div>

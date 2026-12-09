@@ -12,7 +12,7 @@
             <button
                 x-on:click="activeTab = '{{ $key }}'"
                 x-bind:class="{
-                    'bg-white dark:bg-dark-800 text-neutral-800 dark:text-emerald-500 border-x border-t border-neutral-200/80 dark:border-dark-800 {{$activeTabClass}}': activeTab === '{{ $key }}',
+                    'bg-white dark:bg-dark-800 text-neutral-800 dark:text-emerald-500 border-x border-t border-neutral-200 dark:border-dark-800 {{$activeTabClass}}': activeTab === '{{ $key }}',
                     'text-dark-500 dark:hover:text-emerald-700 {{ $inactiveTabClass }}': activeTab !== '{{ $key }}'
                 }"
                 class="px-4 py-2 rounded-t-lg font-medium focus:outline-none cursor-pointer {{ $tabsClass }}"

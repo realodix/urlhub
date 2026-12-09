@@ -128,7 +128,7 @@
         </div>
 
         <!-- Footer Actions -->
-        <div class="flex items-center justify-end gap-3 pt-4 border-t border-neutral-200 dark:border-neutral-700">
+        <div class="flex items-center justify-end gap-3 pt-4 border-t border-neutral-200 dark:border-dark-700">
             <button type="submit" :disabled="passwordConfirmation.length > 0 && password !== passwordConfirmation"
                 class="btn-prim disabled:opacity-50 disabled:cursor-not-allowed"
             >

@@ -105,7 +105,7 @@
                 </div>
 
                 {{-- Card Footer Action Bar --}}
-                <div class="flex items-center justify-between gap-4 px-6 py-4 border-t border-neutral-200 dark:border-dark-800 bg-zinc-50 dark:bg-dark-950/50">
+                <div class="flex items-center justify-between gap-4 px-6 py-4 border-t border-neutral-200 dark:border-dark-800 bg-neutral-50 dark:bg-dark-950/50">
                     <span class="text-xs text-slate-500 dark:text-dark-400">
                         You will stay logged in after changing your password.
                     </span>
