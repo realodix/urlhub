@@ -21,11 +21,6 @@
                             <span class="size-1.5 rounded-full bg-amber-500"></span>
                             Expired
                         </span>
-                    @else
-                        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 border border-emerald-200/80 dark:border-emerald-500/30 rounded-full bg-emerald-50 dark:bg-emerald-500/10 font-semibold text-xs text-emerald-700 dark:text-emerald-400">
-                            <span class="size-1.5 rounded-full bg-emerald-500"></span>
-                            Active
-                        </span>
                     @endif
                     @if ($url->isProtected())
                         <span class="inline-flex items-center gap-1 px-2.5 py-0.5 border border-blue-200/80 dark:border-blue-500/30 rounded-full bg-blue-50 dark:bg-blue-500/10 font-medium text-xs text-blue-700 dark:text-blue-400">
