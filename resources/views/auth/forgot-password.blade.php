@@ -20,7 +20,7 @@
 
     <div class="auth-box overflow-hidden border border-neutral-200 dark:border-dark-800 rounded-2xl bg-white dark:bg-dark-900 shadow-[0_8px_30px_rgb(0,0,0,0.04)]">
         <h1 class="mb-6 font-extrabold text-2xl lg:text-5xl tracking-tight">Forgot Password</h1>
-        <p class="text-sm text-neutral-600 dark:text-dark-400">
+        <p class="dark:text-dark-400 text-sm text-neutral-600">
             Just let us know your email address and we will email you a password reset link that will allow you to choose a new one.
         </p>
 
@@ -39,7 +39,7 @@
         </form>
 
         <div class="mt-4 text-center">
-            <p>Know your password? <a class="text-primary-700 hover:text-primary-700 dark:text-primary-600 font-medium" href="{{ route('login') }}">Login</a></p>
+            <p>Know your password? <a class="font-medium text-blue-700 hover:text-blue-800 dark:text-emerald-500 dark:hover:text-emerald-600" href="{{ route('login') }}">Login</a></p>
         </div>
     </div>
 </div>

@@ -17,13 +17,13 @@
                         {{ $url->keyword }}
                     </h1>
                     @if ($url->isExpired())
-                        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 border border-amber-200/80 dark:border-amber-500/30 rounded-full bg-amber-50 dark:bg-amber-500/10 font-semibold text-xs text-amber-700 dark:text-amber-400">
-                            <span class="size-1.5 rounded-full bg-amber-500"></span>
+                        <span class="inline-flex items-center gap-1.5 px-2.5 py-0.5 border border-pink-200/80 dark:border-pink-500/30 rounded-full bg-pink-50 dark:bg-pink-500/10 font-semibold text-xs text-pink-700 dark:text-pink-400">
+                            <span class="size-1.5 rounded-full bg-pink-500"></span>
                             Expired
                         </span>
                     @endif
                     @if ($url->isProtected())
-                        <span class="inline-flex items-center gap-1 px-2.5 py-0.5 border border-blue-200/80 dark:border-blue-500/30 rounded-full bg-blue-50 dark:bg-blue-500/10 font-medium text-xs text-blue-700 dark:text-blue-400">
+                        <span class="inline-flex items-center gap-1 px-2.5 py-0.5 border border-sky-200/80 dark:border-sky-500/30 rounded-full bg-sky-50 dark:bg-sky-500/10 font-medium text-xs text-sky-700 dark:text-sky-400">
                             <svg class="size-3" fill="none" viewBox="0 0 24 24" stroke="currentColor" stroke-width="2">
                                 <path stroke-linecap="round" stroke-linejoin="round" d="M16.5 10.5V6.75a4.5 4.5 0 10-9 0v3.75m-.75 11.25h10.5a2.25 2.25 0 002.25-2.25v-6.75a2.25 2.25 0 00-2.25-2.25H6.75a2.25 2.25 0 00-2.25 2.25v6.75a2.25 2.25 0 002.25 2.25z" />
                             </svg>
@@ -57,19 +57,19 @@
         @include('partials.messages')
 
         @if ($url->isExpired())
-            <div role="alert" class="p-4 border border-amber-200/90 dark:border-amber-500/30 rounded-lg bg-amber-50/80 dark:bg-amber-500/10 shadow-xs">
+            <div role="alert" class="p-4 border border-pink-200/90 dark:border-pink-500/30 rounded-lg bg-pink-50/80 dark:bg-pink-500/10 shadow-xs">
                 <div class="flex items-start gap-3">
-                    <div class="flex shrink-0 items-center justify-center mt-0.5 size-8 rounded-xl bg-amber-500/15 text-amber-600 dark:text-amber-400">
+                    <div class="flex shrink-0 items-center justify-center mt-0.5 size-8 rounded-xl bg-pink-500/15 text-pink-600 dark:text-pink-400">
                         @svg('icon-sign-warning', 'size-4.5!')
                     </div>
                     <div class="text-sm">
-                        <p class="font-semibold text-amber-900 dark:text-amber-300">
+                        <p class="font-semibold text-pink-900 dark:text-pink-300">
                             This short link has expired
                         </p>
-                        <p class="text-amber-800/90 dark:text-amber-200/80 mt-0.5">
+                        <p class="text-pink-800/90 dark:text-pink-200/80 mt-0.5">
                             @if ($url->expired_url)
                                 Visitors are currently being redirected to
-                                <a href="{{ $url->expired_url }}" class="font-mono font-semibold text-xs underline decoration-amber-500/60 hover:text-amber-950 dark:hover:text-white" target="_blank" rel="noopener noreferrer">{{ urlDisplay($url->expired_url, 90) }}</a>.
+                                <a href="{{ $url->expired_url }}" class="font-mono font-semibold text-xs underline decoration-pink-500/60 hover:text-pink-950 dark:hover:text-white" target="_blank" rel="noopener noreferrer">{{ urlDisplay($url->expired_url, 90) }}</a>.
                             @else
                                 Visitors can no longer access the destination URL until expiration rules are updated.
                             @endif
@@ -98,7 +98,7 @@
                         <span>Author</span>
                     </span>
                     <a href="{{ route('dboard.allurl.u-user', $urlAuthorName) }}"
-                        class="transition-colors font-semibold underline decoration-dotted decoration-neutral-300 dark:decoration-dark-600 underline-offset-4 text-neutral-800 hover:text-blue-600 dark:text-neutral-200 dark:hover:text-emerald-400"
+                        class="transition-colors font-semibold hover:underline decoration-dotted decoration-neutral-300 dark:decoration-dark-600 underline-offset-4 text-neutral-800 dark:text-neutral-200 dark:hover:text-emerald-400"
                         title="View all links from this user">
                         {{ $url->author->name }}
                     </a>
@@ -215,8 +215,8 @@
                             >
                                 <button type="button"
                                     x-on:click="open = !open"
-                                    class="flex items-center justify-between w-full px-4 py-3 border border-neutral-200 dark:border-dark-700/80 rounded-xl bg-neutral-100 hover:bg-neutral-200 dark:bg-dark-950/60 dark:hover:bg-dark-800/70 transition-colors text-left cursor-pointer"
-                                    x-bind:class="open ? 'bg-neutral-200! dark:bg-dark-800/70!' : ''"
+                                    class="flex items-center justify-between w-full px-4 py-3 border border-neutral-200 dark:border-dark-700/80 rounded-xl bg-neutral-50 hover:bg-neutral-100 dark:bg-dark-950/60 dark:hover:bg-dark-800/70 transition-colors text-left cursor-pointer"
+                                    x-bind:class="open ? 'bg-neutral-100! dark:bg-dark-800/70!' : ''"
                                 >
                                     <div class="flex items-center gap-2.5">
                                         <span
@@ -401,7 +401,7 @@
         </div>
 
         {{-- 3. Danger Zone Card --}}
-        <div class="card card-master overflow-hidden lg:col-span-4 lg:col-start-1 lg:row-start-2 border-rose-200/80! dark:border-rose-500/25! dark:bg-dark-900!">
+        <div class="card card-master overflow-hidden lg:col-span-4 lg:col-start-1 lg:row-start-2 border-pink-200/80! dark:border-pink-500/25! dark:bg-dark-900!">
             <div class="p-5">
                 <p class="mt-1 text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
                     Permanently remove this short link and all associated click analytics. This action cannot be undone.

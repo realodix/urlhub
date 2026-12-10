@@ -32,7 +32,7 @@
             </div>
             <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <!-- Registered Users -->
-                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-indigo-50/40 dark:to-indigo-950/20">
+                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white via-white to-indigo-50/40 dark:bg-none dark:bg-dark-950/50">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
                             <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
@@ -50,7 +50,7 @@
                 </div>
 
                 <!-- Guest Users -->
-                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-slate-100/50 dark:to-slate-800/25">
+                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white via-white to-slate-100/50 dark:bg-none dark:bg-dark-950/50">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
                             <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
@@ -76,7 +76,7 @@
             </div>
             <dl class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <!-- Total Links -->
-                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-emerald-50/40 dark:to-emerald-950/20">
+                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white via-white to-emerald-50/40 dark:bg-none dark:bg-dark-950/50">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
                             <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
@@ -101,7 +101,7 @@
                 </div>
 
                 <!-- User Links -->
-                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-indigo-50/40 dark:to-indigo-950/20">
+                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white via-white to-indigo-50/40 dark:bg-none dark:bg-dark-950/50">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
                             <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
@@ -123,7 +123,7 @@
                 </div>
 
                 <!-- Guest Links -->
-                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-slate-100/50 dark:to-slate-800/25">
+                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white via-white to-slate-100/50 dark:bg-none dark:bg-dark-950/50">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
                             <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
@@ -153,7 +153,7 @@
             </div>
             <dl class="grid grid-cols-1 sm:grid-cols-3 gap-4">
                 <!-- Total Visits -->
-                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-amber-50/40 dark:to-amber-950/20">
+                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white via-white to-amber-50/40 dark:bg-none dark:bg-dark-950/50">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
                             <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
@@ -178,7 +178,7 @@
                 </div>
 
                 <!-- User Visits -->
-                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-indigo-50/40 dark:to-indigo-950/20">
+                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white via-white to-indigo-50/40 dark:bg-none dark:bg-dark-950/50">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
                             <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
@@ -200,7 +200,7 @@
                 </div>
 
                 <!-- Guest Visits -->
-                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white dark:from-dark-900 via-white dark:via-dark-900 to-slate-100/50 dark:to-slate-800/25">
+                <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-linear-to-br from-white via-white to-slate-100/50 dark:bg-none dark:bg-dark-950/50">
                     <div class="flex items-center justify-between gap-2">
                         <div class="flex items-center gap-2">
                             <dt class="font-medium text-sm text-neutral-600 dark:text-dark-300">
@@ -248,7 +248,7 @@
 
             <dl class="grid grid-cols-1 sm:grid-cols-2 gap-4 mt-4">
                 <!-- Capacity -->
-                <div class="relative overflow-hidden p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
+                <div class="relative overflow-hidden p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-950/50">
                     <div class="absolute -top-6 -right-6 w-22 h-22 rounded-full bg-purple-500/5 dark:bg-purple-400/10 pointer-events-none"></div>
 
                     <div class="flex items-start justify-between gap-4">
@@ -274,7 +274,7 @@
                 </div>
 
                 <!-- Keyword Space Used -->
-                <div class="relative overflow-hidden p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
+                <div class="relative overflow-hidden p-4 border border-neutral-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-950/50">
                     <div class="absolute -top-6 -right-6 w-22 h-22 rounded-full bg-rose-500/5 dark:bg-rose-400/10 pointer-events-none"></div>
 
                     <div class="flex items-start justify-between gap-4">
@@ -333,7 +333,7 @@
                     <div class="group py-4 first:pt-1 last:pb-1">
                         <div class="flex items-start justify-between gap-4">
                             <div class="flex flex-1 items-start gap-3 min-w-0">
-                                <span class="shrink-0 mt-0.5 w-6 font-medium tabular-nums text-xs text-neutral-400 dark:text-dark-500">
+                                <span class="shrink-0 mt-0.5 w-6 font-medium tabular-nums text-xs text-neutral-500 dark:text-dark-500">
                                     {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
                                 </span>
 
@@ -342,24 +342,24 @@
                                         <a
                                             href="{{ $url->short_url }}"
                                             target="_blank"
-                                            class="font-medium text-sm truncate text-neutral-900 hover:text-blue-600 dark:text-white dark:hover:text-emerald-400"
+                                            class="font-semibold text-sm truncate text-neutral-900 hover:text-blue-600 dark:text-white dark:hover:text-emerald-400"
                                         >
                                             {{ $url->keyword }}
                                         </a>
 
                                         <a
                                             href="{{ route('link.edit', $url) }}"
-                                            class="text-sm truncate text-neutral-500 hover:text-neutral-900 dark:text-dark-400 dark:hover:text-white"
+                                            class="text-sm truncate text-neutral-700 hover:text-neutral-900 dark:text-dark-400 dark:hover:text-white"
                                             title="{{ $url->destination }}"
                                         >
                                             {{ Str::limit($url->destination, 50) }}
                                         </a>
                                     </div>
 
-                                    <p class="mt-1 text-xs text-neutral-400 dark:text-dark-500">
+                                    <p class="mt-1 text-xs text-neutral-500 dark:text-dark-500">
                                         by
                                         <a href="{{ route('dboard.allurl.u-user', $url->author) }}"
-                                            class="text-neutral-500 hover:text-blue-600 dark:text-dark-400 dark:hover:text-emerald-400"
+                                            class="font-semibold text-neutral-600 hover:text-blue-600 dark:text-dark-400 dark:hover:text-emerald-400"
                                         >
                                             {{ $url->author->name }}
                                         </a>
@@ -370,10 +370,10 @@
                             </div>
 
                             <div class="shrink-0 tabular-nums text-right">
-                                <div class="font-medium text-sm text-neutral-900 dark:text-white">
+                                <div class="font-semibold text-sm text-neutral-900 dark:text-white">
                                     {{ number_format($url->visits_count) }}
                                 </div>
-                                <div class="mt-0.5 text-xs text-neutral-400 dark:text-dark-500">
+                                <div class="mt-0.5 text-xs text-neutral-500 dark:text-dark-500">
                                     {{ $percentage }}%
                                 </div>
                             </div>

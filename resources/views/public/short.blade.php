@@ -123,10 +123,10 @@
     <!-- Analytics Section -->
     <div class="mt-6">
         @if ($canManage)
-            <div class="overflow-hidden p-5 sm:p-6 border border-neutral-200 dark:border-dark-800 rounded-lg bg-white dark:bg-dark-900 shadow-xs">
+            {{-- <div class="overflow-hidden p-5 sm:p-6 border border-neutral-200 dark:border-dark-800 rounded-lg bg-white dark:bg-dark-900 shadow-xs"> --}}
                 <x-tabs
                     :tabs="['day' => 'Day', 'week' => 'Week', 'month' => 'Month']"
-                    activeTabClass="bg-neutral-50! dark:bg-dark-800!"
+                    activeTabClass="dark:bg-dark-800!"
                     contentClass="p-1"
                 >
                     <x-slot:day>
@@ -144,7 +144,7 @@
 
                 <x-tabs
                     :tabs="['a' => 'Referrers', 'b' => 'Browsers', 'c' => 'OS']"
-                    activeTabClass="bg-neutral-50! dark:bg-dark-800!"
+                    activeTabClass="dark:bg-dark-800!"
                     contentClass="px-4 md:px-8 md:py-4"
                 >
                     {{-- Referrers --}}
@@ -317,7 +317,7 @@
                         @endforelse
                     </x-slot:c>
                 </x-tabs>
-            </div>
+            {{-- </div> --}}
         @else
             <!-- Guest / Unauthorized Notice -->
             <div class="flex flex-col items-center justify-center px-6 py-10 border border-neutral-200 dark:border-dark-800 rounded-2xl bg-white dark:bg-dark-900 shadow-xs text-center">
