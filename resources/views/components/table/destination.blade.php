@@ -14,7 +14,7 @@
         <a href="{{ $destination }}" target="_blank" title="{{ $destination }}" rel="noopener noreferrer"
             class="text-slate-600 hover:text-emerald-700 dark:text-dark-400 dark:hover:text-emerald-400"
         >
-            @svg('open-link-in-new')
+            @svg('icon-link-open-in-new')
         </a>
     </div>
 </div>
