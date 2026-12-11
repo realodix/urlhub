@@ -24,6 +24,15 @@
 
             <!-- Card 1: General Access -->
             <div class="card card-master overflow-hidden">
+                <div class="px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-neutral-50 dark:bg-dark-950/40">
+                    <h2 class="font-semibold text-base text-neutral-900 dark:text-white">
+                        General Access
+                    </h2>
+                    <p class="mt-0.5 text-xs text-neutral-500 dark:text-neutral-400">
+                        Control public permissions for creating links and registering accounts.
+                    </p>
+                </div>
+
                 <div class="px-6 divide-y divide-neutral-100 dark:divide-dark-800">
                     <!-- Guest Shortening -->
                     <div class="flex items-start justify-between gap-6 py-5">
@@ -65,6 +74,15 @@
 
             <!-- Card 2: Short URL -->
             <div class="card card-master overflow-hidden">
+                <div class="px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-neutral-50 dark:bg-dark-950/40">
+                    <h2 class="font-semibold text-base text-neutral-900 dark:text-white">
+                        Short URL
+                    </h2>
+                    <p class="mt-0.5 text-xs text-neutral-500 dark:text-neutral-400">
+                        Configure keyword character limits, metadata fetching, and favicon sources.
+                    </p>
+                </div>
+
                 <div class="px-6 divide-y divide-neutral-100 dark:divide-dark-800">
                     <!-- Keyword Length -->
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 py-5">
@@ -166,6 +184,15 @@
 
             <!-- Card 3: Redirection -->
             <div class="card card-master overflow-hidden">
+                <div class="px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-neutral-50 dark:bg-dark-950/40">
+                    <h2 class="font-semibold text-base text-neutral-900 dark:text-white">
+                        Redirection
+                    </h2>
+                    <p class="mt-0.5 text-xs text-neutral-500 dark:text-neutral-400">
+                        Customize URL parameter forwarding and visitor traffic filtering.
+                    </p>
+                </div>
+
                 <div class="px-6 divide-y divide-neutral-100 dark:divide-dark-800">
                     <!-- Forward Query Parameters -->
                     <div class="flex items-start justify-between gap-6 py-5">
