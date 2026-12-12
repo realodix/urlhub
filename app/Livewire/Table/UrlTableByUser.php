@@ -3,6 +3,7 @@
 namespace App\Livewire\Table;
 
 use Illuminate\Database\Eloquent\Builder;
+use Livewire\Attributes\Locked;
 
 /**
  * @codeCoverageIgnore
@@ -11,6 +12,7 @@ final class UrlTableByUser extends BaseUrlTable
 {
     public string $tableName = 'url_table_by_user';
 
+    #[Locked]
     public ?int $user_id = null;
 
     /**

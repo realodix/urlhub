@@ -5,6 +5,7 @@ namespace Tests\Unit\Livewire\Table;
 use App\Livewire\Table\UrlTableByUser;
 use App\Models\Url;
 use App\Models\User;
+use Livewire\Features\SupportLockedProperties\CannotUpdateLockedPropertyException;
 use Livewire\Livewire;
 use PHPUnit\Framework\Attributes as PHPUnit;
 use Tests\TestCase;
@@ -31,5 +32,25 @@ class UrlTableByUserTest extends TestCase
         $this->assertCount(1, $urls);
         $this->assertTrue($urls->contains($urlForUser1));
         $this->assertFalse($urls->contains($urlForUser2));
+    }
+
+    /**
+     * https://github.com/realodix/urlhub/security/advisories/GHSA-jcmm-56r2-83cp
+     */
+    #[PHPUnit\Test]
+    public function user_cannot_access_another_users_urls(): void
+    {
+        $victimUrl = Url::factory()->create([
+            'destination' => 'https://secret-victim.example/private-doc',
+            'password' => 'secret',
+        ]);
+        $attacker = $this->basicUser();
+
+        $this->expectException(CannotUpdateLockedPropertyException::class);
+
+        Livewire::actingAs($attacker)
+            ->test(UrlTableByUser::class, ['user_id' => $attacker->id])
+            ->assertDontSee('secret-victim.example')
+            ->set('user_id', $victimUrl->user_id);
     }
 }
