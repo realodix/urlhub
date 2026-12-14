@@ -41,6 +41,9 @@ class DetailPageTest extends TestCase
         $response->assertDontSee($url->destination);
     }
 
+    /**
+     * https://github.com/realodix/urlhub/security/advisories/GHSA-cv6m-8pxf-x8fp
+     */
     #[PHPUnit\Test]
     public function password_protected(): void
     {
