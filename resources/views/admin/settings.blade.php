@@ -144,24 +144,6 @@
                         </div>
                     </div>
 
-                    <!-- Autofill Title -->
-                    <div class="flex items-start justify-between gap-6 py-5">
-                        <div class="space-y-1">
-                            <label for="autofill_link_title" class="form-label">
-                                Auto-Fill Title
-                            </label>
-                            <p class="text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
-                                Retrieve the destination webpage's title and populate the link title field when creating a short link.
-                            </p>
-                        </div>
-                        <div class="shrink-0 pt-0.5">
-                            <label class="switch">
-                                <input id="autofill_link_title" type="checkbox" name="autofill_link_title" value="1" @checked($settings->autofill_link_title)>
-                                <span class="slider"></span>
-                            </label>
-                        </div>
-                    </div>
-
                     <!-- Favicon Provider -->
                     <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 py-5">
                         <div class="space-y-1 max-w-md">
@@ -177,6 +159,36 @@
                                 <option value="duckduckgo" @selected($settings->favicon_provider == 'duckduckgo')>DuckDuckGo</option>
                                 <option value="google" @selected($settings->favicon_provider == 'google')>Google</option>
                             </select>
+                        </div>
+                    </div>
+
+                    <!-- Autofill Title -->
+                    <div class="flex items-start justify-between gap-6 py-5">
+                        <div class="space-y-1">
+                            <label for="autofill_link_title" class="form-label">
+                                Auto-Fill Title
+                            </label>
+                            <p class="text-xs leading-relaxed text-neutral-500 dark:text-neutral-400">
+                                Retrieve the destination webpage's title and populate the link title field when creating a short link.
+                            </p>
+
+                            <div class="mt-4 p-2 bg-amber-50 dark:bg-dark-800 border-l-2 border-orange-500 dark:border-orange-700 rounded-lg">
+                                <div class="flex items-start gap-2">
+                                    <svg class="shrink-0 mt-0.5 size-4 text-orange-700 dark:text-orange-600" viewBox="0 0 24 24" fill="currentColor"><path d="M12.8534 5.314C12.4635 4.67593 11.5368 4.67593 11.1468 5.314L3.71295 17.4785C3.30573 18.1449 3.7853 19 4.56623 19H19.434C20.2149 19 20.6945 18.1449 20.2873 17.4785L12.8534 5.314ZM9.44027 4.2711C10.6101 2.3569 13.3902 2.3569 14.56 4.2711L21.9938 16.4356C23.2155 18.4347 21.7768 21 19.434 21H4.56623C2.22344 21 0.784738 18.4347 2.00639 16.4356L9.44027 4.2711ZM12.0001 8.99999C12.5524 8.99999 13.0001 9.44771 13.0001 9.99999V13C13.0001 13.5523 12.5524 14 12.0001 14C11.4478 14 11.0001 13.5523 11.0001 13V9.99999C11.0001 9.44771 11.4478 8.99999 12.0001 8.99999ZM10.8517 16.5001C10.8517 15.865 11.3665 15.3501 12.0017 15.3501C12.6368 15.3501 13.1517 15.8649 13.1517 16.5001C13.1517 17.1352 12.6368 17.6501 12.0017 17.6501C11.3665 17.6501 10.8517 17.1352 10.8517 16.5001Z" fill="currentColor"></path></svg>
+
+                                    <div class="flex-1 text-xs">
+                                        <p class="leading-relaxed text-neutral-500 dark:text-neutral-400">
+                                            URLs pointing to internal network resources may expose information that is not publicly accessible.
+                                        </p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="shrink-0 pt-0.5">
+                            <label class="switch">
+                                <input id="autofill_link_title" type="checkbox" name="autofill_link_title" value="1" @checked($settings->autofill_link_title)>
+                                <span class="slider"></span>
+                            </label>
                         </div>
                     </div>
                 </div>
