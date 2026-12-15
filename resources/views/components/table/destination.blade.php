@@ -2,7 +2,7 @@
     @php
         $linkClasses = 'text-slate-700 dark:text-dark-400';
         if ($model->isExpired()) {
-            $linkClasses .= ' line-through text-red-500! dark:text-red-400!';
+            $linkClasses .= ' line-through text-pink-800!';
         }
     @endphp
 
@@ -25,7 +25,7 @@
         || Route::currentRouteName() == 'dboard.links.restricted'
         || Route::currentRouteName() == 'dboard.links.user.restricted'
     )
-    <span class="px-1 rounded-sm bg-indigo-50 dark:bg-indigo-500/10 text-[11px] text-indigo-700 dark:text-indigo-300">
+    <span class="px-1 rounded-sm bg-blue-50 dark:bg-blue-500/10 text-[11px] text-blue-700 dark:text-blue-300">
         @svg('icon-person')
         <a href="{{ route('dboard.allurl.u-user', $model->author) }}">
             {{ $model->author->name }}
@@ -35,7 +35,7 @@
 
     @if ($model->isProtected())
     <a href="{{ route('dboard.links.user.restricted', $model->author) }}" title="Password protected"
-        class="ml-1 first:ml-0 px-1 rounded-sm bg-sky-50 dark:bg-sky-500/10 text-[11px] text-sky-700 dark:text-sky-400">
+        class="ml-1 first:ml-0 px-1 rounded-sm bg-amber-50 dark:bg-amber-500/10 text-[11px] text-amber-700 dark:text-amber-400">
         @svg('icon-key')
     </a>
     @endif

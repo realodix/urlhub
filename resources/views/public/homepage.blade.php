@@ -107,7 +107,7 @@
                                 x-bind:disabled="hasKeywordError"
                                 x-bind:class="hasKeywordError
                                     ? 'cursor-not-allowed bg-neutral-200 text-neutral-400 shadow-none dark:bg-dark-800 dark:text-neutral-500'
-                                    : 'cursor-pointer bg-linear-to-r from-blue-600 to-indigo-600 text-white shadow-lg shadow-blue-600/25 hover:from-blue-500 hover:to-indigo-500 hover:shadow-xl hover:shadow-blue-600/30 active:scale-[0.99] dark:from-blue-500 dark:to-indigo-500 dark:shadow-indigo-500/20'"
+                                    : 'text-white dark:text-sky-500 bg-linear-to-r from-blue-600 to-indigo-600 hover:from-blue-500 hover:to-indigo-500 dark:bg-neutral-950/50 dark:bg-none dark:ring dark:ring-sky-500 dark:hover:ring-2 dark:hover:ring-sky-500 shadow-blue-600/25 shadow-lg hover:shadow-blue-600/30 hover:shadow-xl dark:shadow-sky-600/25 dark:hover:shadow-sky-600/30 active:scale-[0.99] cursor-pointer'"
                                 class="group inline-flex shrink-0 items-center justify-center gap-2 h-14 px-7 rounded-2xl transition-all duration-200 font-semibold text-base"
                             >
                                 <span>Shorten</span>

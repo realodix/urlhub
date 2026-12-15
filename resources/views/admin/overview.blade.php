@@ -223,8 +223,11 @@
             </dl>
         </div>
 
-        <!-- Chart Tabs (Untouched) -->
-        <x-tabs :tabs="['day' => 'Day', 'week' => 'Week', 'month' => 'Month']" contentClass="p-1">
+        <!-- Chart Tabs -->
+        <x-tabs :tabs="['day' => 'Day', 'week' => 'Week', 'month' => 'Month']"
+            tabsClass="border-border-200"
+            contentClass="p-1 border-border-200! dark:border-dark-800! shadow-none!"
+        >
             <x-slot:day>
                 @livewire(\App\Livewire\Chart\LinkVisitChart::class)
             </x-slot>
@@ -309,7 +312,6 @@
 
     <x-tabs
         :tabs="['a' => 'URLs', 'b' => 'Referrers', 'c' => 'Browsers', 'd' => 'OS']"
-        tabsClass="border-border-300! dark:border-dark-700!"
         contentClass="px-4 md:px-8 md:py-4"
     >
         {{-- URLs --}}

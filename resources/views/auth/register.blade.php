@@ -103,8 +103,8 @@
                                     class="form-input"
                                 >
                                 <div class="absolute inset-y-0 right-0 flex items-center pr-3 text-neutral-500 dark:text-neutral-400 cursor-pointer">
-                                    <x-icon-eye-slash x-on:click="show = !show" x-bind:class="{'hidden!': !show, 'block': show}" />
-                                    <x-icon-eye x-on:click="show = !show" x-bind:class="{'block text-red-600 dark:text-red-400': !show, 'hidden!': show}" />
+                                    <x-icon-eye-slash x-on:click="show = !show" x-bind:class="{'hidden!': !show, 'block text-blue-600 dark:text-blue-500': show}" />
+                                    <x-icon-eye x-on:click="show = !show" x-bind:class="{'block text-red-600 dark:text-red-500': !show, 'hidden!': show}" />
                                 </div>
                             </div>
                             @if ($errors->has('password'))
@@ -127,8 +127,8 @@
                                     class="form-input"
                                 >
                                 <div class="absolute inset-y-0 right-0 flex items-center pr-3 text-neutral-500 dark:text-neutral-400 cursor-pointer">
-                                    <x-icon-eye-slash x-on:click="show = !show" x-bind:class="{'hidden!': !show, 'block': show}" />
-                                    <x-icon-eye x-on:click="show = !show" x-bind:class="{'block text-red-600 dark:text-red-400': !show, 'hidden!': show}" />
+                                    <x-icon-eye-slash x-on:click="show = !show" x-bind:class="{'hidden!': !show, 'block text-blue-600 dark:text-blue-500': show}" />
+                                    <x-icon-eye x-on:click="show = !show" x-bind:class="{'block text-red-600 dark:text-red-500': !show, 'hidden!': show}" />
                                 </div>
                             </div>
 

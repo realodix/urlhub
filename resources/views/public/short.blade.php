@@ -10,7 +10,7 @@
     <!-- Top Link Overview Card -->
     <div class="card card-master overflow-hidden">
         <!-- Card Header: Metadata & Action Buttons -->
-        <div class="flex flex-wrap items-center justify-between gap-4 px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-neutral-50 dark:bg-dark-950/40">
+        <div class="flex flex-wrap items-center justify-between gap-4 px-6 py-4 border-b border-neutral-200 dark:border-dark-800 dark:bg-dark-950/40">
             <div class="flex flex-wrap items-center gap-2.5 text-xs text-neutral-500 dark:text-dark-400">
                 <span class="inline-flex items-center gap-1.5 px-2.5 py-1 border border-neutral-200 dark:border-dark-700 rounded-md bg-white dark:bg-dark-800 font-medium text-neutral-600 dark:text-dark-300">
                     @svg('icon-calendar', 'size-3.5 text-neutral-400 dark:text-dark-400')

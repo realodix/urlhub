@@ -67,8 +67,8 @@
                                    placeholder="Enter new password"
                                    class="form-input block mt-1 pr-10">
                             <div class="flex items-center pr-3 text-sm leading-5 absolute inset-y-0 right-0 cursor-pointer">
-                                <x-icon-eye-slash x-on:click="show=!show" x-bind:class="{'hidden!': !show, 'block': show}" />
-                                <x-icon-eye x-on:click="show=!show" x-bind:class="{'block text-red-700': !show, 'hidden!': show}" />
+                                <x-icon-eye-slash x-on:click="show=!show" x-bind:class="{'hidden!': !show, 'block text-blue-600 dark:text-blue-500': show}" />
+                                <x-icon-eye x-on:click="show=!show" x-bind:class="{'text-red-600 dark:text-red-500': !show, 'hidden!': show}" />
                             </div>
                         </div>
                     </div>
@@ -85,8 +85,8 @@
                                    placeholder="Retype the new password"
                                    class="form-input block mt-1 pr-10">
                             <div class="absolute inset-y-0 right-0 flex items-center pr-3 text-sm leading-5 cursor-pointer">
-                                <x-icon-eye-slash x-on:click="show=!show" x-bind:class="{'hidden!': !show, 'block': show}" />
-                                <x-icon-eye x-on:click="show=!show" x-bind:class="{'block text-red-700': !show, 'hidden!': show}" />
+                                <x-icon-eye-slash x-on:click="show=!show" x-bind:class="{'hidden!': !show, 'block text-blue-600 dark:text-blue-500': show}" />
+                                <x-icon-eye x-on:click="show=!show" x-bind:class="{'text-red-600 dark:text-red-500': !show, 'hidden!': show}" />
                             </div>
                         </div>
 

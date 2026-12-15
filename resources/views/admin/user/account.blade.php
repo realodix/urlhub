@@ -7,7 +7,7 @@
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8 pb-6 border-b border-neutral-200 dark:border-dark-800">
         <div class="flex items-center gap-4 mx-4 sm:mx-0">
             {{-- Avatar Initials Badge --}}
-            <div class="flex shrink-0 items-center justify-center size-12 border border-indigo-200 dark:border-indigo-900 rounded-2xl bg-indigo-100 dark:bg-indigo-950 shadow-2xs font-bold text-lg uppercase text-indigo-600 dark:text-indigo-400">
+            <div class="flex shrink-0 items-center justify-center size-12 border border-blue-200 dark:border-blue-900 rounded-2xl bg-blue-100 dark:bg-blue-950 shadow-2xs font-bold text-lg uppercase text-blue-600 dark:text-blue-400">
                 {{ mb_substr($user->name, 0, 2) }}
             </div>
             <div>
@@ -15,7 +15,7 @@
                     <h1 class="font-bold text-xl sm:text-2xl tracking-tight text-neutral-900 dark:text-white">
                         Account Settings
                     </h1>
-                    <span class="inline-flex items-center px-2.5 py-0.5 border border-indigo-200 dark:border-indigo-500/30 rounded-full bg-indigo-100/80 dark:bg-indigo-500/10 font-mono font-medium text-xs text-indigo-600 dark:text-indigo-400">
+                    <span class="inline-flex items-center px-2.5 py-0.5 border border-blue-200 dark:border-blue-500/30 rounded-full bg-blue-100/80 dark:bg-blue-500/10 font-mono font-medium text-xs text-blue-600 dark:text-blue-400">
                         {{ '@' . $user->name }}
                     </span>
                 </div>

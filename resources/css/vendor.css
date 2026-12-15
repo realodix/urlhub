@@ -68,16 +68,16 @@
         @layer utilities { @apply dark:bg-transparent!; }
 
         thead {
-            @apply bg-neutral-50 dark:bg-[#111111];
+            @apply bg-light-2 dark:bg-[#111];
             @apply not-visited:shadow-none rounded-t-lg;
 
             tr {
-                @apply dark:dark:bg-[#111111];
+                @apply dark:dark:bg-[#111];
             }
         }
 
         tr {
-            @apply hover:bg-sky-50/40;
+            @apply hover:bg-blue-50/40;
             @apply dark:bg-dark-900 dark:hover:bg-dark-900/85;
         }
 
@@ -103,14 +103,14 @@
 
     #pg-footer {
         @apply border dark:border-dark-700 border-t-0 rounded-b-lg;
-        @apply dark:bg-dark-900;
+        @apply bg-light-2 dark:bg-[#111];
 
         .pagination-records_text {
             @apply dark:text-dark-400;
         }
         nav {
             span, a {
-                @apply border-border-300/70 dark:border-dark-800;
+                @apply border-border-300 dark:border-dark-800;
             }
 
             span {

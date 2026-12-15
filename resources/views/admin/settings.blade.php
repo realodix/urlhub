@@ -24,7 +24,7 @@
 
             <!-- Card 1: General Access -->
             <div class="card card-master overflow-hidden">
-                <div class="px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-neutral-50 dark:bg-dark-950/40">
+                <div class="px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-light-2 dark:bg-dark-950/40">
                     <h2 class="font-semibold text-base text-neutral-900 dark:text-white">
                         General Access
                     </h2>
@@ -74,7 +74,7 @@
 
             <!-- Card 2: Short URL -->
             <div class="card card-master overflow-hidden">
-                <div class="px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-neutral-50 dark:bg-dark-950/40">
+                <div class="px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-light-2 dark:bg-dark-950/40">
                     <h2 class="font-semibold text-base text-neutral-900 dark:text-white">
                         Short URL
                     </h2>
@@ -196,7 +196,7 @@
 
             <!-- Card 3: Redirection -->
             <div class="card card-master overflow-hidden">
-                <div class="px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-neutral-50 dark:bg-dark-950/40">
+                <div class="px-6 py-4 border-b border-neutral-200 dark:border-dark-800 bg-light-2 dark:bg-dark-950/40">
                     <h2 class="font-semibold text-base text-neutral-900 dark:text-white">
                         Redirection
                     </h2>
