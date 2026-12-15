@@ -122,8 +122,8 @@ main {
         height: 0; width: 0;
 
         &:checked + .slider {
-            @apply bg-neutral-900 dark:bg-dark-950;
-            @apply border border-neutral-900 dark:border-dark-700;
+            @apply bg-sky-700 dark:bg-dark-950;
+            @apply border border-sky-700 dark:border-dark-700;
 
             @apply before:bg-white dark:before:bg-emerald-500;
             @apply before:translate-x-6.5;

@@ -38,10 +38,8 @@
     >
         @csrf
 
-        <div class="flex items-start gap-2.5 p-3 border border-blue-200 dark:border-blue-800/50 rounded-lg bg-blue-50 dark:bg-blue-900/20 text-xs text-blue-800 dark:text-blue-300">
-            <svg class="shrink-0 mt-0.5 w-4 h-4 text-blue-500" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
-            </svg>
+        <div class="flex items-start gap-2.5 p-3 border border-amber-200 dark:border-amber-800/50 rounded-lg bg-amber-50 dark:bg-amber-900/20 text-xs text-amber-800 dark:text-amber-300">
+            <svg class="shrink-0 mt-0.5 size-4 text-amber-500" viewBox="0 0 24 24" fill="currentColor"><path d="M12.8534 5.314C12.4635 4.67593 11.5368 4.67593 11.1468 5.314L3.71295 17.4785C3.30573 18.1449 3.7853 19 4.56623 19H19.434C20.2149 19 20.6945 18.1449 20.2873 17.4785L12.8534 5.314ZM9.44027 4.2711C10.6101 2.3569 13.3902 2.3569 14.56 4.2711L21.9938 16.4356C23.2155 18.4347 21.7768 21 19.434 21H4.56623C2.22344 21 0.784738 18.4347 2.00639 16.4356L9.44027 4.2711ZM12.0001 8.99999C12.5524 8.99999 13.0001 9.44771 13.0001 9.99999V13C13.0001 13.5523 12.5524 14 12.0001 14C11.4478 14 11.0001 13.5523 11.0001 13V9.99999C11.0001 9.44771 11.4478 8.99999 12.0001 8.99999ZM10.8517 16.5001C10.8517 15.865 11.3665 15.3501 12.0017 15.3501C12.6368 15.3501 13.1517 15.8649 13.1517 16.5001C13.1517 17.1352 12.6368 17.6501 12.0017 17.6501C11.3665 17.6501 10.8517 17.1352 10.8517 16.5001Z" fill="currentColor"></path></svg>
             <span>This link will be locked. Visitors must enter a password before being redirected to the destination URL.</span>
         </div>
 

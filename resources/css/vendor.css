@@ -77,7 +77,7 @@
         }
 
         tr {
-            @apply hover:bg-primary-50/40;
+            @apply hover:bg-sky-50/40;
             @apply dark:bg-dark-900 dark:hover:bg-dark-900/85;
         }
 

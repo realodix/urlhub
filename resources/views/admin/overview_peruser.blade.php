@@ -106,7 +106,7 @@
     <div class="grid grid-cols-1 lg:grid-cols-[3fr_2fr] gap-5">
         {{-- Visited URLs --}}
         <div class="border border-neutral-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
-            <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-100 dark:border-dark-800">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-200 dark:border-dark-800">
                 <div>
                     <h2 class="font-semibold text-sm text-neutral-900 dark:text-white">
                         Visited URLs
@@ -193,7 +193,7 @@
 
         {{-- Referrers --}}
         <div class="border border-neutral-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
-            <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-100 dark:border-dark-800">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-200 dark:border-dark-800">
                 <div>
                     <h2 class="font-semibold text-sm text-neutral-900 dark:text-white">
                         Referrers
@@ -277,7 +277,7 @@
     <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-5">
         {{-- Browsers --}}
         <div class="border border-neutral-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
-            <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-100 dark:border-dark-800">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-200 dark:border-dark-800">
                 <div>
                     <h2 class="font-semibold text-sm text-neutral-900 dark:text-white">
                         Browsers
@@ -345,7 +345,7 @@
 
         {{-- Operating Systems --}}
         <div class="border border-neutral-200 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
-            <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-100 dark:border-dark-800">
+            <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-200 dark:border-dark-800">
                 <div>
                     <h2 class="font-semibold text-sm text-neutral-900 dark:text-white">
                         Operating Systems
