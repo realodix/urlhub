@@ -125,8 +125,10 @@ main {
             @apply bg-neutral-900 dark:bg-dark-950;
             @apply border border-neutral-900 dark:border-dark-700;
 
-            @apply before:bg-white dark:before:bg-emerald-500;
-            @apply before:translate-x-6.5;
+            &:before {
+                @apply bg-white dark:bg-emerald-500;
+                @apply translate-x-6.5;
+            }
         }
     }
 }
