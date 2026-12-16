@@ -251,7 +251,7 @@
                                                 Require visitors to enter a password before accessing this link.
                                             </p>
                                         </div>
-                                        <div class="flex shrink-0 items-center gap-2">
+                                        <div class="flex shrink-0 items-center justify-end gap-2">
                                             @if($url->isProtected())
                                                 <button type="button" x-on:click="$dispatch('open-modal', 'remove-password-modal')"
                                                     class="btn-del text-xs!"
