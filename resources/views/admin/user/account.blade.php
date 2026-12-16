@@ -55,18 +55,6 @@
             <div class="lg:col-span-8">
                 <div class="card card-master overflow-hidden">
                     <div class="divide-y divide-neutral-200/80 dark:divide-dark-800">
-                        {{-- Username Field --}}
-                        <div class="p-6">
-                            <div class="flex items-center justify-between">
-                                <label for="username" class="block font-semibold text-sm text-neutral-800 dark:text-neutral-200">
-                                    Username
-                                </label>
-                            </div>
-                            <div class="mt-2.5 max-w-md">
-                                <input disabled name="name" value="{{ $user->name }}" id="username" class="form-input text-neutral-500! dark:text-neutral-400! cursor-not-allowed">
-                            </div>
-                        </div>
-
                         {{-- Email Address Field --}}
                         <div class="p-6">
                             <label for="email" class="block font-semibold text-sm text-neutral-800 dark:text-neutral-200">
