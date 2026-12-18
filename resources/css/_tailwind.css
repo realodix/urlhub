@@ -9,4 +9,19 @@
     --color-uh-logo-dark: oklch(62.3% 0.165 263.41);
     --color-border-200: #e4e4e7;
     --color-border-300: #d1d5db;
+
+    --color-surface: #fcfcfd;
+    --color-light-01: #fbfcfd;
+    --color-light-1: #fcfcfd;
+    --color-light-2: #f9f9fb;
+    --color-light-3: #f0f0f3;
+    --color-light-4: #e8e8ec;
+    --color-light-5: #e0e1e6;
+    --color-light-6: #d9d9e0;
+    --color-light-7: #cdced6;
+    --color-light-8: #b9bbc6;
+    --color-light-9: #8b8d98;
+    --color-light-10: #80838d;
+    --color-light-11: #60646c;
+    --color-light-12: #1c2024;
 }
