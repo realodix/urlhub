@@ -16,7 +16,9 @@ class DebugbarEnable
      */
     public function handle(Request $request, \Closure $next): Response
     {
-        if (Auth::check() && Auth::user()->hasRole('admin')) {
+        if (config('app.debug') && config('debugbar.enabled')
+            && Auth::check() && Auth::user()->hasRole('admin')
+        ) {
             Debugbar::enable();
         } else {
             Debugbar::disable();

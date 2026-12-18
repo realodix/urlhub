@@ -16,6 +16,8 @@ class DebugbarEnableTest extends TestCase
      */
     public function testDebugbarIsEnabledForLoggedInUser()
     {
+        config(['app.debug' => true, 'debugbar.enabled' => true]);
+
         $this->actingAs($this->adminUser());
 
         // Create a dummy request
@@ -37,6 +39,8 @@ class DebugbarEnableTest extends TestCase
      */
     public function testDebugbarIsDisabledForBasicUser()
     {
+        config(['app.debug' => true, 'debugbar.enabled' => true]);
+
         $this->actingAs($this->basicUser());
 
         // Create a dummy request
@@ -58,6 +62,8 @@ class DebugbarEnableTest extends TestCase
      */
     public function testDebugbarIsDisabledForGuestUser()
     {
+        config(['app.debug' => true, 'debugbar.enabled' => false]);
+
         // Create a dummy request
         $request = Request::create('/test', 'GET');
 
