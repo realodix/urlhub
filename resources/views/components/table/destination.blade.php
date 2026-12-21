@@ -1,8 +1,8 @@
 <div>
     @php
-        $linkClasses = 'text-slate-700 dark:text-dark-400';
+        $linkClasses = 'text-slate-700 hover:text-sky-600 dark:text-dark-400 dark:hover:text-emerald-400';
         if ($model->isExpired()) {
-            $linkClasses .= ' line-through text-pink-800!';
+            $linkClasses .= ' line-through text-pink-800! hover:text-pink-600!';
         }
     @endphp
 
@@ -12,7 +12,7 @@
             {{ urlDisplay($destination, $limit) }}
         </a>
         <a href="{{ $destination }}" target="_blank" title="{{ $destination }}" rel="noopener noreferrer"
-            class="dark:text-dark-400 text-slate-600 hover:text-emerald-700 dark:hover:text-emerald-400"
+            class="text-slate-600 hover:text-blue-600 dark:text-emerald-700 dark:hover:text-emerald-400"
         >
             @svg('icon-link-open-in-new')
         </a>
@@ -25,7 +25,7 @@
         || Route::currentRouteName() == 'dboard.links.restricted'
         || Route::currentRouteName() == 'dboard.links.user.restricted'
     )
-    <span class="px-1 rounded-sm bg-blue-50 dark:bg-blue-500/10 text-[11px] text-blue-700 dark:text-blue-300">
+    <span class="px-1 rounded-sm bg-blue-50 hover:bg-blue-100 dark:bg-blue-500/10 dark:hover:bg-blue-500/20 text-[11px] text-blue-700 hover:text-blue-800 dark:text-blue-300 dark:hover:text-blue-200">
         @svg('icon-person')
         <a href="{{ route('dboard.allurl.u-user', $model->author) }}">
             {{ $model->author->name }}
@@ -35,14 +35,14 @@
 
     @if ($model->isProtected())
     <a href="{{ route('dboard.links.user.restricted', $model->author) }}" title="Password protected"
-        class="ml-1 first:ml-0 px-1 rounded-sm bg-amber-50 dark:bg-amber-500/10 text-[11px] text-amber-700 dark:text-amber-400">
+        class="ml-1 first:ml-0 px-1 rounded-sm bg-amber-50 hover:bg-amber-200 dark:bg-amber-500/10 dark:hover:bg-amber-500/30 text-[11px] text-amber-700 hover:text-amber-900 dark:text-amber-400 dark:hover:text-amber-300">
         @svg('icon-key')
     </a>
     @endif
 
     @if ($model->isExpired())
     <a href="{{ route('dboard.links.user.restricted', $model->author) }}" title="Expired"
-        class="ml-1 first:ml-0 px-1 rounded-sm bg-pink-50 dark:bg-pink-500/10 text-[11px] text-pink-700 dark:text-pink-400"
+        class="ml-1 first:ml-0 px-1 rounded-sm bg-pink-50 hover:bg-pink-200 dark:bg-pink-500/10 dark:hover:bg-pink-500/30 text-[11px] text-pink-700 hover:text-pink-900 dark:text-pink-400 dark:hover:text-pink-300"
     >
         @svg('icon-link-expired')
     </a>

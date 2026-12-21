@@ -12,7 +12,7 @@
     <div class="flex flex-col sm:flex-row sm:items-center sm:justify-between gap-4 mb-8 pb-6 border-b border-neutral-200 dark:border-dark-800">
         <div class="flex items-start sm:items-center gap-4 mx-4 sm:mx-0">
             <div class="flex shrink-0 items-center justify-center size-11 rounded-xl bg-sky-50 dark:bg-sky-500/10 ring-inset ring-1 ring-sky-500/20 dark:ring-sky-900 text-sky-600 dark:text-sky-400">
-                @svg('icon-link', 'size-5')
+                @svg('icon-link', 'size-5!')
             </div>
             <div class="min-w-0">
                 <div class="flex flex-wrap items-center gap-2.5">
@@ -95,11 +95,11 @@
             <div class="divide-y divide-neutral-200/80 dark:divide-dark-800 text-sm">
                 <div class="flex items-center justify-between px-5 py-3.5">
                     <span class="flex items-center gap-2 text-neutral-500 dark:text-neutral-400">
-                        @svg('icon-person', 'size-4 text-neutral-700 dark:text-neutral-300')
+                        @svg('icon-person', 'size-4! text-neutral-700 dark:text-neutral-300')
                         <span>Author</span>
                     </span>
                     <a href="{{ route('dboard.allurl.u-user', $urlAuthorName) }}"
-                        class="font-semibold hover:underline text-blue-700 dark:text-emerald-500"
+                        class="font-semibold hover:underline text-blue-800 dark:text-emerald-500"
                         title="View all links from this user">
                         {{ $url->author->name }}
                     </a>
@@ -107,7 +107,7 @@
 
                 <div class="flex items-center justify-between px-5 py-3.5">
                     <span class="flex items-center gap-2 text-neutral-500 dark:text-neutral-400">
-                        @svg('icon-calendar', 'size-4 text-neutral-700 dark:text-neutral-300')
+                        @svg('icon-calendar', 'size-4! text-neutral-700 dark:text-neutral-300')
                         <span>Created</span>
                     </span>
                     <span class="font-medium text-neutral-700 dark:text-neutral-300" title="{{ $createdAt->toDayDateTimeString() }} ({{ $createdAt->getOffsetString() }})">
@@ -118,7 +118,7 @@
                 @if ($createdAt != $updatedAt)
                     <div class="flex items-center justify-between px-5 py-3.5">
                         <span class="flex items-center gap-2 text-neutral-500 dark:text-neutral-400">
-                            @svg('icon-updated', 'size-4 text-neutral-700 dark:text-neutral-300')
+                            @svg('icon-updated', 'size-4! text-neutral-700 dark:text-neutral-300')
                             <span>Last Updated</span>
                         </span>
                         <span class="font-medium text-neutral-700 dark:text-neutral-300" title="{{ $updatedAt->toDayDateTimeString() }} ({{ $updatedAt->getOffsetString() }})">
@@ -215,11 +215,11 @@
                                 x-data="{ open: sessionStorage.getItem('{{ $advOptSessionId }}') === 'true' }"
                                 x-init="$watch('open', val => sessionStorage.setItem('{{ $advOptSessionId }}', val))"
                                 class="p-3"
-                                x-bind:class="open ? ' bg-light-2 dark:bg-dark-950/70' : ''"
+                                x-bind:class="open ? 'bg-taupe-100 dark:bg-dark-950/70' : ''"
                             >
                                 <button type="button"
                                     x-on:click="open = !open"
-                                    class="flex items-center justify-between w-full px-4 py-3 border border-neutral-200 dark:border-dark-700/80 rounded-xl bg-light-1 hover:bg-light-2 dark:bg-dark-950/60 dark:hover:bg-neutral-950/20 transition-colors text-left cursor-pointer"
+                                    class="flex items-center justify-between w-full px-4 py-3 border border-neutral-200 dark:border-dark-700/80 rounded-lg bg-light-1 hover:bg-light-2 dark:bg-dark-950/60 dark:hover:bg-neutral-950/20 transition-colors text-left cursor-pointer"
                                     x-bind:class="open ? 'bg-light-1! border-neutral-200/80! dark:bg-neutral-950/20! dark:border-neutral-500/30!' : ''"
                                 >
                                     <div class="flex items-center gap-2.5">
@@ -246,9 +246,9 @@
                                 </button>
 
                                 {{-- Accordion Body --}}
-                                <div x-show="open" x-collapse class="mt-5 space-y-6">
+                                <div x-show="open" x-collapse class="mt-3 space-y-3">
                                     {{-- Password Protection Sub-card --}}
-                                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-xl border border-neutral-300 dark:border-dark-800 bg-white dark:bg-dark-900 p-4">
+                                    <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-lg border border-neutral-200 dark:border-dark-800 bg-white dark:bg-dark-900 p-4">
                                         <div>
                                             <h4 class="font-semibold text-sm text-neutral-800 dark:text-neutral-200">
                                                 Password Protection
@@ -281,7 +281,7 @@
                                     </div>
 
                                     {{-- Expiration Sub-card --}}
-                                    <div class="rounded-xl border border-neutral-300 dark:border-dark-800 bg-white dark:bg-dark-900 p-4 space-y-4">
+                                    <div class="rounded-lg border border-neutral-200 dark:border-dark-800 bg-white dark:bg-dark-900 p-4 space-y-4">
                                         <div>
                                             <h4 class="font-semibold text-sm text-neutral-800 dark:text-neutral-200">
                                                 Link Expiration
@@ -364,7 +364,7 @@
 
                                     {{-- Forward Query Parameters Sub-card --}}
                                     @if (settings()->forward_query && $url->author->forward_query)
-                                        <div class="rounded-xl border border-neutral-300 dark:border-dark-800 bg-white dark:bg-dark-900 p-4 flex items-start justify-between gap-4">
+                                        <div class="rounded-lg border border-neutral-200 dark:border-dark-800 bg-white dark:bg-dark-900 p-4 flex items-start justify-between gap-4">
                                             <div class="space-y-2">
                                                 <div class="flex items-center gap-2">
                                                     <span class="font-semibold text-sm text-neutral-800 dark:text-neutral-200">

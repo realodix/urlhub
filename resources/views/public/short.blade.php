@@ -109,7 +109,7 @@
             </div>
 
             <!-- QR Code Box -->
-            <div class="flex flex-col self-center items-center justify-center p-4 border border-neutral-200 dark:border-dark-800 rounded-2xl bg-neutral-50 dark:bg-dark-950/50">
+            <div class="flex flex-col self-center items-center justify-center p-2 border border-neutral-200 dark:border-dark-800 rounded-2xl bg-taupe-100 dark:bg-dark-950/50">
                 <div class="overflow-hidden p-2.5 rounded-xl bg-white shadow-2xs ring-1 ring-neutral-200/60">
                     <img class="qrcode w-28 sm:w-32 h-28 sm:h-32" src="{{ $qrCode->getDataUri() }}" alt="QR Code">
                 </div>

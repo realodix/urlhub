@@ -5,7 +5,7 @@
 <div class="container-alt max-w-340">
     <div class="gird-cols-1 grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 mb-8">
         <!-- Card 1: Links -->
-        <div class="group relative overflow-hidden p-4 border border-neutral-200 hover:border-neutral-300 dark:border-dark-800 dark:hover:border-dark-700 rounded-2xl bg-white dark:bg-dark-900 shadow-xs duration-200">
+        <div class="group relative overflow-hidden p-4 border border-neutral-200 hover:border-neutral-300 dark:border-dark-800 dark:hover:border-dark-700 rounded-lg bg-white dark:bg-dark-900 shadow-xs duration-200">
             <!-- Subtle decorative background glow -->
             <div class="absolute -top-7 -right-7 w-24 h-24 rounded-full bg-emerald-500/5 dark:bg-emerald-400/10 group-hover:scale-125 transition-transform duration-300 pointer-events-none"></div>
 
@@ -19,7 +19,7 @@
                     </p>
                 </div>
                 <div class="flex shrink-0 items-center justify-center w-11 h-11 border border-emerald-200/60 dark:border-emerald-800/40 rounded-xl bg-emerald-50 dark:bg-emerald-950/60 text-emerald-600 dark:text-emerald-400">
-                    @svg('icon-link', 'size-5')
+                    @svg('icon-link')
                 </div>
             </div>
 
@@ -30,7 +30,7 @@
         </div>
 
         <!-- Card 2: Visits -->
-        <div class="group relative overflow-hidden p-4 border border-neutral-200 hover:border-neutral-300 dark:border-dark-800 dark:hover:border-dark-700 rounded-2xl bg-white dark:bg-dark-900 shadow-xs duration-200">
+        <div class="group relative overflow-hidden p-4 border border-neutral-200 hover:border-neutral-300 dark:border-dark-800 dark:hover:border-dark-700 rounded-lg bg-white dark:bg-dark-900 shadow-xs duration-200">
             <!-- Subtle decorative background glow -->
             <div class="absolute -top-7 -right-7 w-24 h-24 rounded-full bg-amber-500/5 dark:bg-amber-400/10 group-hover:scale-125 transition-transform duration-300 pointer-events-none"></div>
 
@@ -44,7 +44,7 @@
                     </p>
                 </div>
                 <div class="flex shrink-0 items-center justify-center w-11 h-11 border border-amber-200/60 dark:border-amber-800/40 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400">
-                    @svg('icon-chart-line-alt', 'size-5')
+                    @svg('icon-chart-line-alt')
                 </div>
             </div>
 
@@ -55,7 +55,7 @@
         </div>
 
         <!-- Card 3: Visitors -->
-        <div class="group relative overflow-hidden p-4 border border-neutral-200 hover:border-neutral-300 dark:border-dark-800 dark:hover:border-dark-700 rounded-2xl bg-white dark:bg-dark-900 shadow-xs duration-200">
+        <div class="group relative overflow-hidden p-4 border border-neutral-200 hover:border-neutral-300 dark:border-dark-800 dark:hover:border-dark-700 rounded-lg bg-white dark:bg-dark-900 shadow-xs duration-200">
             <!-- Subtle decorative background glow -->
             <div class="absolute -top-7 -right-7 w-24 h-24 rounded-full bg-blue-500/5 dark:bg-blue-400/10 group-hover:scale-125 transition-transform duration-300 pointer-events-none"></div>
 
@@ -69,7 +69,7 @@
                     </p>
                 </div>
                 <div class="flex shrink-0 items-center justify-center w-11 h-11 border border-blue-200/60 dark:border-blue-800/40 rounded-xl bg-blue-50 dark:bg-blue-950/60 text-blue-600 dark:text-blue-400">
-                    @svg('icon-people', 'size-5')
+                    @svg('icon-people')
                 </div>
             </div>
 
@@ -105,7 +105,7 @@
     {{-- First Row: Visited URLs & Referrers --}}
     <div class="grid grid-cols-1 lg:grid-cols-[3fr_2fr] gap-5">
         {{-- Visited URLs --}}
-        <div class="border border-neutral-300 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
+        <div class="border border-neutral-300 dark:border-dark-800 rounded-lg bg-white dark:bg-dark-900">
             <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-200 dark:border-dark-800">
                 <div>
                     <h2 class="font-semibold text-sm text-neutral-900 dark:text-white">
@@ -141,7 +141,7 @@
                                         <a
                                             href="{{ $url->short_url }}"
                                             target="_blank"
-                                            class="font-medium text-sm truncate text-neutral-900 hover:text-emerald-600 dark:text-white dark:hover:text-emerald-400"
+                                            class="font-medium text-sm truncate text-blue-800 hover:text-blue-600 dark:text-white dark:hover:text-emerald-400"
                                         >
                                             {{ $url->keyword }}
                                         </a>
@@ -192,7 +192,7 @@
         </div>
 
         {{-- Referrers --}}
-        <div class="border border-neutral-300 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
+        <div class="border border-neutral-300 dark:border-dark-800 rounded-lg bg-white dark:bg-dark-900">
             <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-200 dark:border-dark-800">
                 <div>
                     <h2 class="font-semibold text-sm text-neutral-900 dark:text-white">
@@ -229,7 +229,7 @@
                                             href="{{ $referrerData->referer }}"
                                             target="_blank"
                                             title="{{ $referrerData->referer }}"
-                                            class="block font-medium text-sm truncate text-neutral-800 hover:text-emerald-600 dark:text-dark-200 dark:hover:text-emerald-400"
+                                            class="block font-medium text-sm truncate text-blue-800 hover:text-blue-600 dark:text-dark-200 dark:hover:text-emerald-400"
                                         >
                                             {{ Str::limit($referrerData->referer, 42) }}
                                         </a>
@@ -276,7 +276,7 @@
     {{-- Second Row: Browsers & Operating Systems --}}
     <div class="grid grid-cols-1 md:grid-cols-2 gap-5 mt-5">
         {{-- Browsers --}}
-        <div class="border border-neutral-300 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
+        <div class="border border-neutral-300 dark:border-dark-800 rounded-lg bg-white dark:bg-dark-900">
             <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-200 dark:border-dark-800">
                 <div>
                     <h2 class="font-semibold text-sm text-neutral-900 dark:text-white">
@@ -344,7 +344,7 @@
         </div>
 
         {{-- Operating Systems --}}
-        <div class="border border-neutral-300 dark:border-dark-800 rounded-xl bg-white dark:bg-dark-900">
+        <div class="border border-neutral-300 dark:border-dark-800 rounded-lg bg-white dark:bg-dark-900">
             <div class="flex items-center justify-between px-5 py-4 border-b border-neutral-200 dark:border-dark-800">
                 <div>
                     <h2 class="font-semibold text-sm text-neutral-900 dark:text-white">
