@@ -109,7 +109,7 @@
                     The HTTP status code to use when redirecting a visitor to the original URL.
                 </p>
             </dt>
-            <dd class="mt-2">
+            <dd class="flex justify-end md:justify-start mt-2 pr-6">
                 {{ config('urlhub.redirect_status_code') }}
             </dd>
 
@@ -119,7 +119,7 @@
                     The maximum time (in seconds) a redirect response may be cached.
                 </p>
             </dt>
-            <dd class="mt-2">
+            <dd class="flex justify-end md:justify-start mt-2 pr-6">
                 {{ config('urlhub.redirect_cache_lifetime') }}
             </dd>
 
@@ -158,7 +158,7 @@
                 <p class="font-light text-sm dark:text-neutral-400">This is a list of domain names that are not allowed to be shortened.</p>
             </dt>
             <dd class="mt-2">
-                <div class="card rounded! px-3 py-2 bg-neutral-50! dark:bg-dark-950/50! text-sm">
+                <div class="card rounded! w-full px-3 py-2 bg-neutral-50! dark:bg-dark-950/50! text-sm">
                     @if ($domainBlacklist->isNotEmpty())
                         <code>{{ $domainBlacklist->implode(', ') }}</code>
 

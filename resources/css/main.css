@@ -76,8 +76,8 @@
         @apply rounded px-1 py-0.5;
 
         &.env_value_expected {
-            @apply text-emerald-700;
-            @apply dark:bg-dark-950/50 dark:text-emerald-600 ;
+            @apply text-emerald-600;
+            @apply dark:bg-dark-950/50 dark:text-emerald-400 ;
         }
 
         &.env_value_actual {
@@ -98,7 +98,7 @@
         }
 
         dd {
-            @apply ms-6 md:col-start-2;
+            @apply md:col-start-2;
             @apply dark:text-dark-400;
         }
     }

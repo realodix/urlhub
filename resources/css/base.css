@@ -9,7 +9,7 @@
 }
 
 main {
-    @apply py-8;
+    @apply py-6 md:py-8;
 }
 
 .public, .admin, .auth {
