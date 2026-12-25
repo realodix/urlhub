@@ -62,13 +62,6 @@
         "sort-packages": true,
         "allow-plugins": {
             "cweagans/composer-patches": true
-        },
-        "policy": {
-            "advisories": {
-                "ignore": {
-                    "PKSA-fzw3-cjhk-3239": "filament/actions currently requires OpenSpout ^4.23, which prevents upgrading to the patched version."
-                }
-            }
         }
     },
     "extra": {
