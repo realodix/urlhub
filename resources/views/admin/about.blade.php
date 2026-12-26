@@ -96,89 +96,95 @@
         $domainInUse = $blockedStringService->domainInUse();
     @endphp
     <div class="config card card-master content-container">
-        <h1 class="text-2xl">
+        <div class="mb-6 pb-2 border-b border-border-200 dark:border-dark-700 font-semibold text-2xl">
             Configuration
             <p class="float-right font-light text-sm"><span class="text-neutral-500/85">.\config</span>\urlhub.php</p>
-        </h1>
+        </div>
 
-        <h3 class="text-xl">Shortened Links</h3>
         <dl>
-            <dt class="mt-2">
-                <code>redirect_status_code</code>
-                <p class="font-light text-sm dark:text-neutral-400">
+            <dt>
+                <code class="font-semibold">redirect_status_code</code>
+                <p class="font-light text-sm text-neutral-600 dark:text-neutral-400">
                     The HTTP status code to use when redirecting a visitor to the original URL.
                 </p>
             </dt>
-            <dd class="flex justify-end md:justify-start mt-2 pr-6">
+            <dd class="flex justify-end md:justify-start pr-6 dark:text-emerald-500">
                 {{ config('urlhub.redirect_status_code') }}
             </dd>
 
-            <dt class="mt-2">
-                <code>redirect_cache_lifetime</code>
-                <p class="font-light text-sm dark:text-neutral-400">
+            <dt class="mt-3">
+                <code class="font-semibold">redirect_cache_lifetime</code>
+                <p class="font-light text-sm text-neutral-600 dark:text-neutral-400">
                     The maximum time (in seconds) a redirect response may be cached.
                 </p>
             </dt>
-            <dd class="flex justify-end md:justify-start mt-2 pr-6">
+            <dd class="flex justify-end md:justify-start mt-3 pr-6 dark:text-emerald-500">
                 {{ config('urlhub.redirect_cache_lifetime') }}
             </dd>
+        </dl>
 
-            <dt class="mt-2 mb-2">
-                <p>Disallowed Keywords</p>
-                <p class="font-light text-sm dark:text-neutral-400">
-                    Strings blocked from use in short URL endings due to system reservations, blacklisting, or potential conflicts.
-                </p>
-            </dt>
-            <dd class="mt-2 mb-2">
-                <div class="card rounded! px-3 py-2 bg-neutral-50! dark:bg-dark-950/50! text-sm">
-                    <code class="text-neutral-500 dark:text-neutral-600">// {{ $disallowedKeys->count() }} Strings</code> <br>
-                    @foreach ($disallowedKeys as $disallowedKey)
-                        @php $separator = $loop->last ? '.' : ','; @endphp
-                        <code class="dark:text-neutral-400">{{ $disallowedKey }}</code>
-                        {{$separator}}
+        <div class="mt-4">
+            <p class="font-semibold">Disallowed Keywords</p>
+            <p class="font-light text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
+                Strings blocked from use in short URL endings due to system reservations, blacklisting, or potential conflicts.
+            </p>
+
+            <div class="mt-2 w-full px-3 py-2 rounded bg-zinc-900 dark:bg-zinc-950 dark:ring dark:ring-neutral-700 text-sm">
+                <p class="font-mono text-neutral-500">// {{ $disallowedKeys->count() }} items</p>
+                @foreach ($disallowedKeys as $disallowedKey)
+                    @php $separator = $loop->last ? '' : ', '; @endphp
+                    <code class="text-neutral-100">{{ $disallowedKey }}</code>
+                    <span class="whitespace-pre text-neutral-300">{{$separator}}</span>
+                @endforeach
+
+                @if ($keywordInUse->isNotEmpty())
+                    <div class="mt-6">
+                        <p class="font-mono text-red-400">// Unfortunately the list below is already used </p>
+                        <p class="font-mono text-neutral-500">// {{ $keywordInUse->count() }} items</p>
+
+                        @foreach ($keywordInUse as $keyword)
+                            @php $separator = $loop->last ? '' : ', '; @endphp
+                            <a href="{{ route('link.edit', $keyword) }}" target="_blank"
+                                class="font-mono text-indigo-400"
+                            >{{$keyword}}</a>
+                            <span class="whitespace-pre text-neutral-300">{{$separator}}</span>
+                        @endforeach
+                    </div>
+                @endif
+            </div>
+        </div>
+
+        <div class="mt-6">
+            <code class="font-semibold">blacklist_domain</code>
+            <p class="font-light text-sm leading-relaxed text-neutral-600 dark:text-neutral-400">
+                This is a list of domain names that are not allowed to be shortened.
+            </p>
+
+            <div class="mt-2 w-full px-3 py-2 rounded bg-zinc-900 dark:bg-zinc-950 dark:ring dark:ring-neutral-700 text-sm">
+                @if ($domainBlacklist->isNotEmpty())
+                    @foreach ($domainBlacklist as $domain)
+                        @php $separator = $loop->last ? '' : ', '; @endphp
+                        <span class="font-mono text-neutral-100">{{$domain}}</span>
+                        <span class="whitespace-pre text-neutral-300">{{$separator}}</span>
                     @endforeach
 
-                    @if ($keywordInUse->isNotEmpty())
-                        <br><br>
-                        <code class="text-red-400 dark:text-orange-600">// Unfortunately the list below is already used </code>
-                        <br>
-                        @foreach ($keywordInUse as $keyword)
-                            @php $separator = $loop->last ? '.' : ','; @endphp
-                            <code><a href="{{ route('link_detail', $keyword) }}" target="_blank"
-                                class="underline decoration-dotted">
-                                {{ $keyword }}</a></code>
-                            {{$separator}}
-                        @endforeach
-                    @endif
-                </div>
-            </dd>
+                    @if ($domainInUse->isNotEmpty())
+                        <div class="mt-6">
+                            <p class="font-mono text-red-400">// Unfortunately the list below is already used</p>
+                            <p class="font-mono text-neutral-500">// {{ $domainInUse->count() }} items</p>
 
-            <dt class="mt-2">
-                <code>blacklist_domain</code>
-                <p class="font-light text-sm dark:text-neutral-400">This is a list of domain names that are not allowed to be shortened.</p>
-            </dt>
-            <dd class="mt-2">
-                <div class="card rounded! w-full px-3 py-2 bg-neutral-50! dark:bg-dark-950/50! text-sm">
-                    @if ($domainBlacklist->isNotEmpty())
-                        <code>{{ $domainBlacklist->implode(', ') }}</code>
-
-                        @if ($domainInUse->isNotEmpty())
-                            <br><br>
-                            <code class="text-red-400 dark:text-orange-600">// Unfortunately the list below is already used</code>
-                            <br>
                             @foreach ($domainInUse as $domain)
-                                <code>
-                                    [{{ $domain->keyword }}] {{ $domain->destination }}
-                                </code>
-                                <br>
+                                <p class="wrap-anywhere font-mono">
+                                    <a href="{{ route('link.edit', $domain->keyword) }}" target="_blank" class="font-semibold text-indigo-400">{{ $domain->keyword }}</a> <span class="text-neutral-400">{{ $domain->destination }}</span>
+                                </p>
                             @endforeach
-                        @endif
-                    @else
-                        <code>None</code>
+                        </div>
                     @endif
-                </div>
-            </dd>
-        </dl>
+                @else
+                    <code>None</code>
+                @endif
+            </div>
+        </div>
     </div>
 </div>
 @endsection

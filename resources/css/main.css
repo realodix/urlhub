@@ -42,16 +42,6 @@
         @apply grid grid-cols-2 mb-8;
     }
 
-    h1 {
-        font-weight: 600; line-height: 1.25;
-        @apply border-b border-border-200 pb-2;
-        @apply dark:border-dark-700;
-
-        &:not(:has(+ h3)) {
-            @apply mb-6;
-        }
-    }
-
     h3 {
         font-weight: 600; line-height: 1.25;
         @apply mt-6 mb-2 first:mt-0!;
@@ -76,19 +66,19 @@
         @apply rounded px-1 py-0.5;
 
         &.env_value_expected {
-            @apply text-emerald-600;
+            @apply bg-emerald-50 text-emerald-800;
             @apply dark:bg-dark-950/50 dark:text-emerald-400 ;
         }
 
         &.env_value_actual {
-            @apply text-slate-800;
-            @apply dark:bg-dark-950/50 dark:text-dark-300;
+            @apply bg-pink-50 text-pink-800;
+            @apply dark:bg-dark-950/50 dark:text-pink-400;
         }
     }
 
     .config {
         dl {
-            @apply grid gap-[4px_16px];
+            @apply grid gap-x-6;
             @apply md:auto-cols-[auto_1fr];
         }
 
@@ -99,7 +89,6 @@
 
         dd {
             @apply md:col-start-2;
-            @apply dark:text-dark-400;
         }
     }
 }
