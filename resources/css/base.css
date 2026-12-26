@@ -85,9 +85,9 @@ main {
 
 .btn-tbl-act-del {
     @apply btn p-1.25 align-middle;
-    @apply font-semibold text-xs text-neutral-700 hover:text-red-800 dark:text-red-900 dark:hover:text-red-500;
+    @apply font-semibold text-xs text-neutral-700 hover:text-red-800 dark:text-red-800 dark:hover:text-red-500;
     @apply bg-white hover:bg-red-50 dark:bg-dark-950 dark:hover:bg-dark-900;
-    @apply border border-neutral-300 hover:border-red-300 dark:border-red-900 dark:hover:border-red-800;
+    @apply border border-neutral-300 hover:border-red-300 dark:border-red-800 dark:hover:border-red-700;
 }
 
 
