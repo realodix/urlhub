@@ -1,12 +1,12 @@
 {
-    "_hash": "53f2e9bc744e12a52de7b72d7ec2942a607dfb1b972171f9ec199d9fe9e26f42",
+    "_hash": "281e97e5b106eae198c59237a90a5c577b123c30b87744275da6f385979de246",
     "patches": {
         "power-components/livewire-powergrid": [
             {
                 "package": "power-components/livewire-powergrid",
                 "description": "0",
                 "url": "patches/power-components-livewire-powergrid-src-themes-tailwind-php.patch",
-                "sha256": "db78c8cd792bdf0b927a416f6f93c5b639cef38e9de5b42b203987b237e23c76",
+                "sha256": "86e7a6f2b1cec10c0ff997e21fa1eedd1226b21df365c03ddad8ff24f98d99d9",
                 "depth": 1,
                 "extra": {
                     "provenance": "root"
