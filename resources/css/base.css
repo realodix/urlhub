@@ -78,9 +78,9 @@ main {
 
 .btn-tbl-act {
     @apply btn p-1.25 align-middle;
-    @apply font-semibold text-xs text-neutral-700 hover:text-blue-700 dark:text-dark-300 dark:hover:text-emerald-400;
+    @apply font-semibold text-xs text-neutral-700 hover:text-blue-700 dark:text-emerald-300 dark:hover:text-emerald-400;
     @apply bg-white hover:bg-blue-50 dark:bg-dark-950 dark:hover:bg-dark-900;
-    @apply border border-neutral-300 hover:border-blue-400 dark:border-dark-700 dark:hover:border-emerald-600;
+    @apply border border-neutral-300 hover:border-blue-400 dark:border-emerald-700 dark:hover:border-emerald-600;
 }
 
 .btn-tbl-act-del {
