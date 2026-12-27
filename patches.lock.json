@@ -1,12 +1,12 @@
 {
-    "_hash": "281e97e5b106eae198c59237a90a5c577b123c30b87744275da6f385979de246",
+    "_hash": "86f4f89e776763cb8c39530bc688c47d5f756ce4eba53b735b64ce68ff85ee46",
     "patches": {
         "power-components/livewire-powergrid": [
             {
                 "package": "power-components/livewire-powergrid",
                 "description": "0",
-                "url": "patches/power-components-livewire-powergrid-src-themes-tailwind-php.patch",
-                "sha256": "86e7a6f2b1cec10c0ff997e21fa1eedd1226b21df365c03ddad8ff24f98d99d9",
+                "url": "patches/power-components-livewire-powergrid-resources-views-components-themes-tailwind-pagination-blade-php.patch",
+                "sha256": "615778230c85060a4e56ee11631549a0f7faee2fbf754fe23c8ddb0f3fc63571",
                 "depth": 1,
                 "extra": {
                     "provenance": "root"
@@ -15,8 +15,8 @@
             {
                 "package": "power-components/livewire-powergrid",
                 "description": "1",
-                "url": "patches/power-components-livewire-powergrid-resources-views-components-themes-tailwind-pagination-blade-php.patch",
-                "sha256": "d7c372a5283a50bfd9fe15d1264995a88f3a86962cf13a38e7251dc701114a3b",
+                "url": "patches/power-components-livewire-powergrid-src-themes-tailwind-php.patch",
+                "sha256": "86e7a6f2b1cec10c0ff997e21fa1eedd1226b21df365c03ddad8ff24f98d99d9",
                 "depth": 1,
                 "extra": {
                     "provenance": "root"
