@@ -52,6 +52,28 @@ class CreateShortLinkTest extends TestCase
     }
 
     /**
+     * https://github.com/realodix/urlhub/security/advisories/GHSA-v9j9-ghw6-m6m4
+     */
+    #[PHPUnit\Test]
+    public function shortenLink_GuestCant(): void
+    {
+        settings()->fill(['public_shortening' => false])
+            ->save();
+
+        // Guest
+        $response = $this->post(route('link.create'), ['long_url' => 'https://laravel.com']);
+        $response->assertForbidden();
+        $this->assertCount(0, Url::all());
+
+        // Registered User
+        $longUrl = 'https://laravel.com';
+        $response = $this->actingAs($this->basicUser())
+            ->post(route('link.create'), ['long_url' => $longUrl]);
+        $url = Url::where('destination', $longUrl)->first();
+        $response->assertRedirectToRoute('link_detail', $url->keyword);
+    }
+
+    /**
      * The user shortens the URL and they fill in the custom keyword field. The
      * keyword column (Urls table) must be filled with the keywords requested
      * by the user and the is_custom column must be filled with 1 / true.
