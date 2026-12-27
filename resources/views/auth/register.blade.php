@@ -25,7 +25,7 @@
             <!-- Form Body -->
             <div class="px-6 sm:px-8 py-7 dark:bg-dark-900/50">
                 @if (settings()->public_registration === false)
-                    <div class="p-4 border border-neutral-200 dark:border-dark-800 rounded-lg bg-white dark:bg-dark-900 text-center">
+                    <div class="p-4 border border-neutral-200 dark:border-dark-900 rounded-lg bg-white dark:bg-dark-900 text-center">
                         <p class="font-medium text-sm text-neutral-900 dark:text-white">Registration Closed</p>
                         <p class="mt-1 text-xs text-neutral-500 dark:text-neutral-400">
                             Sorry, we are closed for registrations at this time.
