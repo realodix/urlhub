@@ -69,6 +69,27 @@ class RegisterTest extends TestCase
         });
     }
 
+    /**
+     * https://github.com/realodix/urlhub/security/advisories/GHSA-7563-wqw5-8j5j
+     */
+    #[PHPUnit\Test]
+    public function userCantRegister(): void
+    {
+        settings()->fill(['public_registration' => false])
+            ->save();
+
+        $response = $this->from(route('register'))
+            ->post(route('register.store'), [
+                'name' => 'usernametest',
+                'email' => 'email@example.com',
+                'password' => 'i-love-laravel',
+                'password_confirmation' => 'i-love-laravel',
+            ]);
+
+        $response->assertForbidden();
+        $this->assertCount(0, User::all());
+    }
+
     #[PHPUnit\Test]
     public function usernameMustBeUnique(): void
     {
