@@ -35,14 +35,14 @@
 
     @if ($model->isProtected())
     <a href="{{ route('dboard.links.user.restricted', $model->author) }}" title="Password protected"
-        class="ml-1 first:ml-0 px-1 rounded-sm bg-amber-50 hover:bg-amber-200 dark:bg-amber-500/10 dark:hover:bg-amber-500/30 text-[11px] text-amber-700 hover:text-amber-900 dark:text-amber-400 dark:hover:text-amber-300">
+        class="ml-1 first:ml-0 px-2 rounded-sm bg-amber-100 hover:bg-amber-200 dark:bg-amber-500/10 dark:hover:bg-amber-500/30 text-[11px] text-amber-700 hover:text-amber-900 dark:text-amber-400 dark:hover:text-amber-300">
         @svg('icon-key')
     </a>
     @endif
 
     @if ($model->isExpired())
     <a href="{{ route('dboard.links.user.restricted', $model->author) }}" title="Expired"
-        class="ml-1 first:ml-0 px-1 rounded-sm bg-pink-50 hover:bg-pink-200 dark:bg-pink-500/10 dark:hover:bg-pink-500/30 text-[11px] text-pink-700 hover:text-pink-900 dark:text-pink-400 dark:hover:text-pink-300"
+        class="ml-1 first:ml-0 px-2 rounded-sm bg-pink-100 hover:bg-pink-200 dark:bg-pink-500/10 dark:hover:bg-pink-500/30 text-[11px] text-pink-700 hover:text-pink-900 dark:text-pink-400 dark:hover:text-pink-300"
     >
         @svg('icon-link-expired')
     </a>
