@@ -12,7 +12,6 @@ use App\Services\KeyGeneratorService;
 use App\Services\LinkService;
 use App\Services\UserService;
 use App\Services\VisitService;
-use App\Settings\GeneralSettings;
 use Illuminate\Http\Request;
 use Illuminate\Routing\Controllers\{HasMiddleware, Middleware};
 use Illuminate\Support\Facades\Gate;
@@ -33,11 +32,6 @@ class LinkController extends Controller implements HasMiddleware
      */
     public function create(StoreUrlRequest $request)
     {
-        abort_unless(
-            auth()->check() || app(GeneralSettings::class)->public_shortening,
-            403,
-        );
-
         $url = new Url;
         $userService = app(UserService::class);
 

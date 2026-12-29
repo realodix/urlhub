@@ -3,6 +3,7 @@
 namespace App\Http\Middleware;
 
 use App\Services\KeyGeneratorService;
+use App\Settings\GeneralSettings;
 use Illuminate\Http\Request;
 use Illuminate\Support\Uri;
 
@@ -15,6 +16,12 @@ class UrlHubLinkChecker
      */
     public function handle(Request $request, \Closure $next)
     {
+        // 1. Check access permissions
+        abort_unless(
+            auth()->check() || app(GeneralSettings::class)->public_shortening,
+            403,
+        );
+
         // Check if the long URL contains the current host or the app URL
         if (
             str_contains($request->long_url, $request->getHost())
