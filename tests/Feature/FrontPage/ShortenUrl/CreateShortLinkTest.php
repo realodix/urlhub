@@ -55,7 +55,7 @@ class CreateShortLinkTest extends TestCase
      * https://github.com/realodix/urlhub/security/advisories/GHSA-v9j9-ghw6-m6m4
      */
     #[PHPUnit\Test]
-    public function shortenLink_GuestCant(): void
+    public function shortenLink_RestrictsGuestWhenPublicShorteningDisabled(): void
     {
         settings()->fill(['public_shortening' => false])
             ->save();
