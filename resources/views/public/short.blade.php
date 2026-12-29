@@ -121,219 +121,221 @@
     </div>
 
     <!-- Analytics Section -->
-    <div class="mt-6">
-        @if ($canManage)
-            {{-- <div class="overflow-hidden p-5 sm:p-6 border border-neutral-200 dark:border-dark-800 rounded-lg bg-white dark:bg-dark-900 shadow-xs"> --}}
-                <x-tabs
-                    :tabs="['day' => 'Day', 'week' => 'Week', 'month' => 'Month']"
-                    activeTabClass="dark:bg-dark-800!"
-                    contentClass="p-1"
-                >
-                    <x-slot:day>
-                        @livewire(\App\Livewire\Chart\LinkVisitChart::class, ['model' => $url])
-                    </x-slot>
-                    <x-slot:week>
-                        @livewire(\App\Livewire\Chart\LinkVisitPerWeekChart::class, ['model' => $url])
-                    </x-slot>
-                    <x-slot:month>
-                        @livewire(\App\Livewire\Chart\LinkVisitPerMonthChart::class, ['model' => $url])
-                    </x-slot>
-                </x-tabs>
+    @if ($url->user_type === \App\Enums\UserType::User || $canManage)
+        <div class="mt-6">
+            @if ($canManage)
+                {{-- <div class="overflow-hidden p-5 sm:p-6 border border-neutral-200 dark:border-dark-800 rounded-lg bg-white dark:bg-dark-900 shadow-xs"> --}}
+                    <x-tabs
+                        :tabs="['day' => 'Day', 'week' => 'Week', 'month' => 'Month']"
+                        activeTabClass="dark:bg-dark-800!"
+                        contentClass="p-1"
+                    >
+                        <x-slot:day>
+                            @livewire(\App\Livewire\Chart\LinkVisitChart::class, ['model' => $url])
+                        </x-slot>
+                        <x-slot:week>
+                            @livewire(\App\Livewire\Chart\LinkVisitPerWeekChart::class, ['model' => $url])
+                        </x-slot>
+                        <x-slot:month>
+                            @livewire(\App\Livewire\Chart\LinkVisitPerMonthChart::class, ['model' => $url])
+                        </x-slot>
+                    </x-tabs>
 
-                <br>
+                    <br>
 
-                <x-tabs
-                    :tabs="['a' => 'Referrers', 'b' => 'Browsers', 'c' => 'OS']"
-                    activeTabClass="dark:bg-dark-800!"
-                    contentClass="px-4 md:px-8 md:py-4"
-                >
-                    {{-- Referrers --}}
-                    <x-slot:a>
-                        @php
-                            $topReferrers = $visitService->topReferrers($url);
-                        @endphp
-
-                        @forelse ($topReferrers as $index => $referrerData)
+                    <x-tabs
+                        :tabs="['a' => 'Referrers', 'b' => 'Browsers', 'c' => 'OS']"
+                        activeTabClass="dark:bg-dark-800!"
+                        contentClass="px-4 md:px-8 md:py-4"
+                    >
+                        {{-- Referrers --}}
+                        <x-slot:a>
                             @php
-                                $percentage = $visitsCount > 0
-                                    ? round(($referrerData->total / $visitsCount) * 100, 2)
-                                    : 0;
+                                $topReferrers = $visitService->topReferrers($url);
                             @endphp
 
-                            <div class="py-3.5 border-b last:border-b-0 border-border-200 dark:border-dark-800">
-                                <div class="flex items-center justify-between gap-4 mb-2">
-                                    {{-- Referrer --}}
-                                    <div class="flex items-center gap-3 min-w-0">
-                                        <span class="shrink-0 tabular-nums text-xs text-neutral-400 dark:text-dark-500">
-                                            {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
-                                        </span>
+                            @forelse ($topReferrers as $index => $referrerData)
+                                @php
+                                    $percentage = $visitsCount > 0
+                                        ? round(($referrerData->total / $visitsCount) * 100, 2)
+                                        : 0;
+                                @endphp
 
-                                        @if ($referrerData->referer)
-                                            <a
-                                                href="{{ $referrerData->referer }}"
-                                                target="_blank"
-                                                rel="noopener noreferrer"
-                                                class="transition-colors font-medium text-sm truncate text-neutral-700 hover:text-blue-600 dark:text-dark-200 dark:hover:text-emerald-400"
-                                            >
-                                                {{ Str::limit($referrerData->referer, 60) }}
-                                            </a>
-                                        @else
-                                            <span class="font-medium text-sm text-neutral-500 dark:text-dark-400">
-                                                Direct / Unknown
+                                <div class="py-3.5 border-b last:border-b-0 border-border-200 dark:border-dark-800">
+                                    <div class="flex items-center justify-between gap-4 mb-2">
+                                        {{-- Referrer --}}
+                                        <div class="flex items-center gap-3 min-w-0">
+                                            <span class="shrink-0 tabular-nums text-xs text-neutral-400 dark:text-dark-500">
+                                                {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
                                             </span>
-                                        @endif
+
+                                            @if ($referrerData->referer)
+                                                <a
+                                                    href="{{ $referrerData->referer }}"
+                                                    target="_blank"
+                                                    rel="noopener noreferrer"
+                                                    class="transition-colors font-medium text-sm truncate text-neutral-700 hover:text-blue-600 dark:text-dark-200 dark:hover:text-emerald-400"
+                                                >
+                                                    {{ Str::limit($referrerData->referer, 60) }}
+                                                </a>
+                                            @else
+                                                <span class="font-medium text-sm text-neutral-500 dark:text-dark-400">
+                                                    Direct / Unknown
+                                                </span>
+                                            @endif
+                                        </div>
+
+                                        {{-- Visits --}}
+                                        <div class="flex shrink-0 items-center gap-2">
+                                            <span class="font-semibold tabular-nums text-sm text-neutral-900 dark:text-white">
+                                                {{ number_format($referrerData->total) }}
+                                            </span>
+
+                                            <span class="tabular-nums text-xs text-neutral-500 dark:text-dark-400">
+                                                {{ $percentage }}%
+                                            </span>
+                                        </div>
                                     </div>
 
-                                    {{-- Visits --}}
-                                    <div class="flex shrink-0 items-center gap-2">
-                                        <span class="font-semibold tabular-nums text-sm text-neutral-900 dark:text-white">
-                                            {{ number_format($referrerData->total) }}
-                                        </span>
-
-                                        <span class="tabular-nums text-xs text-neutral-500 dark:text-dark-400">
-                                            {{ $percentage }}%
-                                        </span>
+                                    {{-- Progress --}}
+                                    <div class="overflow-hidden w-full h-1.5 rounded-full bg-neutral-100 dark:bg-dark-800">
+                                        <div
+                                            class="h-full rounded-full bg-blue-500 dark:bg-emerald-500 transition-all duration-500"
+                                            style="width: {{ $percentage }}%"
+                                        ></div>
                                     </div>
                                 </div>
+                            @empty
+                                <p class="py-8 text-sm text-center text-neutral-500 dark:text-dark-400">
+                                    Data is not yet available.
+                                </p>
+                            @endforelse
+                        </x-slot:a>
 
-                                {{-- Progress --}}
-                                <div class="overflow-hidden w-full h-1.5 rounded-full bg-neutral-100 dark:bg-dark-800">
-                                    <div
-                                        class="h-full rounded-full bg-blue-500 dark:bg-emerald-500 transition-all duration-500"
-                                        style="width: {{ $percentage }}%"
-                                    ></div>
-                                </div>
-                            </div>
-                        @empty
-                            <p class="py-8 text-sm text-center text-neutral-500 dark:text-dark-400">
-                                Data is not yet available.
-                            </p>
-                        @endforelse
-                    </x-slot:a>
-
-                    {{-- Browsers --}}
-                    <x-slot:b>
-                        @php
-                            $topBrowsers = $visitService->topBrowsers($url);
-                        @endphp
-
-                        @forelse ($topBrowsers as $index => $browserData)
+                        {{-- Browsers --}}
+                        <x-slot:b>
                             @php
-                                $percentage = $visitsCount > 0
-                                    ? round(($browserData->total / $visitsCount) * 100, 2)
-                                    : 0;
+                                $topBrowsers = $visitService->topBrowsers($url);
                             @endphp
 
-                            <div class="py-3.5 border-b last:border-b-0 border-border-200 dark:border-dark-800">
-                                <div class="flex items-center justify-between gap-4 mb-2">
-                                    {{-- Browser --}}
-                                    <div class="flex items-center gap-3 min-w-0">
-                                        <span class="shrink-0 tabular-nums text-xs text-neutral-400 dark:text-dark-500">
-                                            {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
-                                        </span>
+                            @forelse ($topBrowsers as $index => $browserData)
+                                @php
+                                    $percentage = $visitsCount > 0
+                                        ? round(($browserData->total / $visitsCount) * 100, 2)
+                                        : 0;
+                                @endphp
 
-                                        <span class="font-medium text-sm truncate text-neutral-700 dark:text-dark-200">
-                                            {{ $browserData->browser ?: 'Unknown' }}
-                                        </span>
+                                <div class="py-3.5 border-b last:border-b-0 border-border-200 dark:border-dark-800">
+                                    <div class="flex items-center justify-between gap-4 mb-2">
+                                        {{-- Browser --}}
+                                        <div class="flex items-center gap-3 min-w-0">
+                                            <span class="shrink-0 tabular-nums text-xs text-neutral-400 dark:text-dark-500">
+                                                {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
+                                            </span>
+
+                                            <span class="font-medium text-sm truncate text-neutral-700 dark:text-dark-200">
+                                                {{ $browserData->browser ?: 'Unknown' }}
+                                            </span>
+                                        </div>
+
+                                        {{-- Visits --}}
+                                        <div class="flex shrink-0 items-center gap-2">
+                                            <span class="font-semibold tabular-nums text-sm text-neutral-900 dark:text-white">
+                                                {{ number_format($browserData->total) }}
+                                            </span>
+
+                                            <span class="tabular-nums text-xs text-neutral-500 dark:text-dark-400">
+                                                {{ $percentage }}%
+                                            </span>
+                                        </div>
                                     </div>
 
-                                    {{-- Visits --}}
-                                    <div class="flex shrink-0 items-center gap-2">
-                                        <span class="font-semibold tabular-nums text-sm text-neutral-900 dark:text-white">
-                                            {{ number_format($browserData->total) }}
-                                        </span>
-
-                                        <span class="tabular-nums text-xs text-neutral-500 dark:text-dark-400">
-                                            {{ $percentage }}%
-                                        </span>
+                                    {{-- Progress --}}
+                                    <div class="overflow-hidden w-full h-1.5 rounded-full bg-neutral-100 dark:bg-dark-800">
+                                        <div
+                                            class="h-full rounded-full bg-blue-500 dark:bg-emerald-500 transition-all duration-500"
+                                            style="width: {{ $percentage }}%"
+                                        ></div>
                                     </div>
                                 </div>
+                            @empty
+                                <p class="py-8 text-sm text-center text-neutral-500 dark:text-dark-400">
+                                    Data is not yet available.
+                                </p>
+                            @endforelse
+                        </x-slot:b>
 
-                                {{-- Progress --}}
-                                <div class="overflow-hidden w-full h-1.5 rounded-full bg-neutral-100 dark:bg-dark-800">
-                                    <div
-                                        class="h-full rounded-full bg-blue-500 dark:bg-emerald-500 transition-all duration-500"
-                                        style="width: {{ $percentage }}%"
-                                    ></div>
-                                </div>
-                            </div>
-                        @empty
-                            <p class="py-8 text-sm text-center text-neutral-500 dark:text-dark-400">
-                                Data is not yet available.
-                            </p>
-                        @endforelse
-                    </x-slot:b>
-
-                    {{-- Operating Systems --}}
-                    <x-slot:c>
-                        @php
-                            $topOS = $visitService->topOperatingSystems($url);
-                        @endphp
-
-                        @forelse ($topOS as $index => $osData)
+                        {{-- Operating Systems --}}
+                        <x-slot:c>
                             @php
-                                $percentage = $visitsCount > 0
-                                    ? round(($osData->total / $visitsCount) * 100, 2)
-                                    : 0;
+                                $topOS = $visitService->topOperatingSystems($url);
                             @endphp
 
-                            <div class="py-3.5 border-b last:border-b-0 border-border-200 dark:border-dark-800">
-                                <div class="flex items-center justify-between gap-4 mb-2">
-                                    {{-- OS --}}
-                                    <div class="flex items-center gap-3 min-w-0">
-                                        <span class="shrink-0 tabular-nums text-xs text-neutral-400 dark:text-dark-500">
-                                            {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
-                                        </span>
+                            @forelse ($topOS as $index => $osData)
+                                @php
+                                    $percentage = $visitsCount > 0
+                                        ? round(($osData->total / $visitsCount) * 100, 2)
+                                        : 0;
+                                @endphp
 
-                                        <span class="font-medium text-sm truncate text-neutral-700 dark:text-dark-200">
-                                            {{ $osData->os ?: 'Unknown' }}
-                                        </span>
+                                <div class="py-3.5 border-b last:border-b-0 border-border-200 dark:border-dark-800">
+                                    <div class="flex items-center justify-between gap-4 mb-2">
+                                        {{-- OS --}}
+                                        <div class="flex items-center gap-3 min-w-0">
+                                            <span class="shrink-0 tabular-nums text-xs text-neutral-400 dark:text-dark-500">
+                                                {{ str_pad($index + 1, 2, '0', STR_PAD_LEFT) }}
+                                            </span>
+
+                                            <span class="font-medium text-sm truncate text-neutral-700 dark:text-dark-200">
+                                                {{ $osData->os ?: 'Unknown' }}
+                                            </span>
+                                        </div>
+
+                                        {{-- Visits --}}
+                                        <div class="flex shrink-0 items-center gap-2">
+                                            <span class="font-semibold tabular-nums text-sm text-neutral-900 dark:text-white">
+                                                {{ number_format($osData->total) }}
+                                            </span>
+
+                                            <span class="tabular-nums text-xs text-neutral-500 dark:text-dark-400">
+                                                {{ $percentage }}%
+                                            </span>
+                                        </div>
                                     </div>
 
-                                    {{-- Visits --}}
-                                    <div class="flex shrink-0 items-center gap-2">
-                                        <span class="font-semibold tabular-nums text-sm text-neutral-900 dark:text-white">
-                                            {{ number_format($osData->total) }}
-                                        </span>
-
-                                        <span class="tabular-nums text-xs text-neutral-500 dark:text-dark-400">
-                                            {{ $percentage }}%
-                                        </span>
+                                    {{-- Progress --}}
+                                    <div class="overflow-hidden w-full h-1.5 rounded-full bg-neutral-100 dark:bg-dark-800">
+                                        <div
+                                            class="h-full rounded-full bg-blue-500 dark:bg-emerald-500 transition-all duration-500"
+                                            style="width: {{ $percentage }}%"
+                                        ></div>
                                     </div>
                                 </div>
-
-                                {{-- Progress --}}
-                                <div class="overflow-hidden w-full h-1.5 rounded-full bg-neutral-100 dark:bg-dark-800">
-                                    <div
-                                        class="h-full rounded-full bg-blue-500 dark:bg-emerald-500 transition-all duration-500"
-                                        style="width: {{ $percentage }}%"
-                                    ></div>
-                                </div>
-                            </div>
-                        @empty
-                            <p class="py-8 text-sm text-center text-neutral-500 dark:text-dark-400">
-                                Data is not yet available.
-                            </p>
-                        @endforelse
-                    </x-slot:c>
-                </x-tabs>
-            {{-- </div> --}}
-        @else
-            <!-- Guest / Unauthorized Notice -->
-            <div class="flex flex-col items-center justify-center px-6 py-10 border border-neutral-200 dark:border-dark-800 rounded-2xl bg-white dark:bg-dark-900 shadow-xs text-center">
-                <div class="flex items-center justify-center w-11 h-11 border border-amber-200/70 dark:border-amber-800/40 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400">
-                    @svg('icon-chart-line-alt', 'size-5')
+                            @empty
+                                <p class="py-8 text-sm text-center text-neutral-500 dark:text-dark-400">
+                                    Data is not yet available.
+                                </p>
+                            @endforelse
+                        </x-slot:c>
+                    </x-tabs>
+                {{-- </div> --}}
+            @else
+                <!-- Guest / Unauthorized Notice -->
+                <div class="flex flex-col items-center justify-center px-6 py-10 border border-neutral-200 dark:border-dark-800 rounded-2xl bg-white dark:bg-dark-900 shadow-xs text-center">
+                    <div class="flex items-center justify-center w-11 h-11 border border-amber-200/70 dark:border-amber-800/40 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400">
+                        @svg('icon-chart-line-alt', 'size-5')
+                    </div>
+                    <h3 class="mt-3 font-semibold text-sm text-neutral-900 dark:text-white">
+                        Link Analytics Restricted
+                    </h3>
+                    <p class="mt-1 max-w-md text-xs leading-relaxed text-neutral-500 dark:text-dark-400">
+                        If this is a link you created from your account, please
+                        <a href="{{ route('login') }}" class="font-medium underline underline-offset-4 text-neutral-900 hover:text-emerald-600 dark:text-white dark:hover:text-emerald-400">log in</a>
+                        to view detailed click statistics.
+                    </p>
                 </div>
-                <h3 class="mt-3 font-semibold text-sm text-neutral-900 dark:text-white">
-                    Link Analytics Restricted
-                </h3>
-                <p class="mt-1 max-w-md text-xs leading-relaxed text-neutral-500 dark:text-dark-400">
-                    If this is a link you created from your account, please
-                    <a href="{{ route('login') }}" class="font-medium underline underline-offset-4 text-neutral-900 hover:text-emerald-600 dark:text-white dark:hover:text-emerald-400">log in</a>
-                    to view detailed click statistics.
-                </p>
-            </div>
-        @endif
-    </div>
+            @endif
+        </div> <!-- End Analytics Section -->
+    @endif
 </div>
 @endsection
