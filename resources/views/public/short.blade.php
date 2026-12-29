@@ -320,15 +320,9 @@
             @else
                 <!-- Guest / Unauthorized Notice -->
                 <div class="flex flex-col items-center justify-center px-6 py-10 border border-neutral-200 dark:border-dark-800 rounded-2xl bg-white dark:bg-dark-900 shadow-xs text-center">
-                    <div class="flex items-center justify-center w-11 h-11 border border-amber-200/70 dark:border-amber-800/40 rounded-xl bg-amber-50 dark:bg-amber-950/60 text-amber-600 dark:text-amber-400">
-                        @svg('icon-chart-line-alt', 'size-5')
-                    </div>
-                    <h3 class="mt-3 font-semibold text-sm text-neutral-900 dark:text-white">
-                        Link Analytics Restricted
-                    </h3>
-                    <p class="mt-1 max-w-md text-xs leading-relaxed text-neutral-500 dark:text-dark-400">
+                    <p class="mt-1 max-w-md leading-relaxed text-neutral-500 dark:text-dark-400">
                         If this is a link you created from your account, please
-                        <a href="{{ route('login') }}" class="font-medium underline underline-offset-4 text-neutral-900 hover:text-emerald-600 dark:text-white dark:hover:text-emerald-400">log in</a>
+                        <a href="{{ route('login') }}" class="font-medium underline underline-offset-4 hover:text-blue-700 dark:text-emerald-400 dark:hover:text-emerald-600">log in</a>
                         to view detailed click statistics.
                     </p>
                 </div>
