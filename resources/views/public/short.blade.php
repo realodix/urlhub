@@ -319,7 +319,7 @@
                 </x-tabs>
             @else
                 <!-- Guest / Unauthorized Notice -->
-                <div class="flex flex-col items-center justify-center px-6 py-10 border border-neutral-200 dark:border-dark-800 rounded-2xl bg-white dark:bg-dark-900 shadow-xs text-center">
+                <div class="card flex flex-col items-center justify-center px-6 py-10">
                     <p class="mt-1 max-w-md leading-relaxed text-neutral-500 dark:text-dark-400">
                         If this is a link you created from your account, please
                         <a href="{{ route('login') }}" class="font-medium underline underline-offset-4 hover:text-blue-700 dark:text-emerald-400 dark:hover:text-emerald-600">log in</a>
