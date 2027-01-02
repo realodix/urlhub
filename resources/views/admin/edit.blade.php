@@ -93,17 +93,19 @@
                 </h2>
             </div>
             <div class="divide-y divide-neutral-200/80 dark:divide-dark-800 text-sm">
-                <div class="flex items-center justify-between px-5 py-3.5">
-                    <span class="flex items-center gap-2 text-neutral-500 dark:text-neutral-400">
-                        @svg('icon-person', 'size-4! text-neutral-700 dark:text-neutral-300')
-                        <span>Author</span>
-                    </span>
-                    <a href="{{ route('dboard.allurl.u-user', $urlAuthorName) }}"
-                        class="font-semibold hover:underline text-blue-800 dark:text-emerald-500"
-                        title="View all links from this user">
-                        {{ $url->author->name }}
-                    </a>
-                </div>
+                @if (auth()->user()->hasRole('admin'))
+                    <div class="flex items-center justify-between px-5 py-3.5">
+                        <span class="flex items-center gap-2 text-neutral-500 dark:text-neutral-400">
+                            @svg('icon-person', 'size-4! text-neutral-700 dark:text-neutral-300')
+                            <span>Author</span>
+                        </span>
+                        <a href="{{ route('dboard.allurl.u-user', $urlAuthorName) }}"
+                            class="font-semibold hover:underline text-blue-800 dark:text-emerald-500"
+                            title="View all links from this user">
+                            {{ $url->author->name }}
+                        </a>
+                    </div>
+                @endif
 
                 <div class="flex items-center justify-between px-5 py-3.5">
                     <span class="flex items-center gap-2 text-neutral-500 dark:text-neutral-400">
