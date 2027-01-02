@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Edit "'.$url->keyword.'" ‹ '.str()->title(auth()->user()->name))
+@section('title', 'Edit "'.$url->keyword.'" ‹ '.str(auth()->user()->name)->title())
 @section('content')
 @php
     $urlAuthorName = $url->user_id ? $url->author->name : \App\Models\User::GUEST_NAME;

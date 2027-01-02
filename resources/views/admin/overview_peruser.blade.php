@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Overview ‹ '.str()->title($user->name))
+@section('title', 'Overview ‹ '.str($user->name)->title())
 @section('content')
 <div class="container-alt max-w-340">
     <div class="gird-cols-1 grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-5 gap-4 mb-8">

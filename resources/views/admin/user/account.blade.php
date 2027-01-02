@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Edit Account "'.$user->name.'" ‹ '.str()->title(auth()->user()->name))
+@section('title', 'Edit Account "'.$user->name.'" ‹ '.str(auth()->user()->name)->title())
 @section('content')
 <div class="container-alt max-w-5xl">
     {{-- Page Header --}}

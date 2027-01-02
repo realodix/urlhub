@@ -1,6 +1,6 @@
 @php
 $urlCount = $model->urls_count;
-$urlCountTitle = number_format($urlCount).' short '.str()->plural('link', $urlCount);
+$urlCountTitle = number_format($urlCount).' short '.str('link')->plural($urlCount);
 @endphp
 
 <div>
