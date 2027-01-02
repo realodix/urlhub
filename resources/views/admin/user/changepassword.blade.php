@@ -1,6 +1,6 @@
 @extends('layouts.admin')
 
-@section('title', 'Change User Password "'.$user->name.'" ‹ '.str(auth()->user()->name)->title())
+@section('title', 'Change Password ‹ '.str(auth()->user()->name)->title())
 @section('content')
 <div class="container-alt flex flex-wrap max-w-340">
     <div class="flex justify-between md:w-3/12">
